@@ -152,7 +152,7 @@
 
 - [Embed Panel](https://help.realmbot.dev/tools/embed-panel.md): Create a persistent Discord embed with up to five link or Realm-action buttons.
 - [Realm Stories](https://help.realmbot.dev/tools/realm-stories.md): Share new Minecraft Realm Story Feed posts, screenshots, and supported events in a selected Discord channel.
-- [Referrals](https://help.realmbot.dev/tools/referrals.md): Share a referral code, check eligibility, and track earned Realm Bot Premium time.
+- [Referrals](https://help.realmbot.dev/tools/referrals.md): Invite a Bedrock Realm owner, claim a friend's referral, and track the Realm Bot Premium time you earn.
 
 ## Integrations
 

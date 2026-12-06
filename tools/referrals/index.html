@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849835073255">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849835781066">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -12,7 +12,7 @@
     <!-- Primary Meta Tags -->
     <title>Referrals | Realm Bot Docs</title>
     <meta name="title" content="Referrals | Realm Bot Docs">
-    <meta name="description" content="Share a referral code, check eligibility, and track earned Realm Bot Premium time.">
+    <meta name="description" content="Invite a Bedrock Realm owner, claim a friend's referral, and track the Realm Bot Premium time you earn.">
 
     <!-- Canonical -->
     <link rel="canonical" href="https://help.realmbot.dev/tools/referrals/">
@@ -22,7 +22,7 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://help.realmbot.dev/tools/referrals/">
     <meta property="og:title" content="Referrals | Realm Bot Docs">
-    <meta property="og:description" content="Share a referral code, check eligibility, and track earned Realm Bot Premium time.">
+    <meta property="og:description" content="Invite a Bedrock Realm owner, claim a friend's referral, and track the Realm Bot Premium time you earn.">
     <meta property="og:site_name" content="Realm Bot">
     <meta property="og:locale" content="en_US">
 
@@ -30,7 +30,7 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:url" content="https://help.realmbot.dev/tools/referrals/">
     <meta name="twitter:title" content="Referrals | Realm Bot Docs">
-    <meta name="twitter:description" content="Share a referral code, check eligibility, and track earned Realm Bot Premium time.">
+    <meta name="twitter:description" content="Invite a Bedrock Realm owner, claim a friend's referral, and track the Realm Bot Premium time you earn.">
 
     <!-- Alternate Markdown -->
     <link rel="alternate" type="text/markdown" href="https://help.realmbot.dev/tools/referrals.md">
@@ -38,11 +38,11 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="../../favicon.ico" />
-    <link href="../../resources/css/retype.css?v=4.6.0.849835073255" rel="stylesheet">
+    <link href="../../resources/css/retype.css?v=4.6.0.849835781066" rel="stylesheet">
 
-    <script data-cfasync="false" src="../../resources/js/config.js?v=4.6.0.849835073255" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../../resources/js/config.js?v=4.6.0.849835781066" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../../resources/js/lunr.js?v=4.6.0.849835073255" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../../resources/js/lunr.js?v=4.6.0.849835781066" data-turbo-eval="false" defer></script>
 </head>
 <body>
     <div id="retype-app" class="relative text-base antialiased text-base-text bg-base-bg font-body">
@@ -176,42 +176,105 @@
     </div>
 </div>
 
-<div id="retype-page-description" class="description-display text-description font-description leading-description mb-description-margin-bottom mt-description-margin-top tracking-description text-transform-description">Share a referral code, check eligibility, and track earned Realm Bot Premium time.</div>
-<p>Open your dashboard <strong>account menu &gt; Referrals</strong> to share Realm Bot with another Realm owner. Sign in with Discord and link your Xbox account to generate your personal link and code.</p>
-<h2 id="make-a-referral">Make a Referral</h2>
-<ol>
-<li>Share your link before your friend connects their Realm. Alternatively, they can enter your code in the optional <code translate="no" v-pre>referral_code</code> field of <a href="../../commands/utility/connect/"><code translate="no" v-pre>/connect</code></a>.</li>
-<li>Your friend must complete a <a href="../../setup/">server connection</a> with an initialised, non-expired Bedrock Realm within the <strong>30-day attribution window</strong>. Clicking the link or making a purchase does not qualify them.</li>
-<li>Return to <strong>Referrals</strong> to see reward progress, days earned and entries marked pending, completed, expired or revoked.</li>
-</ol>
+<div id="retype-page-description" class="description-display text-description font-description leading-description mb-description-margin-bottom mt-description-margin-top tracking-description text-transform-description">Invite a Bedrock Realm owner, claim a friend's referral, and track the Realm Bot Premium time you earn.</div>
+<p>Invite another Minecraft Bedrock Realm owner to Realm Bot and you can both earn <strong>Realm Bot Premium</strong>. The reward is granted when your friend connects an eligible Realm to their Discord server, not when they click the link, sign in, or add the bot. Neither of you needs Premium or a paid subscription to take part.</p>
 <h2 id="eligibility-and-rewards">Eligibility and Rewards</h2>
-<p>The friend&#x27;s Xbox account must not already be connected to a server. Connection or activity in the previous <strong>90 days</strong> can disqualify a returning owner. Self-referrals and reuse of a Discord account, Xbox account or Realm that has already earned a reward do not qualify.</p>
-<retype-table copy-text="| Recipient | Realm Bot Premium reward |
-|---|---|
-| Referrer | Normally **30 days** per qualifying referral, up to the default cap of **five** rewarded referrals. |
-| Eligible friend | **14 days**, even if the referrer has already reached the cap. |">
+<retype-table copy-text="| Who | Realm Bot Premium reward |
+| --- | --- |
+| You, the inviter | **30 days** per qualifying friend. The default limit is **five rewarded referrals** (**150 days**). Check **Reward Progress** for your account's limit. |
+| Your friend | **14 days** for their first qualifying connection, even if you have reached your limit. |">
 <div class="table-wrapper scrollbar overflow-hidden">
 <table class="comfortable">
 <thead>
 <tr>
-<th>Recipient</th>
+<th>Who</th>
 <th>Realm Bot Premium reward</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Referrer</td>
-<td>Normally <strong>30 days</strong> per qualifying referral, up to the default cap of <strong>five</strong> rewarded referrals.</td>
+<td>You, the inviter</td>
+<td><strong>30 days</strong> per qualifying friend. The default limit is <strong>five rewarded referrals</strong> (<strong>150 days</strong>). Check <strong>Reward Progress</strong> for your account&#x27;s limit.</td>
 </tr>
 <tr>
-<td>Eligible friend</td>
-<td><strong>14 days</strong>, even if the referrer has already reached the cap.</td>
+<td>Your friend</td>
+<td><strong>14 days</strong> for their first qualifying connection, even if you have reached your limit.</td>
 </tr>
 </tbody>
 </table>
 </div>
 </retype-table>
-<p>Reward time extends an existing later Premium end date rather than replacing it. If an entry is pending, check whether the friend completed the connection with a qualifying Realm within the window. Rewards can be revoked for abuse.</p>
+<p>Rewards are per <strong>owner</strong>, not per Realm or Discord member. A friend who connects three eligible Realms earns one welcome bonus and counts as one referral.</p>
+<p>To qualify, your friend must meet these requirements:</p>
+<ul>
+<li>Their linked Microsoft/Xbox account owns at least one <strong>initialised, non-expired Bedrock Realm</strong>. An invitation to play on another owner&#x27;s Realm does not qualify.</li>
+<li>Their Xbox account is not already connected to a Discord server through Realm Bot. For returning owners, Realm Bot checks the account and its Realms for connections or recorded activity in the <strong>previous 90 days</strong>.</li>
+<li>They are not referring themselves. A Discord account, Xbox account, or Realm used for a previous referral claim cannot be used for another welcome bonus.</li>
+<li>They apply the code <strong>before or during the qualifying connection</strong>. A saved referral is valid for <strong>30 days</strong> and cannot be applied retroactively.</li>
+</ul>
+<h2 id="make-a-referral">Make a Referral</h2>
+<ol>
+<li>Sign in to the dashboard with Discord. Open <strong>Account menu &gt; <a href="https://dashboard.realmbot.dev/referrals" class="outbound" target="_blank"><span>Referrals</span><svg xmlns="http://www.w3.org/2000/svg" class="retype-outbound-trigger docs-icon ml-1" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><g fill="currentColor"><path d="M15.5 2.25a.75.75 0 0 1 .75-.75h5.5a.75.75 0 0 1 .75.75v5.5a.75.75 0 0 1-1.5 0V4.06l-6.22 6.22a.75.75 0 1 1-1.06-1.06L19.94 3h-3.69a.75.75 0 0 1-.75-.75Z"/><path d="M2.5 4.25c0-.966.784-1.75 1.75-1.75h8.5a.75.75 0 0 1 0 1.5h-8.5a.25.25 0 0 0-.25.25v15.5c0 .138.112.25.25.25h15.5a.25.25 0 0 0 .25-.25v-8.5a.75.75 0 0 1 1.5 0v8.5a1.75 1.75 0 0 1-1.75 1.75H4.25a1.75 1.75 0 0 1-1.75-1.75V4.25Z"/></g></svg></a></strong> or <strong>Subscriptions &gt; Invite Friends</strong>.</li>
+<li>Under <strong>Your Referral Link</strong>, select <strong>Link Xbox</strong> if prompted. You need a linked Microsoft/Xbox account to generate a link and code.</li>
+<li>Select <strong>Copy invite link</strong> and send it to your friend <strong>before they connect</strong>. You can send the <strong>Manual code</strong> instead. This is a Realm Bot referral code, not a Minecraft Realm invite code.</li>
+</ol>
+<h2 id="claim-a-friends-referral">Claim a Friend&#x27;s Referral</h2>
+<ol>
+<li>Open your friend&#x27;s link and sign in with the Discord account you will use for setup. On the <a href="https://dashboard.realmbot.dev/referrals" class="outbound" target="_blank"><span>Referrals dashboard</span><svg xmlns="http://www.w3.org/2000/svg" class="retype-outbound-trigger docs-icon ml-1" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><g fill="currentColor"><path d="M15.5 2.25a.75.75 0 0 1 .75-.75h5.5a.75.75 0 0 1 .75.75v5.5a.75.75 0 0 1-1.5 0V4.06l-6.22 6.22a.75.75 0 1 1-1.06-1.06L19.94 3h-3.69a.75.75 0 0 1-.75-.75Z"/><path d="M2.5 4.25c0-.966.784-1.75 1.75-1.75h8.5a.75.75 0 0 1 0 1.5h-8.5a.25.25 0 0 0-.25.25v15.5c0 .138.112.25.25.25h15.5a.25.25 0 0 0 .25-.25v-8.5a.75.75 0 0 1 1.5 0v8.5a1.75 1.75 0 0 1-1.75 1.75H4.25a1.75 1.75 0 0 1-1.75-1.75V4.25Z"/></g></svg></a>, check <strong>Were You Referred by a Friend?</strong> for the inviter&#x27;s name, code, and expiry date.</li>
+<li>If you received a code instead of a link, enter it under <strong>Were You Referred by a Friend? &gt; Apply code</strong>, or enter it in the optional <code translate="no" v-pre>referral_code</code> field of <a href="../../commands/utility/connect/"><code translate="no" v-pre>/connect</code></a> when you connect. Use one method only. Applying a different valid code replaces your pending referral.</li>
+<li><a href="https://realmbot.dev/invite" class="outbound" target="_blank"><span>Add Realm Bot</span><svg xmlns="http://www.w3.org/2000/svg" class="retype-outbound-trigger docs-icon ml-1" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><g fill="currentColor"><path d="M15.5 2.25a.75.75 0 0 1 .75-.75h5.5a.75.75 0 0 1 .75.75v5.5a.75.75 0 0 1-1.5 0V4.06l-6.22 6.22a.75.75 0 1 1-1.06-1.06L19.94 3h-3.69a.75.75 0 0 1-.75-.75Z"/><path d="M2.5 4.25c0-.966.784-1.75 1.75-1.75h8.5a.75.75 0 0 1 0 1.5h-8.5a.25.25 0 0 0-.25.25v15.5c0 .138.112.25.25.25h15.5a.25.25 0 0 0 .25-.25v-8.5a.75.75 0 0 1 1.5 0v8.5a1.75 1.75 0 0 1-1.75 1.75H4.25a1.75 1.75 0 0 1-1.75-1.75V4.25Z"/></g></svg></a> to the intended Discord server. In your <a href="https://dashboard.realmbot.dev/account/profile" class="outbound" target="_blank"><span>dashboard profile</span><svg xmlns="http://www.w3.org/2000/svg" class="retype-outbound-trigger docs-icon ml-1" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><g fill="currentColor"><path d="M15.5 2.25a.75.75 0 0 1 .75-.75h5.5a.75.75 0 0 1 .75.75v5.5a.75.75 0 0 1-1.5 0V4.06l-6.22 6.22a.75.75 0 1 1-1.06-1.06L19.94 3h-3.69a.75.75 0 0 1-.75-.75Z"/><path d="M2.5 4.25c0-.966.784-1.75 1.75-1.75h8.5a.75.75 0 0 1 0 1.5h-8.5a.25.25 0 0 0-.25.25v15.5c0 .138.112.25.25.25h15.5a.25.25 0 0 0 .25-.25v-8.5a.75.75 0 0 1 1.5 0v8.5a1.75 1.75 0 0 1-1.75 1.75H4.25a1.75 1.75 0 0 1-1.75-1.75V4.25Z"/></g></svg></a>, link the Microsoft/Xbox account that <strong>owns</strong> the Realm.</li>
+<li>Connect before the referral expires. Run <a href="../../commands/utility/connect/"><code translate="no" v-pre>/connect</code></a> in the intended server, leaving <code translate="no" v-pre>referral_code</code> blank if the referral is already saved. Alternatively, choose <strong>Connect Realms</strong> in the dashboard as the Discord server owner or an <strong>Administrator</strong>. <strong>Manage Server</strong> alone is not sufficient for dashboard setup. See <a href="../../setup/">Getting Started</a> for the full connection steps.</li>
+</ol>
+<h2 id="track-your-reward">Track Your Reward</h2>
+<p>On the Referrals dashboard, <strong>Reward Progress</strong> shows your rewarded referrals, account limit, and total days earned as an inviter. <strong>Total earned</strong> is not your remaining Premium balance. Use <strong>Referral History</strong> to check an individual invite:</p>
+<retype-table copy-text="| Status | Meaning |
+| --- | --- |
+| **Pending Connect** | The code is saved. Your friend still needs to connect an eligible Realm before the expiry date. |
+| **Completed** | Your friend qualified and received 14 days. **+30 days** is your inviter reward; **0 days (cap reached)** means you had already reached your limit. |
+| **Expired** | The 30-day window ended or the connection did not meet the eligibility requirements. |
+| **Revoked** | Staff reversed a completed referral. Awarded time may be removed; the same account cannot claim again. |">
+<div class="table-wrapper scrollbar overflow-hidden">
+<table class="comfortable">
+<thead>
+<tr>
+<th>Status</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Pending Connect</strong></td>
+<td>The code is saved. Your friend still needs to connect an eligible Realm before the expiry date.</td>
+</tr>
+<tr>
+<td><strong>Completed</strong></td>
+<td>Your friend qualified and received 14 days. <strong>+30 days</strong> is your inviter reward; <strong>0 days (cap reached)</strong> means you had already reached your limit.</td>
+</tr>
+<tr>
+<td><strong>Expired</strong></td>
+<td>The 30-day window ended or the connection did not meet the eligibility requirements.</td>
+</tr>
+<tr>
+<td><strong>Revoked</strong></td>
+<td>Staff reversed a completed referral. Awarded time may be removed; the same account cannot claim again.</td>
+</tr>
+</tbody>
+</table>
+</div>
+</retype-table>
+<p>If you have no Premium time remaining, the reward starts when the referral completes. Otherwise, the days extend your existing end date. Check <a href="https://dashboard.realmbot.dev/subscriptions" class="outbound" target="_blank"><span>Subscriptions</span><svg xmlns="http://www.w3.org/2000/svg" class="retype-outbound-trigger docs-icon ml-1" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><g fill="currentColor"><path d="M15.5 2.25a.75.75 0 0 1 .75-.75h5.5a.75.75 0 0 1 .75.75v5.5a.75.75 0 0 1-1.5 0V4.06l-6.22 6.22a.75.75 0 1 1-1.06-1.06L19.94 3h-3.69a.75.75 0 0 1-.75-.75Z"/><path d="M2.5 4.25c0-.966.784-1.75 1.75-1.75h8.5a.75.75 0 0 1 0 1.5h-8.5a.25.25 0 0 0-.25.25v15.5c0 .138.112.25.25.25h15.5a.25.25 0 0 0 .25-.25v-8.5a.75.75 0 0 1 1.5 0v8.5a1.75 1.75 0 0 1-1.75 1.75H4.25a1.75 1.75 0 0 1-1.75-1.75V4.25Z"/></g></svg></a> for your current status. For complimentary access, look for <strong>Free Premium</strong> and <strong>Expires on</strong>. Claiming a referral does not start a paid subscription.</p>
+<h2 id="troubleshooting">Troubleshooting</h2>
+<h3 id="my-friend-opened-the-link-but-no-referral-appears">My friend opened the link but no referral appears</h3>
+<p>Ask them to sign in and check <strong>Were You Referred by a Friend?</strong> on the Discord account they will use to connect. If they opened the link under a different account, they can apply the manual code to the correct account before connecting.</p>
+<h3 id="the-realm-connected-but-no-premium-was-awarded">The Realm connected but no Premium was awarded</h3>
+<p>A server can connect successfully even if the referral does not qualify. Check the command reply if you used <code translate="no" v-pre>/connect</code>, then check <strong>Referral History</strong>. Confirm the code was applied in time, the linked account owns an eligible Realm, and neither the account nor the Realm was used for a previous claim.</p>
+<blockquote>
+<p><strong>Warning:</strong> Do not disconnect or move the Realm to retry a referral. This does not reset eligibility, and moving the Realm to another server can clear its module settings.</p>
+</blockquote>
+<h3 id="i-did-not-receive-a-discord-message">I did not receive a Discord message</h3>
+<p>Realm Bot tries to notify the inviter by direct message. Check <strong>Referral History</strong> for the outcome and <strong>Subscriptions</strong> for your Premium time even if no message arrives.</p>
+<h3 id="the-invite-says-not-found-or-invite-unavailable">The invite says Not Found or Invite Unavailable</h3>
+<p>For <strong>Not Found</strong>, ask the inviter to use <strong>Copy invite link</strong> again. <strong>Invite Unavailable</strong> means the code was disabled; entering the same code manually will not reactivate it.</p>
 <div id="retype-backlinks">
     <h2>See also</h2>
 <div class="card-compact-group">
