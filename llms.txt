@@ -21,6 +21,8 @@
 - [Moderation Logs](https://help.realmbot.dev/server-dashboard/server-mod-logs.md): Review and audit moderation actions taken across your connected realms, with filtering and per-user history views.
 - [Invite Links](https://help.realmbot.dev/server-dashboard/server-invites.md): Create secure, shareable invite links (realmbot.link/...) that let players join your Minecraft Bedrock Realms through a controlled, auditable flow with optional VPN/Tor blocking.
 - [Bot Server Profile](https://help.realmbot.dev/server-dashboard/bot-server-profile.md): Change or reset Realm Bot's avatar and nickname for one Discord server.
+- [Server Insights: Players](https://help.realmbot.dev/server-dashboard/insights-players.md): Search recorded players across the Realms connected to one Discord server.
+- [Server Insights: Statistics](https://help.realmbot.dev/server-dashboard/insights-statistics.md): Compare recorded joins, leaves, bans and Automod activity across your connected Realms.
 
 ## Realm Modules
 
@@ -63,6 +65,8 @@
 - [/banlist all](https://help.realmbot.dev/commands/banlist/all.md): List players on a selected Minecraft Realm's official blocklist.
 - [/banlist lookup](https://help.realmbot.dev/commands/banlist/lookup.md): Check a player's official blocklist status in one or all connected Minecraft Realms.
 - [/db report](https://help.realmbot.dev/commands/banlist/report.md): Submit an evidence-backed Minecraft player report for Realm Hub Global Ban review.
+- [/db lookup](https://help.realmbot.dev/commands/banlist/db-lookup.md): Check for a current Realm Hub case by gamertag or Xbox user ID.
+- [/db stats](https://help.realmbot.dev/commands/banlist/db-stats.md): View aggregate Realm Hub database and appeal counts in Discord.
 
 ### Player
 
@@ -117,6 +121,8 @@
 - [/invite](https://help.realmbot.dev/commands/utility/invite.md): Open the Realm Bot invitation and support-server links.
 - [/premium](https://help.realmbot.dev/commands/utility/premium.md): Open Realm Bot's subscription information and Premium management page.
 - [/botinfo](https://help.realmbot.dev/commands/utility/botinfo.md): Display Realm Bot's global, cluster, connection, uptime, and aggregate service statistics.
+- [/language](https://help.realmbot.dev/commands/utility/language.md): Choose or reset the language for Realm Bot replies in Discord.
+- [/config](https://help.realmbot.dev/commands/utility/config.md): Manage your personal Realm Bot Developer Mode preference.
 
 ### Verify
 
@@ -159,6 +165,7 @@
 - [Embed Panel](https://help.realmbot.dev/tools/embed-panel.md): Create a persistent Discord embed with up to five link or Realm-action buttons.
 - [Realm Stories](https://help.realmbot.dev/tools/realm-stories.md): Share new Minecraft Realm Story Feed posts, screenshots, and supported events in a selected Discord channel.
 - [Referrals](https://help.realmbot.dev/tools/referrals.md): Invite a Bedrock Realm owner, claim a friend's referral, and track the Realm Bot Premium time you earn.
+- [Subscription Management](https://help.realmbot.dev/tools/subscriptions.md): Manage payment details, billing periods and renewal for a paid Realm Bot subscription.
 
 ## Integrations
 
@@ -167,3 +174,4 @@
 ## Troubleshooting
 
 - [Automod kicked me for “Private Title History”](https://help.realmbot.dev/troubleshooting/private-title-history.md): Fix kicks caused by private Xbox title history by setting “Others can see your game and app history” to Everybody.
+- [Support and Suggestions](https://help.realmbot.dev/troubleshooting/support.md): Open a dashboard support ticket, follow up on a reply or submit a feature suggestion.

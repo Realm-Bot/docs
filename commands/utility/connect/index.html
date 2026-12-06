@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849836229564">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849837907890">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -38,11 +38,11 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="../../../favicon.ico" />
-    <link href="../../../resources/css/retype.css?v=4.6.0.849836229564" rel="stylesheet">
+    <link href="../../../resources/css/retype.css?v=4.6.0.849837907890" rel="stylesheet">
 
-    <script data-cfasync="false" src="../../../resources/js/config.js?v=4.6.0.849836229564" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../../../resources/js/config.js?v=4.6.0.849837907890" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../../../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../../../resources/js/lunr.js?v=4.6.0.849836229564" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../../../resources/js/lunr.js?v=4.6.0.849837907890" data-turbo-eval="false" defer></script>
 </head>
 <body>
     <div id="retype-app" class="relative text-base antialiased text-base-text bg-base-bg font-body">
@@ -213,12 +213,11 @@
 <ol>
 <li>Refreshes the Realms available through the linked Microsoft/Xbox account.</li>
 <li>Associates the Discord server with that account.</li>
-<li>Registers the server&#x27;s Realm Bot slash commands.</li>
 <li>Reports the connected Realms.</li>
 </ol>
 <p>If one Realm is missing, check <strong>Account settings &gt; Realms &gt; Your Realms</strong> before disconnecting the account. See <a href="../../../setup/#hide-or-restore-a-realm">Hide or Restore a Realm</a> for applying a visibility change and rejoining a restored Realm.</p>
 <p>Ensure each Realm has usable access or invite information, commonly a permanent official code where the configured workflow requires one.</p>
-<p>Command registration can take a short time after the response. If the Realm list cannot be refreshed, check the linked Xbox account, the Bedrock Realm and its permanent invite code. Relink the account if the refresh continues to fail.</p>
+<p>Do not rerun <code translate="no" v-pre>/connect</code> to register a missing slash command; command registration is separate from linking the server. If the Realm list cannot be refreshed, check the linked Xbox account, the Bedrock Realm and its permanent invite code. Relink the account if the refresh continues to fail.</p>
 <h2 id="related-commands">Related Commands</h2>
 <ul>
 <li><a href="../disconnect/"><code translate="no" v-pre>/disconnect</code></a></li>

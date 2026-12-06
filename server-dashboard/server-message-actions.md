@@ -36,6 +36,7 @@ Insert a variable where you want its value to appear:
 - `{user}` - the staff member or account that performed the action
 - `{target}` - the player who received the action
 - `{reason}` - the reason provided (if any)
+- `{proof}` - the supplied attachment URL, or `No proof passed` if none was provided. The recipient sees this value; do not include staff-only evidence.
 - `{length}` - the action duration (if applicable)
 - `{guild}` - your Discord server name/identifier
 - `{realm}` - the Realm name/context
@@ -104,7 +105,7 @@ Insert a variable where you want its value to appear:
 - If your implementation depends on a linked Xbox account for outbound messages, verify the correct account is linked and operational.
 
 ### Variables are showing literally (not replaced)
-- Ensure variables match the supported format exactly: `{user}`, `{target}`, `{reason}`, `{length}`, `{guild}`, `{realm}`.
+- Ensure variables match the supported format exactly: `{user}`, `{target}`, `{reason}`, `{length}`, `{guild}`, `{realm}`, `{proof}`.
 - Avoid extra spaces inside braces (e.g., `{ reason }`).
 
 ---

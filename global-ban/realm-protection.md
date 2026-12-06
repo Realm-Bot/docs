@@ -12,11 +12,9 @@ Realm Hub protection is on by default. **Enabled** or **Disabled** means the own
 2. Select the Discord server containing the connected Realm.
 3. If no Realm is connected, follow [Getting Started](../setup.md) and review the migration warning before connecting.
 4. Select the Realm.
-5. Open **Tools**, followed by **Banlist**.
-6. Find the **Global Ban Database** card.
-7. Confirm whether protection is enabled by default, enabled, or disabled.
-8. Turn on the main switch if protection is disabled.
-9. Select the categories the Realm should enforce.
+5. Open **Tools > Ban List** and turn on the main protection switch.
+6. Under **Official Database / Realm Hub**, enable the official source and select the categories to enforce. Saved lists have separate switches and category settings.
+7. Turn on **Realm ban and unban logs** if you want ban-list actions sent to this Realm's configured log channels.
 
 The Banlist page is not a Premium-only feature.
 
@@ -52,18 +50,9 @@ A Realm supports up to **10 enabled custom lists**, and a user can have up to **
 
 When protection is active, Realm Bot compares active Realm Hub records with the categories enabled for that Realm. Matching records are applied through the Realm's native ban system.
 
-Processing is asynchronous. The dashboard can show entries under **In progress** while Realm operations are being applied.
+Processing is asynchronous. **Ban list protection** counts recorded Realm bans attributed to ban lists, not everyone on the Realm's blocklist. **Last known data** may be stale; an unavailable count does not mean zero bans.
 
-The Banlist page provides:
-
-- **Global bans** - database-derived entries associated with the Realm.
-- **Database coverage** - relevant Realm Hub records and their current application state.
-- **Needs attention** - updates that could not be completed.
-- **Check Global Ban Database** - requests a fresh source check.
-- **Check Realm** - compares the Realm's current ban state with the expected state.
-- **Refresh bans** - reloads the information displayed on the page.
-
-After any high-impact change, verify the result against the Realm's native banlist. A successful dashboard request does not by itself prove that every external Realm operation completed.
+Use **Refresh** to reload the displayed information, or **Open Ban List Explorer** to inspect a source. Refreshing does not force immediate enforcement. To check whether a specific player is actually blocked on this Realm, use [`/banlist lookup`](../Commands/Banlist/lookup.md).
 
 ## Disabling Protection
 
@@ -80,24 +69,13 @@ Review existing entries separately before unbanning anyone. Use `/realm unban` o
 
 ### A Global Ban is not appearing
 
-- Confirm the main protection switch is enabled.
-- Confirm the record's category is enabled.
-- Check that the public Realm Hub record is active.
-- Select **Check Global Ban Database**.
-- Select **Check Realm**.
-- Review **Needs attention** for failed operations.
-- Verify the Realm's native banlist after processing completes.
+- Check both the main protection switch and the switch for the source that contains the record.
+- Confirm the record is active and its category is selected for this Realm.
+- Select **Refresh**, check whether the information is current, then verify the player's native Realm ban separately.
 
 ### A ban remains after protection is disabled
 
 Disabling protection stops new bans; it does not remove existing ones. Review the record before removing a native ban.
-
-### An entry remains in progress
-
-- Allow time for asynchronous processing.
-- Refresh the Banlist page.
-- Confirm Realm Bot still has access to the Realm.
-- Use **Check Realm** to compare the native ban state with the expected state.
 
 ## Related Pages
 

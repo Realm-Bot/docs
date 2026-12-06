@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849836229564">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849837907890">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -38,11 +38,11 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="../../favicon.ico" />
-    <link href="../../resources/css/retype.css?v=4.6.0.849836229564" rel="stylesheet">
+    <link href="../../resources/css/retype.css?v=4.6.0.849837907890" rel="stylesheet">
 
-    <script data-cfasync="false" src="../../resources/js/config.js?v=4.6.0.849836229564" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../../resources/js/config.js?v=4.6.0.849837907890" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../../resources/js/lunr.js?v=4.6.0.849836229564" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../../resources/js/lunr.js?v=4.6.0.849837907890" data-turbo-eval="false" defer></script>
 </head>
 <body>
     <div id="retype-app" class="relative text-base antialiased text-base-text bg-base-bg font-body">
@@ -186,11 +186,9 @@
 <li>Select the Discord server containing the connected Realm.</li>
 <li>If no Realm is connected, follow <a href="../../setup/">Getting Started</a> and review the migration warning before connecting.</li>
 <li>Select the Realm.</li>
-<li>Open <strong>Tools</strong>, followed by <strong>Banlist</strong>.</li>
-<li>Find the <strong>Global Ban Database</strong> card.</li>
-<li>Confirm whether protection is enabled by default, enabled, or disabled.</li>
-<li>Turn on the main switch if protection is disabled.</li>
-<li>Select the categories the Realm should enforce.</li>
+<li>Open <strong>Tools &gt; Ban List</strong> and turn on the main protection switch.</li>
+<li>Under <strong>Official Database / Realm Hub</strong>, enable the official source and select the categories to enforce. Saved lists have separate switches and category settings.</li>
+<li>Turn on <strong>Realm ban and unban logs</strong> if you want ban-list actions sent to this Realm&#x27;s configured log channels.</li>
 </ol>
 <p>The Banlist page is not a Premium-only feature.</p>
 <h2 id="protection-categories">Protection Categories</h2>
@@ -264,17 +262,8 @@
 <p>A Realm supports up to <strong>10 enabled custom lists</strong>, and a user can have up to <strong>100 active assignments</strong>. Removing a list from <strong>My Ban Lists</strong> queues cleanup for its assignments. Do not assume immediate unbans; check the native banlist. This does not remove a different account&#x27;s saved copy or change the publisher&#x27;s file.</p>
 <h2 id="how-realm-hub-enforcement-works">How Realm Hub Enforcement Works</h2>
 <p>When protection is active, Realm Bot compares active Realm Hub records with the categories enabled for that Realm. Matching records are applied through the Realm&#x27;s native ban system.</p>
-<p>Processing is asynchronous. The dashboard can show entries under <strong>In progress</strong> while Realm operations are being applied.</p>
-<p>The Banlist page provides:</p>
-<ul>
-<li><strong>Global bans</strong> - database-derived entries associated with the Realm.</li>
-<li><strong>Database coverage</strong> - relevant Realm Hub records and their current application state.</li>
-<li><strong>Needs attention</strong> - updates that could not be completed.</li>
-<li><strong>Check Global Ban Database</strong> - requests a fresh source check.</li>
-<li><strong>Check Realm</strong> - compares the Realm&#x27;s current ban state with the expected state.</li>
-<li><strong>Refresh bans</strong> - reloads the information displayed on the page.</li>
-</ul>
-<p>After any high-impact change, verify the result against the Realm&#x27;s native banlist. A successful dashboard request does not by itself prove that every external Realm operation completed.</p>
+<p>Processing is asynchronous. <strong>Ban list protection</strong> counts recorded Realm bans attributed to ban lists, not everyone on the Realm&#x27;s blocklist. <strong>Last known data</strong> may be stale; an unavailable count does not mean zero bans.</p>
+<p>Use <strong>Refresh</strong> to reload the displayed information, or <strong>Open Ban List Explorer</strong> to inspect a source. Refreshing does not force immediate enforcement. To check whether a specific player is actually blocked on this Realm, use <a href="../../commands/banlist/lookup/"><code translate="no" v-pre>/banlist lookup</code></a>.</p>
 <h2 id="disabling-protection">Disabling Protection</h2>
 <p>Turning protection off stops new Global Ban entries from being applied. It does <strong>not</strong> remove bans already present in the Realm&#x27;s native banlist.</p>
 <p>Review existing entries separately before unbanning anyone. Use <code translate="no" v-pre>/realm unban</code> only after confirming that removing the native ban is appropriate.</p>
@@ -286,23 +275,12 @@
 </ul>
 <h3 id="a-global-ban-is-not-appearing">A Global Ban is not appearing</h3>
 <ul>
-<li>Confirm the main protection switch is enabled.</li>
-<li>Confirm the record&#x27;s category is enabled.</li>
-<li>Check that the public Realm Hub record is active.</li>
-<li>Select <strong>Check Global Ban Database</strong>.</li>
-<li>Select <strong>Check Realm</strong>.</li>
-<li>Review <strong>Needs attention</strong> for failed operations.</li>
-<li>Verify the Realm&#x27;s native banlist after processing completes.</li>
+<li>Check both the main protection switch and the switch for the source that contains the record.</li>
+<li>Confirm the record is active and its category is selected for this Realm.</li>
+<li>Select <strong>Refresh</strong>, check whether the information is current, then verify the player&#x27;s native Realm ban separately.</li>
 </ul>
 <h3 id="a-ban-remains-after-protection-is-disabled">A ban remains after protection is disabled</h3>
 <p>Disabling protection stops new bans; it does not remove existing ones. Review the record before removing a native ban.</p>
-<h3 id="an-entry-remains-in-progress">An entry remains in progress</h3>
-<ul>
-<li>Allow time for asynchronous processing.</li>
-<li>Refresh the Banlist page.</li>
-<li>Confirm Realm Bot still has access to the Realm.</li>
-<li>Use <strong>Check Realm</strong> to compare the native ban state with the expected state.</li>
-</ul>
 <h2 id="related-pages">Related Pages</h2>
 <ul>
 <li><a href="../overview/">Global Ban Overview</a></li>

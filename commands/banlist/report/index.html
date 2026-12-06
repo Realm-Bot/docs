@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849836229564">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849837907890">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -38,11 +38,11 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="../../../favicon.ico" />
-    <link href="../../../resources/css/retype.css?v=4.6.0.849836229564" rel="stylesheet">
+    <link href="../../../resources/css/retype.css?v=4.6.0.849837907890" rel="stylesheet">
 
-    <script data-cfasync="false" src="../../../resources/js/config.js?v=4.6.0.849836229564" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../../../resources/js/config.js?v=4.6.0.849837907890" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../../../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../../../resources/js/lunr.js?v=4.6.0.849836229564" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../../../resources/js/lunr.js?v=4.6.0.849837907890" data-turbo-eval="false" defer></script>
 </head>
 <body>
     <div id="retype-app" class="relative text-base antialiased text-base-text bg-base-bg font-body">
@@ -185,165 +185,51 @@
 </div>
 
 <div id="retype-page-description" class="description-display text-description font-description leading-description mb-description-margin-bottom mt-description-margin-top tracking-description text-transform-description">Submit an evidence-backed Minecraft player report for Realm Hub Global Ban review.</div>
-<p>Submits a Minecraft player and supporting evidence for Realm Hub <strong>Global Ban</strong> review. A confirmed report creates a pending case for authorised reviewers; it does not immediately ban the player.</p>
+<p>Submit a player to Realm Hub for moderation review. A successful submission creates a pending case, not an immediate ban.</p>
+<blockquote>
+<p><strong>Before submitting:</strong> There is no second confirmation. The reply includes the target, reason and case number and is not private. Do not put sensitive evidence in a Discord channel. For image uploads, use the <a href="https://dashboard.realmbot.dev/ban-list/report" class="outbound" target="_blank"><span>website report form</span><svg xmlns="http://www.w3.org/2000/svg" class="retype-outbound-trigger docs-icon ml-1" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><g fill="currentColor"><path d="M15.5 2.25a.75.75 0 0 1 .75-.75h5.5a.75.75 0 0 1 .75.75v5.5a.75.75 0 0 1-1.5 0V4.06l-6.22 6.22a.75.75 0 1 1-1.06-1.06L19.94 3h-3.69a.75.75 0 0 1-.75-.75Z"/><path d="M2.5 4.25c0-.966.784-1.75 1.75-1.75h8.5a.75.75 0 0 1 0 1.5h-8.5a.25.25 0 0 0-.25.25v15.5c0 .138.112.25.25.25h15.5a.25.25 0 0 0 .25-.25v-8.5a.75.75 0 0 1 1.5 0v8.5a1.75 1.75 0 0 1-1.75 1.75H4.25a1.75 1.75 0 0 1-1.75-1.75V4.25Z"/></g></svg></a>.</p>
+</blockquote>
 <h2 id="syntax">Syntax</h2>
-<p><code translate="no" v-pre>/db report &lt;user&gt; &lt;category&gt; &lt;details&gt; &lt;evidence&gt; [evidence_2] [evidence_3]</code></p>
-<h2 id="arguments">Arguments</h2>
-<retype-table copy-text="| Argument | Required | Description |
-|---|---:|---|
-| `user` | Yes | The player's exact Microsoft/Xbox gamertag. |
-| `category` | Yes | The broad report category that best matches the incident. |
-| `details` | Yes | A meaningful explanation between 40 and 1,000 characters. |
-| `evidence` | Yes | The first supporting screenshot. |
-| `evidence_2` | No | A second supporting screenshot. |
-| `evidence_3` | No | A third supporting screenshot. |">
+<p><code translate="no" v-pre>/db report &lt;user&gt; &lt;reason&gt; &lt;category&gt; [evidence]</code></p>
+<retype-table copy-text="| Field | What to enter |
+| --- | --- |
+| `user` | The player's exact gamertag or Xbox user ID (XUID). |
+| `reason` | A factual description of the incident, suitable for the channel. |
+| `category` | Choose the closest option offered by Discord. |
+| `evidence` | Optional text, such as a relevant message link. This is not an attachment field. |">
 <div class="table-wrapper scrollbar overflow-hidden">
 <table class="comfortable">
 <thead>
 <tr>
-<th>Argument</th>
-<th style="text-align: right;">Required</th>
-<th>Description</th>
+<th>Field</th>
+<th>What to enter</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td><code translate="no" v-pre>user</code></td>
-<td style="text-align: right;">Yes</td>
-<td>The player&#x27;s exact Microsoft/Xbox gamertag.</td>
+<td>The player&#x27;s exact gamertag or Xbox user ID (XUID).</td>
+</tr>
+<tr>
+<td><code translate="no" v-pre>reason</code></td>
+<td>A factual description of the incident, suitable for the channel.</td>
 </tr>
 <tr>
 <td><code translate="no" v-pre>category</code></td>
-<td style="text-align: right;">Yes</td>
-<td>The broad report category that best matches the incident.</td>
-</tr>
-<tr>
-<td><code translate="no" v-pre>details</code></td>
-<td style="text-align: right;">Yes</td>
-<td>A meaningful explanation between 40 and 1,000 characters.</td>
+<td>Choose the closest option offered by Discord.</td>
 </tr>
 <tr>
 <td><code translate="no" v-pre>evidence</code></td>
-<td style="text-align: right;">Yes</td>
-<td>The first supporting screenshot.</td>
-</tr>
-<tr>
-<td><code translate="no" v-pre>evidence_2</code></td>
-<td style="text-align: right;">No</td>
-<td>A second supporting screenshot.</td>
-</tr>
-<tr>
-<td><code translate="no" v-pre>evidence_3</code></td>
-<td style="text-align: right;">No</td>
-<td>A third supporting screenshot.</td>
+<td>Optional text, such as a relevant message link. This is not an attachment field.</td>
 </tr>
 </tbody>
 </table>
 </div>
 </retype-table>
-<h2 id="report-categories">Report Categories</h2>
-<ul>
-<li><strong>Nuking or Crashing</strong></li>
-<li><strong>Cheating or Exploiting</strong></li>
-<li><strong>Harassment or Threats</strong></li>
-<li><strong>Ban Evasion</strong></li>
-<li><strong>Other</strong></li>
-</ul>
-<p>Choose the closest category rather than <strong>Other</strong> when a named category already covers the incident.</p>
-<h2 id="requirements">Requirements</h2>
-<ul>
-<li>The Discord server must be fully connected to a Microsoft/Xbox account.</li>
-<li>The member must have <code translate="no" v-pre>command.db.report</code>, or be a Discord Administrator.</li>
-<li>Premium is not required.</li>
-<li>The reported gamertag must resolve to an Xbox profile.</li>
-<li>At least one supported evidence image is required.</li>
-</ul>
-<h2 id="evidence">Evidence</h2>
-<retype-table copy-text="| Requirement | Limit |
-|---|---|
-| Supported formats | PNG, JPG, JPEG, WebP, and GIF |
-| Maximum size per file | 10 MB |
-| Maximum combined attachment size | 20 MB |
-| Maximum attachments | 3 |">
-<div class="table-wrapper scrollbar overflow-hidden">
-<table class="comfortable">
-<thead>
-<tr>
-<th>Requirement</th>
-<th>Limit</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Supported formats</td>
-<td>PNG, JPG, JPEG, WebP, and GIF</td>
-</tr>
-<tr>
-<td>Maximum size per file</td>
-<td>10 MB</td>
-</tr>
-<tr>
-<td>Maximum combined attachment size</td>
-<td>20 MB</td>
-</tr>
-<tr>
-<td>Maximum attachments</td>
-<td>3</td>
-</tr>
-</tbody>
-</table>
-</div>
-</retype-table>
-<p>Videos, PDFs, archives, text files, and unsupported image formats are rejected.</p>
-<p>Evidence should clearly show the relevant player, incident, and surrounding context. Avoid duplicate screenshots or edits that change the original meaning.</p>
-<h2 id="confirmation">Confirmation</h2>
-<p>Realm Bot resolves the account and displays a private confirmation containing:</p>
-<ul>
-<li>Player avatar.</li>
-<li>Exact gamertag.</li>
-<li>16-digit XUID.</li>
-<li>Selected category.</li>
-<li>Report explanation.</li>
-<li>Evidence preview.</li>
-</ul>
-<p>Select <strong>Submit Report</strong> to create the case or <strong>Cancel</strong> to abandon it. No case exists before <strong>Submit Report</strong> is selected.</p>
-<p>The confirmation expires after <strong>ten minutes</strong>. If it expires, run the command again and review the resolved account before submitting.</p>
-<h2 id="submission-limits">Submission Limits</h2>
-<ul>
-<li>At least 60 seconds must pass between successful submissions.</li>
-<li>One Discord account can submit up to five reports during a rolling hour.</li>
-<li>The same reporter cannot create another pending report for the same player.</li>
-<li>Pending reports have a seven-day review window.</li>
-<li>A report with no decision after seven days becomes <strong>Expired</strong> and creates no ban.</li>
-<li>Reporting spam, knowingly false reports, abuse, or targeted harassment can result in reporting restrictions.</li>
-</ul>
-<h2 id="what-happens-next">What Happens Next</h2>
-<p>A successful submission displays a case number and creates a pending review. Authorised Realm Hub reviewers assess the report and its private evidence.</p>
-<p>An approved report can create an active Realm Hub record. A denied or expired report creates no ban. Track the outcome through <a href="../../../global-ban/reporting-players/#track-your-reports">Your Reports</a>.</p>
-<blockquote>
-<p><strong>Privacy:</strong> Evidence begins as private review material and becomes public only when specifically approved for display. Submit only relevant evidence and remove unrelated personal information, credentials, or content reviewers do not need.</p>
-</blockquote>
-<h2 id="common-issues">Common Issues</h2>
-<h3 id="the-command-shows-outdated-options">The command shows outdated options</h3>
-<p>Close Discord&#x27;s command menu and reopen it. If the refreshed command remains unavailable, use the website report route at <code translate="no" v-pre>/ban-list/report</code>.</p>
-<h3 id="the-player-cannot-be-found">The player cannot be found</h3>
-<p>Re-enter the exact Microsoft/Xbox gamertag and verify its spelling. Confirm the avatar, gamertag, and XUID in the private confirmation.</p>
-<h3 id="evidence-is-rejected">Evidence is rejected</h3>
-<p>Confirm the file format, extension, individual size, combined size, and attachment count meet the documented limits.</p>
-<h3 id="the-report-is-blocked-as-a-duplicate">The report is blocked as a duplicate</h3>
-<p>Open <a href="../../../global-ban/reporting-players/#track-your-reports">Your Reports</a> and wait for the existing pending case to be decided or expire.</p>
-<h3 id="the-confirmation-expired">The confirmation expired</h3>
-<p>Run <code translate="no" v-pre>/db report</code> again. Nothing was submitted unless <strong>Submit Report</strong> completed and a case number was shown.</p>
-<h3 id="submission-fails">Submission fails</h3>
-<p>Keep the original evidence and retry later. Do not assume that a failed or pending interaction created a case.</p>
-<h2 id="related-pages">Related Pages</h2>
-<ul>
-<li><a href="../../../global-ban/reporting-players/">Reporting Players</a></li>
-<li><a href="../../../global-ban/overview/">Global Ban Overview</a></li>
-<li><a href="../lookup/"><code translate="no" v-pre>/banlist lookup</code></a></li>
-<li><a href="../../realm/ban/"><code translate="no" v-pre>/realm ban</code></a></li>
-<li><a href="../../troubleshooting/">Command Troubleshooting</a></li>
-</ul>
+<p>Run the command in a Discord server. Unlike the native Realm banlist commands, it does not require a connected server account, a custom Realm Bot role permission, or Premium.</p>
+<h2 id="after-submission">After Submission</h2>
+<p>Keep the case number and check <a href="../../../global-ban/reporting-players/#track-your-reports">Your Reports</a> before retrying. If Realm Bot reports an existing active ban, it shows the existing case rather than creating another. An authorised reviewer decides whether a pending report becomes a Realm Hub record.</p>
+<p>See <a href="../../../global-ban/reporting-players/">Reporting Players</a> for website evidence requirements, reporting limits and case statuses.</p>
 <div id="retype-backlinks">
     <h2>See also</h2>
 <div class="card-compact-group">
@@ -419,10 +305,10 @@
                     </div>
             
                     <div class="w-1/2">
-                        <a class="px-5 py-4 -mx-px h-full flex items-center justify-end break-normal font-medium text-body-link border border-base-border hover:border-base-border-hover rounded-r-lg transition-colors duration-150 relative hover:z-5" href="../../../commands/player/">
+                        <a class="px-5 py-4 -mx-px h-full flex items-center justify-end break-normal font-medium text-body-link border border-base-border hover:border-base-border-hover rounded-r-lg transition-colors duration-150 relative hover:z-5" href="../../../commands/banlist/db-lookup/">
                             <span>
                                 <span class="block text-xs font-normal text-right text-base-text-muted">Next</span>
-                                <span class="block mt-1">Player</span>
+                                <span class="block mt-1">/db lookup</span>
                             </span>
                             <svg xmlns="http://www.w3.org/2000/svg" class="ml-3" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" overflow="visible"><path d="M19.92 12.38a1 1 0 00-.22-1.09l-7-7a.996.996 0 10-1.41 1.41l5.3 5.3H5c-.55 0-1 .45-1 1s.45 1 1 1h11.59l-5.29 5.29a.996.996 0 000 1.41c.19.2.44.3.7.3s.51-.1.71-.29l7-7c.09-.09.16-.21.21-.33z" /><path fill="none" d="M0 0h24v24H0z" /></svg>
                         </a>

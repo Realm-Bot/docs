@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849836229564">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849837907890">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -44,11 +44,11 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="../../favicon.ico" />
-    <link href="../../resources/css/retype.css?v=4.6.0.849836229564" rel="stylesheet">
+    <link href="../../resources/css/retype.css?v=4.6.0.849837907890" rel="stylesheet">
 
-    <script data-cfasync="false" src="../../resources/js/config.js?v=4.6.0.849836229564" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../../resources/js/config.js?v=4.6.0.849837907890" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../../resources/js/lunr.js?v=4.6.0.849836229564" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../../resources/js/lunr.js?v=4.6.0.849837907890" data-turbo-eval="false" defer></script>
 </head>
 <body>
     <div id="retype-app" class="relative text-base antialiased text-base-text bg-base-bg font-body">
@@ -223,11 +223,21 @@
 <li>Use <strong>Search commands</strong> to find an individual command and switch it off. To disable a whole category, use <strong>Disable all</strong> beside its name.</li>
 <li>To restore access, switch the command back on or use the category&#x27;s <strong>Enable all</strong> control.</li>
 </ol>
-<p>Disabled commands <strong>still appear in Discord</strong>, but Realm Bot refuses to run them anywhere in that server. Disabling a command does not switch off the Realm module. To keep the command available only to certain roles, leave it enabled here and configure <a href="../server-permissions/">Server Permissions</a> instead.</p>
+<p>Disabled commands <strong>still appear in Discord</strong>, but Realm Bot refuses to run them anywhere in that server. Disabling a command does not switch off the Realm module. For commands that check role permissions, leave the command enabled and configure <a href="../server-permissions/">Server Permissions</a>. For <a href="../../commands/player/lookup/">Player Lookup</a>, use Discord&#x27;s application-command permissions instead.</p>
 <hr>
 <div id="retype-backlinks">
     <h2>See also</h2>
 <div class="card-compact-group">
+<div class="card-compact-container">
+    <a href="/commands/player/lookup/" class="group card-compact no-link">
+        <div class="card-compact-body">
+            <div class="card-compact-header">
+                <span class="card-compact-title">/player lookup</span>
+            </div>
+            <p class="card-compact-description">Retrieve enriched live player details when available, with a potentially older stored fallback.</p>
+        </div>
+    </a>
+</div>
 <div class="card-compact-container">
     <a href="/commands/realm/players/" class="group card-compact no-link">
         <div class="card-compact-body">

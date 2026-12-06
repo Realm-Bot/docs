@@ -11,7 +11,7 @@ The optional `realm` argument selects one Realm. If omitted, every Realm associa
 ## Requirements
 
 - The Discord server must be connected to a Microsoft/Xbox account.
-- Realm Bot Premium must be active.
+- No Premium subscription is required to request disconnection.
 - The member must have `command.world.leave`, or be a Discord Administrator.
 
 ## Operational Impact

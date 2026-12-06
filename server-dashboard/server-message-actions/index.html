@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849836229564">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849837907890">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -44,11 +44,11 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="../../favicon.ico" />
-    <link href="../../resources/css/retype.css?v=4.6.0.849836229564" rel="stylesheet">
+    <link href="../../resources/css/retype.css?v=4.6.0.849837907890" rel="stylesheet">
 
-    <script data-cfasync="false" src="../../resources/js/config.js?v=4.6.0.849836229564" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../../resources/js/config.js?v=4.6.0.849837907890" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../../resources/js/lunr.js?v=4.6.0.849836229564" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../../resources/js/lunr.js?v=4.6.0.849837907890" data-turbo-eval="false" defer></script>
 </head>
 <body>
     <div id="retype-app" class="relative text-base antialiased text-base-text bg-base-bg font-body">
@@ -216,6 +216,7 @@
 <li><code translate="no" v-pre>{user}</code> - the staff member or account that performed the action</li>
 <li><code translate="no" v-pre>{target}</code> - the player who received the action</li>
 <li><code translate="no" v-pre>{reason}</code> - the reason provided (if any)</li>
+<li><code translate="no" v-pre>{proof}</code> - the supplied attachment URL, or <code translate="no" v-pre>No proof passed</code> if none was provided. The recipient sees this value; do not include staff-only evidence.</li>
 <li><code translate="no" v-pre>{length}</code> - the action duration (if applicable)</li>
 <li><code translate="no" v-pre>{guild}</code> - your Discord server name/identifier</li>
 <li><code translate="no" v-pre>{realm}</code> - the Realm name/context</li>
@@ -298,7 +299,7 @@
 </ul>
 <h3 id="variables-are-showing-literally-not-replaced">Variables are showing literally (not replaced)</h3>
 <ul>
-<li>Ensure variables match the supported format exactly: <code translate="no" v-pre>{user}</code>, <code translate="no" v-pre>{target}</code>, <code translate="no" v-pre>{reason}</code>, <code translate="no" v-pre>{length}</code>, <code translate="no" v-pre>{guild}</code>, <code translate="no" v-pre>{realm}</code>.</li>
+<li>Ensure variables match the supported format exactly: <code translate="no" v-pre>{user}</code>, <code translate="no" v-pre>{target}</code>, <code translate="no" v-pre>{reason}</code>, <code translate="no" v-pre>{length}</code>, <code translate="no" v-pre>{guild}</code>, <code translate="no" v-pre>{realm}</code>, <code translate="no" v-pre>{proof}</code>.</li>
 <li>Avoid extra spaces inside braces (e.g., <code translate="no" v-pre>{ reason }</code>).</li>
 </ul>
 <hr>

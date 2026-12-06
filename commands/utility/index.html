@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849836229564">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849837907890">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -38,11 +38,11 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="../../favicon.ico" />
-    <link href="../../resources/css/retype.css?v=4.6.0.849836229564" rel="stylesheet">
+    <link href="../../resources/css/retype.css?v=4.6.0.849837907890" rel="stylesheet">
 
-    <script data-cfasync="false" src="../../resources/js/config.js?v=4.6.0.849836229564" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../../resources/js/config.js?v=4.6.0.849837907890" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../../resources/js/lunr.js?v=4.6.0.849836229564" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../../resources/js/lunr.js?v=4.6.0.849837907890" data-turbo-eval="false" defer></script>
 </head>
 <body>
     <div id="retype-app" class="relative text-base antialiased text-base-text bg-base-bg font-body">
@@ -178,18 +178,24 @@
 
 <div id="retype-page-description" class="description-display text-description font-description leading-description mb-description-margin-bottom mt-description-margin-top tracking-description text-transform-description">Connect Realm Bot, open service resources, review subscription information, and view bot status.</div>
 <p>Utility commands cover server setup, service links, subscriptions, and operational information.</p>
-<p>Public link commands do not require a connected server account or a Realm Bot command permission, although they still run in a Discord server. Connect, disconnect, and bot information have their own permission requirements.</p>
+<p>Public link commands do not require a connected server account or a Realm Bot command permission, although they still run in a Discord server. <code translate="no" v-pre>/botinfo</code> also runs without a custom role check. Connect and disconnect have separate requirements.</p>
 <h2 id="setup">Setup</h2>
 <ul>
 <li><a href="connect/"><code translate="no" v-pre>/connect</code></a></li>
 <li><a href="disconnect/"><code translate="no" v-pre>/disconnect</code></a></li>
+</ul>
+<h2 id="preferences">Preferences</h2>
+<ul>
+<li><a href="config/"><code translate="no" v-pre>/config</code></a> - show or hide XUIDs for your account.</li>
+<li><a href="language/"><code translate="no" v-pre>/language</code></a> - set or reset the language of personal and server replies.</li>
 </ul>
 <h2 id="links-and-support">Links and Support</h2>
 <ul>
 <li><a href="dashboard/"><code translate="no" v-pre>/dashboard</code></a></li>
 <li><a href="help/"><code translate="no" v-pre>/help</code></a></li>
 <li><a href="invite/"><code translate="no" v-pre>/invite</code></a></li>
-<li><a href="premium/"><code translate="no" v-pre>/premium</code></a></li>
+<li><a href="premium/"><code translate="no" v-pre>/premium</code></a> - open subscription information or claim a gift.</li>
+<li><a href="../../realm-modules/live-map/"><code translate="no" v-pre>/map</code></a> - open the selected Realm&#x27;s Live Map or its settings.</li>
 </ul>
 <h2 id="diagnostics">Diagnostics</h2>
 <ul>

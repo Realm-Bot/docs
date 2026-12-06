@@ -23,6 +23,6 @@ Use **Compact Display** if staff do not need the extra profile details. Changing
 2. Use **Search commands** to find an individual command and switch it off. To disable a whole category, use **Disable all** beside its name.
 3. To restore access, switch the command back on or use the category's **Enable all** control.
 
-Disabled commands **still appear in Discord**, but Realm Bot refuses to run them anywhere in that server. Disabling a command does not switch off the Realm module. To keep the command available only to certain roles, leave it enabled here and configure [Server Permissions](server-permissions.md) instead.
+Disabled commands **still appear in Discord**, but Realm Bot refuses to run them anywhere in that server. Disabling a command does not switch off the Realm module. For commands that check role permissions, leave the command enabled and configure [Server Permissions](server-permissions.md). For [Player Lookup](../Commands/Player/lookup.md), use Discord's application-command permissions instead.
 
 ---

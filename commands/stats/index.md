@@ -2,7 +2,7 @@
 
 Stats commands expose progression recorded by the [Leveling System](<../../Realm Modules/leveling-system.md>). They are separate from Realm activity history and the Scoreboard Leaderboards module.
 
-Both commands require a connected server but do not use Realm Bot's custom command-role permission map and do not require Premium.
+Neither command requires Premium or a custom Realm Bot role. `/rank` requires a connected server; `/leaderboard` can return the server link even when there is no linked Xbox account or ranking data.
 
 ## Commands
 

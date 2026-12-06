@@ -59,6 +59,11 @@ Select **View** beside the Realm you want to manage.
 - [Moderation Logs](server-mod-logs.md) - review past actions by player or action type.
 - [Invite Links](server-invites.md) - create and manage Realm invitations.
 
+### Insights
+
+- [Players](insights-players.md) - find a recorded player across this server's Realms or narrow the search to one Realm.
+- [Statistics](insights-statistics.md) - compare cumulative counts and recent activity trends by Realm.
+
 ### Realms
 A list of all connected Realms is shown at the bottom. Selecting a Realm expands its available Realm pages and configuration areas.
 

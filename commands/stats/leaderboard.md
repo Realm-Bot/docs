@@ -8,7 +8,7 @@ Provides a button linking to the current Discord server's public Realm Bot web l
 
 ## Requirements
 
-- The Discord server must be connected to a Microsoft/Xbox account.
+- Run the command in the Discord server whose leaderboard you want. A connected Xbox account is not required to get the link; ranks appear only if the server has recorded Leveling data.
 - No Realm Bot custom command-role permission is required.
 - Premium is not required.
 

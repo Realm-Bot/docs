@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849836229564">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849837907890">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -38,11 +38,11 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="../../favicon.ico" />
-    <link href="../../resources/css/retype.css?v=4.6.0.849836229564" rel="stylesheet">
+    <link href="../../resources/css/retype.css?v=4.6.0.849837907890" rel="stylesheet">
 
-    <script data-cfasync="false" src="../../resources/js/config.js?v=4.6.0.849836229564" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../../resources/js/config.js?v=4.6.0.849837907890" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../../resources/js/lunr.js?v=4.6.0.849836229564" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../../resources/js/lunr.js?v=4.6.0.849837907890" data-turbo-eval="false" defer></script>
 </head>
 <body>
     <div id="retype-app" class="relative text-base antialiased text-base-text bg-base-bg font-body">
@@ -180,7 +180,7 @@
 <p>Players can submit evidence-backed reports to the Realm Hub Global Ban review workflow through the website or the <code translate="no" v-pre>/db report</code> Discord command.</p>
 <p>A successful submission creates a <strong>pending review</strong>. It does not immediately ban the reported player.</p>
 <h2 id="report-through-the-website">Report Through the Website</h2>
-<p>Open <code translate="no" v-pre>/ban-list/report</code> and sign in with Discord. Website reporters do not need to link their own Microsoft/Xbox account.</p>
+<p>Open the <a href="https://dashboard.realmbot.dev/ban-list/report" class="outbound" target="_blank"><span>report form</span><svg xmlns="http://www.w3.org/2000/svg" class="retype-outbound-trigger docs-icon ml-1" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><g fill="currentColor"><path d="M15.5 2.25a.75.75 0 0 1 .75-.75h5.5a.75.75 0 0 1 .75.75v5.5a.75.75 0 0 1-1.5 0V4.06l-6.22 6.22a.75.75 0 1 1-1.06-1.06L19.94 3h-3.69a.75.75 0 0 1-.75-.75Z"/><path d="M2.5 4.25c0-.966.784-1.75 1.75-1.75h8.5a.75.75 0 0 1 0 1.5h-8.5a.25.25 0 0 0-.25.25v15.5c0 .138.112.25.25.25h15.5a.25.25 0 0 0 .25-.25v-8.5a.75.75 0 0 1 1.5 0v8.5a1.75 1.75 0 0 1-1.75 1.75H4.25a1.75 1.75 0 0 1-1.75-1.75V4.25Z"/></g></svg></a> and sign in with Discord. Website reporters do not need to link their own Microsoft/Xbox account.</p>
 <ol>
 <li>Enter the player&#x27;s exact Microsoft/Xbox gamertag.</li>
 <li>Select <strong>Find Player</strong>.</li>
@@ -192,59 +192,9 @@
 </ol>
 <p>Keep the case number to track the report.</p>
 <p>Website explanations must contain meaningful context and be between <strong>40 and 4,000 characters</strong>.</p>
-<p>For additional website guidance, open <code translate="no" v-pre>/help/database-reports</code>.</p>
 <h2 id="report-through-discord">Report Through Discord</h2>
-<p>In a fully connected Discord server, use:</p>
-<p><code translate="no" v-pre>/db report</code></p>
-<retype-table copy-text="| Field | Requirement |
-|---|---|
-| `user` | Exact Microsoft/Xbox gamertag |
-| `category` | Required report category |
-| `details` | Clear explanation between 40 and 1,000 characters |
-| `evidence` | Required screenshot |
-| `evidence_2` | Optional additional screenshot |
-| `evidence_3` | Optional additional screenshot |">
-<div class="table-wrapper scrollbar overflow-hidden">
-<table class="comfortable">
-<thead>
-<tr>
-<th>Field</th>
-<th>Requirement</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><code translate="no" v-pre>user</code></td>
-<td>Exact Microsoft/Xbox gamertag</td>
-</tr>
-<tr>
-<td><code translate="no" v-pre>category</code></td>
-<td>Required report category</td>
-</tr>
-<tr>
-<td><code translate="no" v-pre>details</code></td>
-<td>Clear explanation between 40 and 1,000 characters</td>
-</tr>
-<tr>
-<td><code translate="no" v-pre>evidence</code></td>
-<td>Required screenshot</td>
-</tr>
-<tr>
-<td><code translate="no" v-pre>evidence_2</code></td>
-<td>Optional additional screenshot</td>
-</tr>
-<tr>
-<td><code translate="no" v-pre>evidence_3</code></td>
-<td>Optional additional screenshot</td>
-</tr>
-</tbody>
-</table>
-</div>
-</retype-table>
-<p>Realm Bot resolves the account and presents a private confirmation containing the avatar, gamertag, XUID, category, explanation, and evidence preview.</p>
-<p>Select <strong>Submit Report</strong> to create the case or <strong>Cancel</strong> to abandon it. No case exists before <strong>Submit Report</strong> is selected, and the confirmation expires after ten minutes.</p>
-<p>If the command is missing or displays outdated options, close and reopen Discord&#x27;s command menu. If it remains unavailable, use the website report page.</p>
-<p>See the full <a href="../../commands/banlist/report/"><code translate="no" v-pre>/db report</code> command reference</a>.</p>
+<p>Run <a href="../../commands/banlist/report/"><code translate="no" v-pre>/db report &lt;user&gt; &lt;reason&gt; &lt;category&gt; [evidence]</code></a> in a Discord server. Give the gamertag or XUID, the reason and a category. The optional evidence field accepts text, not image attachments. A connected Realm or custom Realm Bot role is not required.</p>
+<p><strong>Check the target and reason before sending.</strong> A valid submission creates the review case immediately, without a second confirmation. The reply shows the target, reason and case number in the channel; do not assume it is private. Use the website form above to submit screenshots for review.</p>
 <h2 id="report-categories">Report Categories</h2>
 <p>Reports use broad categories so reviewers can determine the exact classification from the incident:</p>
 <ul>
@@ -255,7 +205,7 @@
 <li><strong>Other</strong></li>
 </ul>
 <p>Choose the closest category. Do not select <strong>Other</strong> for an incident already covered by a named option.</p>
-<h2 id="evidence-requirements">Evidence Requirements</h2>
+<h2 id="website-evidence-requirements">Website Evidence Requirements</h2>
 <retype-table copy-text="| Requirement | Limit |
 |---|---|
 | Supported formats | PNG, JPG, JPEG, WebP, and GIF |
@@ -300,7 +250,7 @@
 <p>Choose images that show the player, the incident and its surrounding context.</p>
 <p>Avoid unrelated screenshots, duplicates, or edited evidence that changes the original meaning.</p>
 <h2 id="evidence-privacy">Evidence Privacy</h2>
-<p>Submitted evidence begins as private review material. It appears on a public Realm Hub record only when specifically approved for public display.</p>
+<p>Images submitted through the website start as private review material. This does not make a Discord command reply private. It appears on a public Realm Hub record only when specifically approved for public display.</p>
 <p>Before submitting:</p>
 <ul>
 <li>Remove unrelated personal information.</li>
@@ -381,9 +331,8 @@
 <p>Open <doc-anchor-trigger to="#track-your-reports">Your Reports</doc-anchor-trigger> and wait for the existing pending report to be decided or expire.</p>
 <h3 id="a-recent-report-is-missing">A recent report is missing</h3>
 <ul>
-<li>Confirm the final <strong>Submit Report</strong> action was completed.</li>
+<li>On the website, confirm you completed <strong>Submit Report</strong>. On Discord, check the command reply for a case number.</li>
 <li>Sign in with the same Discord account used for the submission.</li>
-<li>Check whether the confirmation expired before submission.</li>
 <li>Keep the original evidence if the submission may have failed.</li>
 </ul>
 <h3 id="a-report-remains-pending">A report remains pending</h3>
@@ -397,7 +346,7 @@
 <li>Realm protection updates are asynchronous.</li>
 <li>Confirm the Realm has Global Ban protection enabled.</li>
 <li>Confirm the approved category is enabled for that Realm.</li>
-<li>Use <strong>Check Global Ban Database</strong> and <strong>Check Realm</strong> on the Realm Banlist page.</li>
+<li>On <strong>Realm &gt; Tools &gt; Ban List</strong>, check the <strong>Official Database / Realm Hub</strong> switch and use <strong>Refresh</strong> to reload the displayed status.</li>
 <li>Verify the result against the Realm&#x27;s native banlist.</li>
 </ul>
 <h3 id="a-report-expired">A report expired</h3>
@@ -444,6 +393,16 @@
                 <span class="card-compact-title">Global Ban Overview</span>
             </div>
             <p class="card-compact-description">Understand the Realm Hub Global Ban Database, its public features, source boundaries, and moderation lifecycle.</p>
+        </div>
+    </a>
+</div>
+<div class="card-compact-container">
+    <a href="/troubleshooting/support/" class="group card-compact no-link">
+        <div class="card-compact-body">
+            <div class="card-compact-header">
+                <span class="card-compact-title">Support and Suggestions</span>
+            </div>
+            <p class="card-compact-description">Open a dashboard support ticket, follow up on a reply or submit a feature suggestion.</p>
         </div>
     </a>
 </div>

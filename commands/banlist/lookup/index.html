@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849836229564">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849837907890">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -38,11 +38,11 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="../../../favicon.ico" />
-    <link href="../../../resources/css/retype.css?v=4.6.0.849836229564" rel="stylesheet">
+    <link href="../../../resources/css/retype.css?v=4.6.0.849837907890" rel="stylesheet">
 
-    <script data-cfasync="false" src="../../../resources/js/config.js?v=4.6.0.849836229564" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../../../resources/js/config.js?v=4.6.0.849837907890" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../../../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../../../resources/js/lunr.js?v=4.6.0.849836229564" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../../../resources/js/lunr.js?v=4.6.0.849837907890" data-turbo-eval="false" defer></script>
 </head>
 <body>
     <div id="retype-app" class="relative text-base antialiased text-base-text bg-base-bg font-body">
@@ -236,7 +236,7 @@
 <blockquote>
 <p><strong>Current limitation:</strong> An official Realm API failure can produce an incomplete result or make a blocked player appear unblocked. Verify important decisions against the Realm&#x27;s official blocklist.</p>
 </blockquote>
-<p>This command does not check Realm Bot Global Ban. Use <a href="../report/"><code translate="no" v-pre>/db report</code></a> to submit evidence for Global Ban review.</p>
+<p>For a Realm Hub case rather than a native ban, use <a href="../db-lookup/"><code translate="no" v-pre>/db lookup</code></a>. Use <a href="../report/"><code translate="no" v-pre>/db report</code></a> to submit evidence for Global Ban review.</p>
 <h2 id="related-commands">Related Commands</h2>
 <ul>
 <li><a href="../all/"><code translate="no" v-pre>/banlist all</code></a></li>
@@ -258,12 +258,12 @@
     </a>
 </div>
 <div class="card-compact-container">
-    <a href="/commands/banlist/report/" class="group card-compact no-link">
+    <a href="/commands/banlist/db-lookup/" class="group card-compact no-link">
         <div class="card-compact-body">
             <div class="card-compact-header">
-                <span class="card-compact-title">/db report</span>
+                <span class="card-compact-title">/db lookup</span>
             </div>
-            <p class="card-compact-description">Submit an evidence-backed Minecraft player report for Realm Hub Global Ban review.</p>
+            <p class="card-compact-description">Check for a current Realm Hub case by gamertag or Xbox user ID.</p>
         </div>
     </a>
 </div>
@@ -294,6 +294,16 @@
                 <span class="card-compact-title">Banlist Commands</span>
             </div>
             <p class="card-compact-description">Inspect official Minecraft Realm blocklists and submit players for Realm Bot Global Ban review.</p>
+        </div>
+    </a>
+</div>
+<div class="card-compact-container">
+    <a href="/global-ban/realm-protection/" class="group card-compact no-link">
+        <div class="card-compact-body">
+            <div class="card-compact-header">
+                <span class="card-compact-title">Realm Protection</span>
+            </div>
+            <p class="card-compact-description">Configure which active Realm Hub Global Ban categories Realm Bot applies to a connected Realm.</p>
         </div>
     </a>
 </div>

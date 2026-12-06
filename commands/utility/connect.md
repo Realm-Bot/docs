@@ -27,14 +27,13 @@ Realm Bot:
 
 1. Refreshes the Realms available through the linked Microsoft/Xbox account.
 2. Associates the Discord server with that account.
-3. Registers the server's Realm Bot slash commands.
-4. Reports the connected Realms.
+3. Reports the connected Realms.
 
 If one Realm is missing, check **Account settings > Realms > Your Realms** before disconnecting the account. See [Hide or Restore a Realm](../../setup.md#hide-or-restore-a-realm) for applying a visibility change and rejoining a restored Realm.
 
 Ensure each Realm has usable access or invite information, commonly a permanent official code where the configured workflow requires one.
 
-Command registration can take a short time after the response. If the Realm list cannot be refreshed, check the linked Xbox account, the Bedrock Realm and its permanent invite code. Relink the account if the refresh continues to fail.
+Do not rerun `/connect` to register a missing slash command; command registration is separate from linking the server. If the Realm list cannot be refreshed, check the linked Xbox account, the Bedrock Realm and its permanent invite code. Relink the account if the refresh continues to fail.
 
 ## Related Commands
 

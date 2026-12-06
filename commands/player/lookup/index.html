@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849836229564">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849837907890">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -38,11 +38,11 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="../../../favicon.ico" />
-    <link href="../../../resources/css/retype.css?v=4.6.0.849836229564" rel="stylesheet">
+    <link href="../../../resources/css/retype.css?v=4.6.0.849837907890" rel="stylesheet">
 
-    <script data-cfasync="false" src="../../../resources/js/config.js?v=4.6.0.849836229564" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../../../resources/js/config.js?v=4.6.0.849837907890" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../../../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../../../resources/js/lunr.js?v=4.6.0.849836229564" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../../../resources/js/lunr.js?v=4.6.0.849837907890" data-turbo-eval="false" defer></script>
 </head>
 <body>
     <div id="retype-app" class="relative text-base antialiased text-base-text bg-base-bg font-body">
@@ -228,7 +228,7 @@
 <ul>
 <li>The Discord server must be connected to a Microsoft/Xbox account.</li>
 <li>Realm Bot Premium must be active.</li>
-<li>The member must have <code translate="no" v-pre>command.player.lookup</code>, or be a Discord Administrator.</li>
+<li>No custom Realm Bot role permission is checked for this command.</li>
 <li>Live enriched data requires the Relay Account to be online with a compatible GameTest Pack.</li>
 <li><strong>Beta APIs</strong> must be enabled where required by the installed GameTest Pack.</li>
 </ul>
@@ -250,7 +250,7 @@
 <p><strong>Current limitation:</strong> Stored data may be older, incomplete, or shaped differently from a live result. Do not treat an offline location or inventory as current.</p>
 </blockquote>
 <h2 id="privacy">Privacy</h2>
-<p>Location, tags, and inventory can be sensitive moderation data. Grant <code translate="no" v-pre>command.player.lookup</code> only to trusted staff and run the command in a restricted channel where appropriate.</p>
+<p>Coordinates, tags and inventory can reveal private player information. To limit who can run lookup, restrict the command through Discord&#x27;s application-command permissions, or <a href="../../../server-dashboard/server-command-settings/#enabled-commands">disable it for the server</a>. The Player Lookup switch in Realm Bot&#x27;s role editor does not restrict this command. Using it in a staff channel does not prevent members from running it elsewhere.</p>
 <h2 id="common-issues">Common Issues</h2>
 <h3 id="live-data-cannot-be-retrieved">Live data cannot be retrieved</h3>
 <p>Confirm the player is online, the Relay Account is connected, the GameTest Pack is compatible, and required Beta APIs are enabled.</p>
@@ -276,12 +276,42 @@
     </a>
 </div>
 <div class="card-compact-container">
+    <a href="/server-dashboard/server-command-settings/" class="group card-compact no-link">
+        <div class="card-compact-body">
+            <div class="card-compact-header">
+                <span class="card-compact-title">Command Settings</span>
+            </div>
+            <p class="card-compact-description">Enable or disable commands for a Discord server and choose how much player information to display.</p>
+        </div>
+    </a>
+</div>
+<div class="card-compact-container">
+    <a href="/server-dashboard/server-permissions/" class="group card-compact no-link">
+        <div class="card-compact-body">
+            <div class="card-compact-header">
+                <span class="card-compact-title">Permissions</span>
+            </div>
+            <p class="card-compact-description">Control which Discord roles can use specific Realm Bot commands by assigning granular permissions per role.</p>
+        </div>
+    </a>
+</div>
+<div class="card-compact-container">
     <a href="/commands/player/" class="group card-compact no-link">
         <div class="card-compact-body">
             <div class="card-compact-header">
                 <span class="card-compact-title">Player Commands</span>
             </div>
             <p class="card-compact-description">Retrieve enriched live player information or the most recent stored fallback record.</p>
+        </div>
+    </a>
+</div>
+<div class="card-compact-container">
+    <a href="/server-dashboard/insights-players/" class="group card-compact no-link">
+        <div class="card-compact-body">
+            <div class="card-compact-header">
+                <span class="card-compact-title">Server Insights: Players</span>
+            </div>
+            <p class="card-compact-description">Search recorded players across the Realms connected to one Discord server.</p>
         </div>
     </a>
 </div>
