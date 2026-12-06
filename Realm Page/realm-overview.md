@@ -81,5 +81,5 @@ Recent Activity shows account names, session duration when available, and how re
 - [Server Performance](server-performance.md) (live metrics and recent history for Minecraft Realms Pro)
 - **Bot Join Settings** (how the Relay Account joins)
 - **Gametest Pack Management** (required for certain advanced features)
-- [Realm Modules](<../Realm Modules/overview.md>) (Chat Relay, Realm Console, Bot Detection, Member Gate, Realm Security, Skin Filtering, Leveling, Scoreboards, Live Playerlist, Vanity URL)
+- [Realm Modules](<../Realm Modules/overview.md>) (Chat Relay, Realm Console, Bot Detection, Member Gate, Realm Security, Skin Filtering, Leveling, Scoreboards, Live Playerlist, [Live Map](<../Realm Modules/live-map.md>), Vanity URL)
 - [Realm Stories](../Tools/realm-stories.md) (Story Feed posts, screenshots, and supported Realm events in Discord)

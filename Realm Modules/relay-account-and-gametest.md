@@ -19,7 +19,7 @@ The **Relay Account** is the Microsoft/Xbox account Realm Bot uses to join the s
 - An alternative account can be selected when that account has access to the Realm.
 - The account must remain connected for live modules to operate.
 - Commands that require elevated in-game access need sufficient operator permissions and, where applicable, cheats enabled.
-- An active Realm Bot Premium subscription is required for the connected Relay Account workflow.
+- The standard connection requires Realm Bot Premium. Eligible free accounts can use a [Live Map](live-map.md) connection for mapping, but not for in-game commands.
 
 Realm maintenance, session disconnects or expired Microsoft/Xbox authentication can temporarily stop connection-dependent features.
 
@@ -39,6 +39,8 @@ The **Realm Bot GameTest Pack** provides an in-game bridge for features such as 
 | Player Lookup enriched live data           | Conditional       | Yes for live data                           |
 | Tebex empty-slot conditions                | Conditional       | Yes                                         |
 | Live Playerlist, Leveling System           | No                | Yes                                         |
+| Live Map terrain updates                   | No                | Yes; a map-only connection is sufficient    |
+| Live Map player coordinates                | Yes               | Yes; a map-only connection is sufficient    |
 | Bot Detection, Member Gate, Skin Filtering | No                | Yes                                         |
 | Realm Console                              | No                | Yes                                         |
 | Realm Stories                              | No                | No; linked account access is still required |
@@ -74,7 +76,7 @@ Removing the pack stops GameTest-dependent features until it is installed again.
 - Confirm the correct Realm and active slot are selected.
 - Verify the owner or alternative account still has Realm access.
 - Reconnect the Microsoft/Xbox account if authentication has expired.
-- Confirm an active Premium subscription is available.
+- Check the Premium subscription for a standard connection, or the linked Realm owner's beta access for a free Live Map connection.
 
 ### GameTest requests fail or data is unavailable
 

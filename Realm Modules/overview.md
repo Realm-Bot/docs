@@ -38,7 +38,7 @@ Choose how the Relay Account joins this Realm.
 
 > **Important:** Many modules (for example, Chat Relay, Realm Console, Bot Detection, Member Gate, Skin Filtering, and Realm Security) require an in-game Relay Account to perform actions or receive live events. If the bot is not in-game, these modules may not function.
 
-An active Realm Bot Premium subscription is required for the connected Relay Account workflow. Connection-dependent features may pause during Realm disconnections or Microsoft/Xbox authentication failures.
+An active Realm Bot Premium subscription is required for the standard Relay Account connection. Eligible free accounts can use a map-only connection for [Live Map](live-map.md). Connection-dependent features may pause during Realm disconnections or Microsoft/Xbox authentication failures.
 
 ---
 
@@ -73,6 +73,7 @@ Select **Configure** beside the module you want to change.
 - **Bot Detection** - mitigation for malicious bot accounts, including an Experimental mode for stricter detection
 - **Chat Relay** - a two-way chat bridge with category-specific channels, custom messages, Fun Mode, and Anti-Spam
 - **Leveling System** - chat and online-activity XP with persistent rankings and configurable announcements
+- [Live Map](live-map.md) - share mapped terrain in all three dimensions, with optional player locations and landmarks
 - **Live Playerlist** - automatically publish and refresh a Discord view of which players are online
 - **Member Gate** - rule-based entry moderation using device, gamerscore, social metrics, and private-title-history checks
 - **Realm Console** - run Minecraft commands through a secured Discord console channel

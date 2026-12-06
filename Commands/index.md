@@ -48,6 +48,8 @@ Discord displays command arguments as named fields. Examples such as `realm:<sel
 
 For the central review system and custom-list format, see [Global Ban](<../Global Ban/index.md>).
 
+Use `/map` in a connected server to open a Realm's [Live Map](<../Realm Modules/live-map.md>) or its dashboard settings.
+
 For `/realm lockdown`, `/realm unlock`, and the `/watchlist add`, `/watchlist list`, and `/watchlist remove` commands, see [Realm Security](<../Realm Modules/realm-security.md>). These commands require Premium and the relevant staff permissions.
 
 For shared error guidance, see [Command Troubleshooting](troubleshooting.md).
