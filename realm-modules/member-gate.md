@@ -35,7 +35,7 @@ Players affected by this reason should follow [Private Title History troubleshoo
 
 ## Requirements
 
-- An active Realm Bot Premium subscription
+- An active Realm Bot [!badge Premium|warning] subscription
 - Member Gate enabled for the correct Realm
 - A Relay Account connected to and present in the Realm
 - Access to the player's Xbox profile information

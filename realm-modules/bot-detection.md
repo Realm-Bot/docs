@@ -18,7 +18,7 @@ The dashboard's master enable control is currently limited. Treat the available 
 
 Bot Detection requires:
 
-- An active Realm Bot Premium subscription
+- An active Realm Bot [!badge Premium|warning] subscription
 - A Relay Account connected to and present in the correct Realm
 - A healthy Realm event connection
 - A configured Automod logging channel for staff visibility

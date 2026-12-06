@@ -1,6 +1,6 @@
 # Realm Security
 
-Realm Security provides two **Realm Bot Premium** features: **Lockdown**, which restricts who can remain in a Realm, and **Watchlist**, which alerts staff when selected players join.
+Realm Security provides two Realm Bot [!badge Premium|warning] features: **Lockdown**, which restricts who can remain in a Realm, and **Watchlist**, which alerts staff when selected players join.
 
 Open **Automod > Security** for the selected Realm in the dashboard. Lockdown and Watchlist have separate tabs and enable switches, and their settings apply only to that Realm.
 

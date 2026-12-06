@@ -17,7 +17,7 @@ For example, sending `gamemode c @a` in the console channel attempts to put **ev
 ## Requirements
 
 - A configured **Relay Account** connected in-game.
-- An active Realm Bot Premium subscription.
+- An active Realm Bot [!badge Premium|warning] subscription.
 - Sufficient in-game operator and command privileges for the intended commands.
 - A designated Discord channel selected as the Realm Console.
 

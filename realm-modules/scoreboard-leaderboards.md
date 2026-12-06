@@ -14,7 +14,7 @@ Publish the rankings for a Minecraft scoreboard objective in a Discord channel. 
 
 - The **Relay Account** to be actively **in-game**.
 - The **Realm Bot GameTest Pack** installed and current.
-- An active Realm Bot Premium subscription.
+- An active Realm Bot [!badge Premium|warning] subscription.
 - At least one valid in-game **scoreboard objective** to display.
 
 ## How to Set Up

@@ -6,7 +6,7 @@ Tebex is a webstore and monetisation platform used by Minecraft communities to s
 
 ## Requirements
 
-- An active Realm Bot Premium subscription
+- An active Realm Bot [!badge Premium|warning] subscription
 - A Tebex store with a Minecraft Bedrock game server
 - A valid Tebex **Secret Key**
 - The Tebex module enabled for the correct Realm

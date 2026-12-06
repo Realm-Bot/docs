@@ -12,7 +12,7 @@ Skin Filtering is currently a [!badge Beta|info] feature. Some false positives m
 
 - The Realm Bot **Relay Account** to be **in-game**
 - Skin Filtering enabled within the Realm's modules section
-- An active Realm Bot Premium subscription
+- An active Realm Bot [!badge Premium|warning] subscription
 
 The GameTest Pack is not required for Skin Filtering. Players on the Realm Bot allowlist are intended to bypass filtering.
 

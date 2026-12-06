@@ -12,7 +12,7 @@ Do not use a public button for destructive world, member, or access-control acti
 
 ## Requirements
 
-- An active Realm Bot Premium subscription
+- An active Realm Bot [!badge Premium|warning] subscription
 - A selected Discord destination channel
 - **View Channel**, **Send Messages**, **Embed Links**, and **Read Message History** for Realm Bot
 - A connected Relay Account for Realm-action buttons

@@ -52,7 +52,7 @@ The Chat Relay output toggle does not independently govern Leveling XP. The **Le
 ## Requirements
 
 - A Realm connected to Realm Bot via the authorised account-linking flow
-- An active Realm Bot Premium subscription
+- An active Realm Bot [!badge Premium|warning] subscription
 - A Relay Account connected to and present in the Realm
 - A Discord destination channel for each enabled message category
 - A working Realm Bot GameTest Pack when relaying player emotes

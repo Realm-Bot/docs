@@ -11,7 +11,7 @@ This command has no arguments.
 ## Requirements
 
 - The Discord server must be connected to a Microsoft/Xbox account.
-- Realm Bot Premium must be active.
+- Realm Bot [!badge Premium|warning] must be active.
 - The member must have `command.allowlist.list`, or be a Discord Administrator.
 
 ## Output

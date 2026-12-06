@@ -16,7 +16,7 @@ Retrieves detailed information about a player associated with a selected Realm. 
 ## Requirements
 
 - The Discord server must be connected to a Microsoft/Xbox account.
-- Realm Bot Premium must be active.
+- Realm Bot [!badge Premium|warning] must be active.
 - No custom Realm Bot role permission is checked for this command.
 - Live enriched data requires the Relay Account to be online with a compatible GameTest Pack.
 - **Beta APIs** must be enabled where required by the installed GameTest Pack.

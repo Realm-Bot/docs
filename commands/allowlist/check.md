@@ -11,7 +11,7 @@ The required `user` argument is the player's Xbox gamertag.
 ## Requirements
 
 - The Discord server must be connected to a Microsoft/Xbox account.
-- Realm Bot Premium must be active.
+- Realm Bot [!badge Premium|warning] must be active.
 - The member needs `command.allowlist.check` or Discord **Administrator** permission.
 
 The result is posted publicly in the channel where the command is used.

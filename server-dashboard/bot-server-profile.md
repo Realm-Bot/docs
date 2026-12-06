@@ -2,7 +2,7 @@
 
 Bot Server Profile lets you give Realm Bot a **custom avatar and nickname** in one Discord server. Use it to match your community's branding while keeping the bot's appearance in other servers independent.
 
-This is a **Realm Bot Premium** feature. It is configured from the server's **Overview** page and applies to the Discord server as a whole, rather than an individual Minecraft Realm.
+This is a Realm Bot [!badge Premium|warning] feature. It is configured from the server's **Overview** page and applies to the Discord server as a whole, rather than an individual Minecraft Realm.
 
 ![Bot Server Profile](../images/bot-server-profile.png)
 

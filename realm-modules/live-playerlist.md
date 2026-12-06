@@ -2,7 +2,7 @@
 
 Live Playerlist shows who's online in a Realm in one Discord message. Player joins, leaves, and Realm connection events trigger a refresh. Realm Bot also checks every **five minutes** as a fallback and replaces the message if the original is unavailable.
 
-An active Realm Bot Premium subscription is required. The connected Relay Account provides live updates. During a temporary disconnection, Realm Bot can use Microsoft's player list or a saved snapshot instead. The GameTest Pack and Beta APIs are not required.
+An active Realm Bot [!badge Premium|warning] subscription is required. The connected Relay Account provides live updates. During a temporary disconnection, Realm Bot can use Microsoft's player list or a saved snapshot instead. The GameTest Pack and Beta APIs are not required.
 
 ---
 

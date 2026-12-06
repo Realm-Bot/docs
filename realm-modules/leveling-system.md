@@ -49,7 +49,7 @@ Example:
 
 To use the Leveling System:
 
-- An active Realm Bot Premium subscription is required.
+- An active Realm Bot [!badge Premium|warning] subscription is required.
 - The module must be enabled for the correct Realm.
 - The Relay Account must be connected and receiving live Realm events.
 - Players must be online for online-activity awards or send an eligible in-game message for chat awards.
