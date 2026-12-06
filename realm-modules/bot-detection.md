@@ -1,6 +1,6 @@
 # Bot Detection
 
-Bot Detection is a **Beta** moderation module for Realms affected by automated joins or disruptive bot activity. It evaluates live connection activity and may remove an account when its behaviour is consistent with automation.
+Bot Detection is a [!badge Beta|info] moderation module for Realms affected by automated joins or disruptive bot activity. It evaluates live connection activity and may remove an account when its behaviour is consistent with automation.
 
 > **Important:** Automated detection reduces common disruption but cannot guarantee complete prevention. False positives remain possible, particularly when experimental checks are enabled.
 

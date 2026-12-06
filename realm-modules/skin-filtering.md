@@ -2,7 +2,7 @@
 
 Skin Filtering removes players whose skins match a category you have blocked, such as invisible or half-sized skins.
 
-Skin Filtering is currently a **Beta** feature. Some false positives may occur depending on the skin type and platform behaviour.
+Skin Filtering is currently a [!badge Beta|info] feature. Some false positives may occur depending on the skin type and platform behaviour.
 
 ![Skin Filtering Configuration](/images/skin-filtering.png)
 
