@@ -2,6 +2,8 @@
 label: Realm Security
 description: Configure temporary Realm lockdowns and staff alerts for watched players using the Lockdown and Watchlist controls.
 order: 55
+nav:
+  badge: Premium|warning
 authors:
   - name: Frazer
     avatar: https://avatars.githubusercontent.com/u/136254012?s=96&v=4
@@ -9,7 +11,7 @@ authors:
 
 # Realm Security
 
-Realm Security provides two **Realm Bot Premium** features: **Lockdown**, which restricts who can remain in a Realm, and **Watchlist**, which alerts staff when selected players join.
+Realm Security provides two Realm Bot [!badge Premium|warning] features: **Lockdown**, which restricts who can remain in a Realm, and **Watchlist**, which alerts staff when selected players join.
 
 Open **Automod > Security** for the selected Realm in the dashboard. Lockdown and Watchlist have separate tabs and enable switches, and their settings apply only to that Realm.
 

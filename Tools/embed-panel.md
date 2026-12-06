@@ -2,6 +2,8 @@
 label: Embed Panel
 description: Create a persistent Discord embed with up to five link or Realm-action buttons.
 order: 100
+nav:
+  badge: Premium|warning
 authors:
   - name: Frazer
     avatar: https://avatars.githubusercontent.com/u/136254012?s=96&v=4
@@ -21,7 +23,7 @@ Do not use a public button for destructive world, member, or access-control acti
 
 ## Requirements
 
-- An active Realm Bot Premium subscription
+- An active Realm Bot [!badge Premium|warning] subscription
 - A selected Discord destination channel
 - **View Channel**, **Send Messages**, **Embed Links**, and **Read Message History** for Realm Bot
 - A connected Relay Account for Realm-action buttons

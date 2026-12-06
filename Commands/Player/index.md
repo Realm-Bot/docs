@@ -2,7 +2,7 @@
 
 Player commands provide detailed information about a selected player. Live enriched information depends on the Relay Account and GameTest path; stored fallback information can be older or incomplete.
 
-Player Lookup requires a connected server and Premium. It does not check the custom Player Lookup role setting.
+Player Lookup requires a connected server and [!badge Premium|warning]. It does not check the custom Player Lookup role setting.
 
 ## Commands
 

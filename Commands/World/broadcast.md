@@ -2,6 +2,8 @@
 label: "/world broadcast"
 description: Send a prefixed announcement to in-game chat through the active Relay Account.
 order: 95
+nav:
+  badge: Premium|warning
 authors:
   - name: Kaii
     avatar: https://avatars.githubusercontent.com/u/72093371?s=96&v=4
@@ -27,7 +29,7 @@ Sends a formatted `[BROADCAST]` message to players through the active Relay Acco
 ## Requirements
 
 - The Discord server must be connected to a Microsoft/Xbox account.
-- Realm Bot Premium must be active.
+- Realm Bot [!badge Premium|warning] must be active.
 - The member must have `command.world.broadcast`, or be a Discord Administrator.
 - The Relay Account must be connected to the target Realm.
 - The Relay Account needs sufficient Minecraft permission, with cheats enabled where required for `tellraw`.

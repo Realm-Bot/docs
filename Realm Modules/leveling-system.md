@@ -2,6 +2,8 @@
 label: Leveling System
 description: Award XP for eligible chat activity and online play, with persistent levels, rankings, leaderboards, and configurable level-up announcements.
 order: 20
+nav:
+  badge: Premium|warning
 authors:
   - name: Frazer
     avatar: https://avatars.githubusercontent.com/u/136254012?s=96&v=4
@@ -58,7 +60,7 @@ Example:
 
 To use the Leveling System:
 
-- An active Realm Bot Premium subscription is required.
+- An active Realm Bot [!badge Premium|warning] subscription is required.
 - The module must be enabled for the correct Realm.
 - The Relay Account must be connected and receiving live Realm events.
 - Players must be online for online-activity awards or send an eligible in-game message for chat awards.

@@ -3,7 +3,7 @@ label: Skin Filtering
 description: Automatically detect and remove players using irregular skins (small, invisible/transparent, or 4D/Horion-style skins) to improve fairness and reduce exploit abuse.
 order: 30
 nav:
-  badge: Beta|info
+  badge: Beta + Premium|warning
 image: /images/custom/skinfiltering.png
 authors:
   - name: Frazer
@@ -24,7 +24,7 @@ Skin Filtering is currently a [!badge Beta|info] feature. Some false positives m
 
 - The Realm Bot **Relay Account** to be **in-game**
 - Skin Filtering enabled within the Realm's modules section
-- An active Realm Bot Premium subscription
+- An active Realm Bot [!badge Premium|warning] subscription
 
 The GameTest Pack is not required for Skin Filtering. Players on the Realm Bot allowlist are intended to bypass filtering.
 

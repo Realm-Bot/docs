@@ -2,6 +2,8 @@
 label: "/allowlist list"
 description: Display Realm Bot's server-level allowlist using interactive pages of ten players.
 order: 95
+nav:
+  badge: Premium|warning
 authors:
   - name: Kaii
     avatar: https://avatars.githubusercontent.com/u/72093371?s=96&v=4
@@ -22,7 +24,7 @@ This command has no arguments.
 ## Requirements
 
 - The Discord server must be connected to a Microsoft/Xbox account.
-- Realm Bot Premium must be active.
+- Realm Bot [!badge Premium|warning] must be active.
 - The member must have `command.allowlist.list`, or be a Discord Administrator.
 
 ## Output

@@ -2,6 +2,8 @@
 label: Tebex
 description: Connect Tebex to deliver purchased ranks, perks, and other in-game rewards through a Realm Bot Relay Account.
 order: 97
+nav:
+  badge: Premium|warning
 authors:
   - name: Kaii
     avatar: https://avatars.githubusercontent.com/u/72093371?s=96&v=4
@@ -17,7 +19,7 @@ Tebex is a webstore and monetisation platform used by Minecraft communities to s
 
 ## Requirements
 
-- An active Realm Bot Premium subscription
+- An active Realm Bot [!badge Premium|warning] subscription
 - A Tebex store with a Minecraft Bedrock game server
 - A valid Tebex **Secret Key**
 - The Tebex module enabled for the correct Realm

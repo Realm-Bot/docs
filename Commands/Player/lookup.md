@@ -2,6 +2,8 @@
 label: "/player lookup"
 description: Retrieve enriched live player details when available, with a potentially older stored fallback.
 order: 97
+nav:
+  badge: Premium|warning
 authors:
   - name: Kaii
     avatar: https://avatars.githubusercontent.com/u/72093371?s=96&v=4
@@ -27,7 +29,7 @@ Retrieves detailed information about a player associated with a selected Realm. 
 ## Requirements
 
 - The Discord server must be connected to a Microsoft/Xbox account.
-- Realm Bot Premium must be active.
+- Realm Bot [!badge Premium|warning] must be active.
 - No custom Realm Bot role permission is checked for this command.
 - Live enriched data requires the Relay Account to be online with a compatible GameTest Pack.
 - **Beta APIs** must be enabled where required by the installed GameTest Pack.

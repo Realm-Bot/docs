@@ -23,7 +23,7 @@ Shows how much playtime was recorded on each date for one Realm. Use it to compa
 ## Requirements
 
 - The Discord server must be connected. You need `command.graph.realm` or Discord **Administrator** permission.
-- Seven days is free. The **linked Realm owner** needs Realm Bot Premium for 14 or 30 days.
+- Seven days is free. The **linked Realm owner** needs Realm Bot [!badge Premium|warning] for 14 or 30 days.
 
 ## Output
 

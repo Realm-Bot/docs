@@ -48,7 +48,7 @@ In a connected Discord server, `/map` provides **View Map** and **Map Settings**
 
 ### In-Game Actions
 
-With a **Premium command connection**, a signed-in player whose linked account is in the Realm can teleport themselves to another visible online player or to a mapped location. Teleporting moves the player in Minecraft; selecting a player under **Online** only moves the map view.
+With a [!badge Premium|warning] command connection, a signed-in player whose linked account is in the Realm can teleport themselves to another visible online player or to a mapped location. Teleporting moves the player in Minecraft; selecting a player under **Online** only moves the map view.
 
 A linked Realm owner or Minecraft operator can also whisper to or kick an online player. Discord Administrator permission alone does not grant these actions. A free map-only connection cannot run in-game commands.
 

@@ -2,6 +2,8 @@
 label: Realm Console
 description: Execute Minecraft commands directly from a secured Discord channel, using your in-game Relay Account as the command runner.
 order: 80
+nav:
+  badge: Premium|warning
 authors:
   - name: Frazer
     avatar: https://avatars.githubusercontent.com/u/136254012?s=96&v=4
@@ -26,7 +28,7 @@ For example, sending `gamemode c @a` in the console channel attempts to put **ev
 ## Requirements
 
 - A configured **Relay Account** connected in-game.
-- An active Realm Bot Premium subscription.
+- An active Realm Bot [!badge Premium|warning] subscription.
 - Sufficient in-game operator and command privileges for the intended commands.
 - A designated Discord channel selected as the Realm Console.
 

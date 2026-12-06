@@ -1,6 +1,8 @@
 label: Player
 description: Retrieve enriched live player information or the most recent stored fallback record.
 order: 98
+nav:
+  badge: Premium|warning
 expanded: false
 authors:
   - name: Frazer

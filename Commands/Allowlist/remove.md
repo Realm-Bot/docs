@@ -2,6 +2,8 @@
 label: "/allowlist remove"
 description: Remove a Minecraft player from Realm Bot's server-level automation allowlist.
 order: 94
+nav:
+  badge: Premium|warning
 authors:
   - name: Kaii
     avatar: https://avatars.githubusercontent.com/u/72093371?s=96&v=4
@@ -22,7 +24,7 @@ The required `user` argument is the player's Xbox gamertag. Realm Bot resolves t
 ## Requirements
 
 - The Discord server must be connected to a Microsoft/Xbox account.
-- Realm Bot Premium must be active.
+- Realm Bot [!badge Premium|warning] must be active.
 - The member must have `command.allowlist.remove`, or be a Discord Administrator.
 
 ## Example

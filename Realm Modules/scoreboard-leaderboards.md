@@ -2,6 +2,8 @@
 label: Scoreboard Leaderboards
 description: Publish live in-game scoreboard rankings to Discord, allowing players to track progress and compete through automated leaderboard embeds.
 order: 50
+nav:
+  badge: Premium|warning
 authors:
   - name: Frazer
     avatar: https://avatars.githubusercontent.com/u/136254012?s=96&v=4
@@ -23,7 +25,7 @@ Publish the rankings for a Minecraft scoreboard objective in a Discord channel. 
 
 - The **Relay Account** to be actively **in-game**.
 - The **Realm Bot GameTest Pack** installed and current.
-- An active Realm Bot Premium subscription.
+- An active Realm Bot [!badge Premium|warning] subscription.
 - At least one valid in-game **scoreboard objective** to display.
 
 ## How to Set Up

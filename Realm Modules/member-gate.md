@@ -2,6 +2,8 @@
 label: Member Gate
 description: Evaluate joining players against device, gamerscore, and social-profile rules, with private-title-history and automated entry checks.
 order: 60
+nav:
+  badge: Premium|warning
 image: /images/custom/membergate.png
 authors:
   - name: Frazer
@@ -45,7 +47,7 @@ Players affected by this reason should follow [Private Title History troubleshoo
 
 ## Requirements
 
-- An active Realm Bot Premium subscription
+- An active Realm Bot [!badge Premium|warning] subscription
 - Member Gate enabled for the correct Realm
 - A Relay Account connected to and present in the Realm
 - Access to the player's Xbox profile information

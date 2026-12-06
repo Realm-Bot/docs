@@ -3,7 +3,7 @@ label: Bot Detection
 description: Detect and remove suspected automated accounts from connected public Realms, with optional experimental checks and automatic bans.
 order: 70
 nav:
-  badge: Beta|info
+  badge: Beta + Premium|warning
 image: /images/custom/botdetection.png
 authors:
   - name: Frazer
@@ -30,7 +30,7 @@ The dashboard's master enable control is currently limited. Treat the available 
 
 Bot Detection requires:
 
-- An active Realm Bot Premium subscription
+- An active Realm Bot [!badge Premium|warning] subscription
 - A Relay Account connected to and present in the correct Realm
 - A healthy Realm event connection
 - A configured Automod logging channel for staff visibility
