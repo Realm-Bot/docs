@@ -35,6 +35,7 @@
 - [Skin Filtering](https://help.realmbot.dev/realm-modules/skin-filtering.md): Automatically detect and remove players using irregular skins (small, invisible/transparent, or 4D/Horion-style skins) to improve fairness and reduce exploit abuse.
 - [Leveling System](https://help.realmbot.dev/realm-modules/leveling-system.md): Award XP for eligible chat activity and online play, with persistent levels, rankings, leaderboards, and configurable level-up announcements.
 - [Live Playerlist](https://help.realmbot.dev/realm-modules/live-playerlist.md): Publish an automatically updating list of online Realm players to a Discord channel, with optional playtime and device identification.
+- [Live Map](https://help.realmbot.dev/realm-modules/live-map.md): Share a browser map of your Realm's Overworld, Nether, and End, and choose which player locations and landmarks visitors can see.
 - [Relay Account and GameTest Dependencies](https://help.realmbot.dev/realm-modules/relay-account-and-gametest.md): Check Relay Account access, install the GameTest bridge, and diagnose connection-dependent Realm Bot features.
 
 ## Realm Page
