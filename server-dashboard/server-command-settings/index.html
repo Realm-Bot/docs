@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849835781066">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849836229564">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -12,7 +12,7 @@
     <!-- Primary Meta Tags -->
     <title>Command Settings | Realm Bot Docs</title>
     <meta name="title" content="Command Settings | Realm Bot Docs">
-    <meta name="description" content="Control how Realm Bot displays player information in commands, including a compact view or a more detailed output for moderation and auditing.">
+    <meta name="description" content="Enable or disable commands for a Discord server and choose how much player information to display.">
 
     <!-- Canonical -->
     <link rel="canonical" href="https://help.realmbot.dev/server-dashboard/server-command-settings/">
@@ -22,7 +22,7 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://help.realmbot.dev/server-dashboard/server-command-settings/">
     <meta property="og:title" content="Command Settings | Realm Bot Docs">
-    <meta property="og:description" content="Control how Realm Bot displays player information in commands, including a compact view or a more detailed output for moderation and auditing.">
+    <meta property="og:description" content="Enable or disable commands for a Discord server and choose how much player information to display.">
     <meta property="og:image" content="https://help.realmbot.dev/images/server-command-settings.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
@@ -34,7 +34,7 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:url" content="https://help.realmbot.dev/server-dashboard/server-command-settings/">
     <meta name="twitter:title" content="Command Settings | Realm Bot Docs">
-    <meta name="twitter:description" content="Control how Realm Bot displays player information in commands, including a compact view or a more detailed output for moderation and auditing.">
+    <meta name="twitter:description" content="Enable or disable commands for a Discord server and choose how much player information to display.">
     <meta name="twitter:image" content="https://help.realmbot.dev/images/server-command-settings.png">
     <meta name="twitter:image:alt" content="Command Settings | Realm Bot Docs">
 
@@ -44,11 +44,11 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="../../favicon.ico" />
-    <link href="../../resources/css/retype.css?v=4.6.0.849835781066" rel="stylesheet">
+    <link href="../../resources/css/retype.css?v=4.6.0.849836229564" rel="stylesheet">
 
-    <script data-cfasync="false" src="../../resources/js/config.js?v=4.6.0.849835781066" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../../resources/js/config.js?v=4.6.0.849836229564" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../../resources/js/lunr.js?v=4.6.0.849835781066" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../../resources/js/lunr.js?v=4.6.0.849836229564" data-turbo-eval="false" defer></script>
 </head>
 <body>
     <div id="retype-app" class="relative text-base antialiased text-base-text bg-base-bg font-body">
@@ -182,14 +182,15 @@
     </div>
 </div>
 
-<div id="retype-page-description" class="description-display text-description font-description leading-description mb-description-margin-bottom mt-description-margin-top tracking-description text-transform-description">Control how Realm Bot displays player information in commands, including a compact view or a more detailed output for moderation and auditing.</div>
-<p>Choose how much player information Realm Bot shows in Discord commands such as <a href="../../commands/realm/players/"><code translate="no" v-pre>/realm players</code></a>.</p>
+<div id="retype-page-description" class="description-display text-description font-description leading-description mb-description-margin-bottom mt-description-margin-top tracking-description text-transform-description">Enable or disable commands for a Discord server and choose how much player information to display.</div>
+<p>Open <strong>Command Settings</strong> for the selected Discord server to manage command availability and player information display.</p>
 <figure class="content-center">
     <img src="../../images/server-command-settings.png" alt="Command Settings" class="max-w-full h-auto rounded-image-rounded border-image-border border-image-border-width" width="1249" height="483" />
     <figcaption class="caption">Command Settings</figcaption>
 </figure>
 <hr>
 <h2 id="player-information-display">Player Information Display</h2>
+<p>For commands such as <a href="../../commands/realm/players/"><code translate="no" v-pre>/realm players</code></a>, choose one of the following:</p>
 <retype-table copy-text="| Mode | Information shown when available |
 |---|---|
 | **Compact Display** | Player name and device type |
@@ -216,6 +217,13 @@
 </div>
 </retype-table>
 <p>Use <strong>Compact Display</strong> if staff do not need the extra profile details. Changing the display does not grant command permissions.</p>
+<h2 id="enabled-commands">Enabled Commands</h2>
+<ol>
+<li>Open <strong>Command Settings &gt; Enabled Commands</strong>.</li>
+<li>Use <strong>Search commands</strong> to find an individual command and switch it off. To disable a whole category, use <strong>Disable all</strong> beside its name.</li>
+<li>To restore access, switch the command back on or use the category&#x27;s <strong>Enable all</strong> control.</li>
+</ol>
+<p>Disabled commands <strong>still appear in Discord</strong>, but Realm Bot refuses to run them anywhere in that server. Disabling a command does not switch off the Realm module. To keep the command available only to certain roles, leave it enabled here and configure <a href="../server-permissions/">Server Permissions</a> instead.</p>
 <hr>
 <div id="retype-backlinks">
     <h2>See also</h2>
@@ -227,6 +235,27 @@
                 <span class="card-compact-title">/realm players</span>
             </div>
             <p class="card-compact-description">Display official live Realm players with device and optional Realm permission information.</p>
+        </div>
+    </a>
+</div>
+<div class="card-compact-container">
+    <a href="/commands/troubleshooting/" class="group card-compact no-link">
+        <div class="card-compact-body">
+            <div class="card-compact-header">
+                <span class="card-compact-title">Command Troubleshooting</span>
+            </div>
+            <p class="card-compact-description">Resolve common Realm Bot slash-command permission, connection, Premium, Relay Account, GameTest, and input errors.</p>
+        </div>
+    </a>
+</div>
+<div class="card-compact-container">
+    <a href="/commands/" class="group card-compact no-link">
+        <div class="card-compact-body">
+            <div class="card-compact-header">
+                <span class="card-compact-icon inline-flex shrink-0"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" role="presentation" fill="currentColor"><!--icon--><path d="M8.75 8h6.5a.75.75 0 0 1 .75.75v6.5a.75.75 0 0 1-.75.75h-6.5a.75.75 0 0 1-.75-.75v-6.5A.75.75 0 0 1 8.75 8Zm.75 6.5h5v-5h-5Z"/><path d="M15.25 1a.75.75 0 0 1 .75.75V4h2.25c.966 0 1.75.784 1.75 1.75V8h2.25a.75.75 0 0 1 0 1.5H20v5h2.25a.75.75 0 0 1 0 1.5H20v2.25A1.75 1.75 0 0 1 18.25 20H16v2.25a.75.75 0 0 1-1.5 0V20h-5v2.25a.75.75 0 0 1-1.5 0V20H5.75A1.75 1.75 0 0 1 4 18.25V16H1.75a.75.75 0 0 1 0-1.5H4v-5H1.75a.75.75 0 0 1 0-1.5H4V5.75C4 4.784 4.784 4 5.75 4H8V1.75a.75.75 0 0 1 1.5 0V4h5V1.75a.75.75 0 0 1 .75-.75Zm3 17.5a.25.25 0 0 0 .25-.25V5.75a.25.25 0 0 0-.25-.25H5.75a.25.25 0 0 0-.25.25v12.5c0 .138.112.25.25.25Z"/></svg></span>
+                <span class="card-compact-title">Commands</span>
+            </div>
+            <p class="card-compact-description">Use Realm Bot's Discord slash commands to manage connected Minecraft Bedrock Realms, players, activity, and live Relay features.</p>
         </div>
     </a>
 </div>

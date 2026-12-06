@@ -114,6 +114,11 @@ Disabled links, expired links, and links that have reached their maximum use cou
 
 ## Troubleshooting
 
+### Microsoft sign-in blocks invite verification
+
+- **No Xbox profile:** Sign in to Minecraft once with the same Microsoft account, then open the invite link and try again.
+- **Microsoft family setup required:** Ask the family organiser to add the account to a Microsoft family group, then retry the invite. Relinking Realm Bot does not complete family setup.
+
 ### The link opens, but the player cannot accept the invite
 
 - Confirm the link is **enabled**.

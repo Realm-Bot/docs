@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849835781066">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849836229564">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -44,11 +44,11 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="../favicon.ico" />
-    <link href="../resources/css/retype.css?v=4.6.0.849835781066" rel="stylesheet">
+    <link href="../resources/css/retype.css?v=4.6.0.849836229564" rel="stylesheet">
 
-    <script data-cfasync="false" src="../resources/js/config.js?v=4.6.0.849835781066" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../resources/js/config.js?v=4.6.0.849836229564" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../resources/js/lunr.js?v=4.6.0.849835781066" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../resources/js/lunr.js?v=4.6.0.849836229564" data-turbo-eval="false" defer></script>
 </head>
 <body>
     <div id="retype-app" class="relative text-base antialiased text-base-text bg-base-bg font-body">
@@ -226,6 +226,12 @@
 <li><strong>Discord:</strong> In the intended server, run <a href="../commands/utility/connect/"><code translate="no" v-pre>/connect</code></a> in a channel where Realm Bot can respond. If someone referred you, you can enter their code in the optional <code translate="no" v-pre>referral_code</code> field. See <a href="../tools/referrals/">Referrals</a> for eligibility.</li>
 </ul>
 <p>Confirm that the expected Realms appear in the server dashboard before configuring modules.</p>
+<h3 id="hide-or-restore-a-realm">Hide or Restore a Realm</h3>
+<p>If you manage several Realms, you can hide one from Realm Bot without deleting its module settings or disconnecting your account.</p>
+<ul>
+<li><strong>Hide:</strong> In the owner&#x27;s dashboard, open <strong>Account settings &gt; Realms &gt; Your Realms</strong> and turn off the switch for that Realm. Run <a href="../commands/utility/connect/"><code translate="no" v-pre>/connect</code></a> in the intended Discord server to apply the change.</li>
+<li><strong>Restore:</strong> Turn the Realm&#x27;s switch back on, run <code translate="no" v-pre>/connect</code> in the same server, then have the bot <a href="../commands/world/join/">rejoin that Realm</a>.</li>
+</ul>
 <hr>
 <h2 id="step-3---configure-your-realm-settings">Step 3 - Configure Your Realm Settings</h2>
 <ol>
@@ -239,6 +245,7 @@
 <h2 id="common-issues">Common Issues</h2>
 <h3 id="i-cant-see-my-realms-in-the-dashboard">“I can’t see my Realms in the dashboard.”</h3>
 <ul>
+<li>If only one Realm is missing, <doc-anchor-trigger to="#hide-or-restore-a-realm">check whether it is hidden</doc-anchor-trigger> before disconnecting anything.</li>
 <li>Confirm you linked the correct Microsoft/Xbox account.</li>
 <li>Ensure the account actually owns (or has access to) the Realms you expect.</li>
 <li>Re-open the dashboard and refresh after linking.</li>
@@ -330,6 +337,16 @@
                 <span class="card-compact-title">Referrals</span>
             </div>
             <p class="card-compact-description">Invite a Bedrock Realm owner, claim a friend's referral, and track the Realm Bot Premium time you earn.</p>
+        </div>
+    </a>
+</div>
+<div class="card-compact-container">
+    <a href="/server-dashboard/overview/" class="group card-compact no-link">
+        <div class="card-compact-body">
+            <div class="card-compact-header">
+                <span class="card-compact-title">Server Dashboard</span>
+            </div>
+            <p class="card-compact-description">Understand the Server Dashboard overview, including Premium status, linked account details, connected Realms, and where to configure server-wide settings.</p>
         </div>
     </a>
 </div>

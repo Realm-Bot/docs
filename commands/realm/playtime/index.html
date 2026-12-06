@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849835781066">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849836229564">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -38,11 +38,11 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="../../../favicon.ico" />
-    <link href="../../../resources/css/retype.css?v=4.6.0.849835781066" rel="stylesheet">
+    <link href="../../../resources/css/retype.css?v=4.6.0.849836229564" rel="stylesheet">
 
-    <script data-cfasync="false" src="../../../resources/js/config.js?v=4.6.0.849835781066" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../../../resources/js/config.js?v=4.6.0.849836229564" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../../../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../../../resources/js/lunr.js?v=4.6.0.849835781066" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../../../resources/js/lunr.js?v=4.6.0.849836229564" data-turbo-eval="false" defer></script>
 </head>
 <body>
     <div id="retype-app" class="relative text-base antialiased text-base-text bg-base-bg font-body">
@@ -193,6 +193,7 @@
 
 <div id="retype-page-description" class="description-display text-description font-description leading-description mb-description-margin-bottom mt-description-margin-top tracking-description text-transform-description">Sum the recorded activity intervals available for a player in a selected Realm.</div>
 <p>Calculates a player&#x27;s total from the recorded activity intervals returned for one selected Realm.</p>
+<p>For totals across <strong>all players</strong> on that Realm, use <a href="../../graph/realm/"><code translate="no" v-pre>/graph realm</code></a> for daily playtime or <a href="../../graph/realm-summary/"><code translate="no" v-pre>/graph realm-summary</code></a> for hours and weekdays.</p>
 <h2 id="syntax">Syntax</h2>
 <p><code translate="no" v-pre>/realm playtime &lt;user&gt; &lt;realm&gt;</code></p>
 <h2 id="arguments">Arguments</h2>
@@ -246,6 +247,16 @@
     <h2>See also</h2>
 <div class="card-compact-group">
 <div class="card-compact-container">
+    <a href="/commands/graph/realm/" class="group card-compact no-link">
+        <div class="card-compact-body">
+            <div class="card-compact-header">
+                <span class="card-compact-title">/graph realm</span>
+            </div>
+            <p class="card-compact-description">Chart the total recorded player-minutes for each date on a selected Realm.</p>
+        </div>
+    </a>
+</div>
+<div class="card-compact-container">
     <a href="/commands/stats/leaderboard/" class="group card-compact no-link">
         <div class="card-compact-body">
             <div class="card-compact-header">
@@ -272,6 +283,16 @@
                 <span class="card-compact-title">/realm sessions</span>
             </div>
             <p class="card-compact-description">Display a player's recorded Realm activity intervals grouped by day.</p>
+        </div>
+    </a>
+</div>
+<div class="card-compact-container">
+    <a href="/commands/graph/" class="group card-compact no-link">
+        <div class="card-compact-body">
+            <div class="card-compact-header">
+                <span class="card-compact-title">Graph Commands</span>
+            </div>
+            <p class="card-compact-description">Chart a Realm's recorded playtime by date, hour of day, or weekday.</p>
         </div>
     </a>
 </div>

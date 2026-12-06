@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849835781066">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849836229564">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -12,7 +12,7 @@
     <!-- Primary Meta Tags -->
     <title>Live Playerlist | Realm Bot Docs</title>
     <meta name="title" content="Live Playerlist | Realm Bot Docs">
-    <meta name="description" content="Publish an automatically updating list of online Realm players to a Discord channel, with optional playtime and device identification.">
+    <meta name="description" content="Show online Realm players and recent sessions in one Discord message, with optional join dates, total playtime, and device information.">
 
     <!-- Canonical -->
     <link rel="canonical" href="https://help.realmbot.dev/realm-modules/live-playerlist/">
@@ -22,7 +22,7 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://help.realmbot.dev/realm-modules/live-playerlist/">
     <meta property="og:title" content="Live Playerlist | Realm Bot Docs">
-    <meta property="og:description" content="Publish an automatically updating list of online Realm players to a Discord channel, with optional playtime and device identification.">
+    <meta property="og:description" content="Show online Realm players and recent sessions in one Discord message, with optional join dates, total playtime, and device information.">
     <meta property="og:image" content="https://help.realmbot.dev/images/custom/liveplayerlist.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
@@ -34,7 +34,7 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:url" content="https://help.realmbot.dev/realm-modules/live-playerlist/">
     <meta name="twitter:title" content="Live Playerlist | Realm Bot Docs">
-    <meta name="twitter:description" content="Publish an automatically updating list of online Realm players to a Discord channel, with optional playtime and device identification.">
+    <meta name="twitter:description" content="Show online Realm players and recent sessions in one Discord message, with optional join dates, total playtime, and device information.">
     <meta name="twitter:image" content="https://help.realmbot.dev/images/custom/liveplayerlist.png">
     <meta name="twitter:image:alt" content="Live Playerlist | Realm Bot Docs">
 
@@ -44,11 +44,11 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="../../favicon.ico" />
-    <link href="../../resources/css/retype.css?v=4.6.0.849835781066" rel="stylesheet">
+    <link href="../../resources/css/retype.css?v=4.6.0.849836229564" rel="stylesheet">
 
-    <script data-cfasync="false" src="../../resources/js/config.js?v=4.6.0.849835781066" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../../resources/js/config.js?v=4.6.0.849836229564" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../../resources/js/lunr.js?v=4.6.0.849835781066" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../../resources/js/lunr.js?v=4.6.0.849836229564" data-turbo-eval="false" defer></script>
 </head>
 <body>
     <div id="retype-app" class="relative text-base antialiased text-base-text bg-base-bg font-body">
@@ -182,16 +182,16 @@
     </div>
 </div>
 
-<div id="retype-page-description" class="description-display text-description font-description leading-description mb-description-margin-bottom mt-description-margin-top tracking-description text-transform-description">Publish an automatically updating list of online Realm players to a Discord channel, with optional playtime and device identification.</div>
-<p>Live Playerlist shows who&#x27;s online in a Realm in one Discord message. Realm Bot updates it every <strong>five minutes</strong> and creates a replacement if the original message is unavailable.</p>
-<p>It requires an active Realm Bot Premium subscription and a connected Relay Account. The GameTest Pack and Beta APIs are not required.</p>
+<div id="retype-page-description" class="description-display text-description font-description leading-description mb-description-margin-bottom mt-description-margin-top tracking-description text-transform-description">Show online Realm players and recent sessions in one Discord message, with optional join dates, total playtime, and device information.</div>
+<p>Live Playerlist shows who&#x27;s online in a Realm in one Discord message. Player joins, leaves, and Realm connection events trigger a refresh. Realm Bot also checks every <strong>five minutes</strong> as a fallback and replaces the message if the original is unavailable.</p>
+<p>An active Realm Bot Premium subscription is required. The connected Relay Account provides live updates. During a temporary disconnection, Realm Bot can use Microsoft&#x27;s player list or a saved snapshot instead. The GameTest Pack and Beta APIs are not required.</p>
 <hr>
 <h2 id="example-output">Example Output</h2>
 <figure class="content-center">
     <img src="../../images/live-playerlist-example.png" alt="Live Playerlist Example" class="max-w-full h-auto rounded-image-rounded border-image-border border-image-border-width" width="368" height="147" />
     <figcaption class="caption">Live Playerlist Example</figcaption>
 </figure>
-<p>Each entry shows a gamertag, optionally with total playtime and device type.</p>
+<p>Each online entry shows a gamertag. Use <strong>Display Settings</strong> to choose which details appear beside it.</p>
 <hr>
 <h2 id="configuration">Configuration</h2>
 <figure class="content-center">
@@ -209,9 +209,12 @@
 <h3 id="display-settings">Display Settings</h3>
 <ul>
 <li><strong>Display Playtime</strong> shows the player&#x27;s recorded total across sessions, not the length of the current session.</li>
+<li><strong>Display Join Date</strong> shows the first date Realm Bot recorded for the player and, when observed, the start of their current session. The first recorded date is not necessarily their first visit to the Realm.</li>
 <li><strong>Device Identification</strong> shows the platform, such as Android, Windows or a console, when it can be detected.</li>
 </ul>
 <p>For a read-only player list, restrict who can post in the destination channel.</p>
+<h3 id="recent-sessions">Recent Sessions</h3>
+<p>Under <strong>Hourly Playerlist</strong>, enable <strong>Show activity history</strong> and choose a window from <strong>1 to 24 hours</strong> (default <strong>12 hours</strong>). This adds each player&#x27;s latest <strong>completed</strong> session within that window to the same Discord message. It does not post a new report every hour.</p>
 <hr>
 <h2 id="troubleshooting">Troubleshooting</h2>
 <h3 id="the-playerlist-does-not-appear">The playerlist does not appear</h3>
@@ -223,16 +226,43 @@
 </ul>
 <h3 id="the-playerlist-is-not-updating">The playerlist is not updating</h3>
 <ul>
-<li>Updates occur every 5 minutes; wait for the next cycle.</li>
+<li>Check the message&#x27;s <strong>As of</strong> time. If the relay disconnects, a saved list may still be visible; it is not confirmation those players are still online.</li>
+<li>Check the Relay Account&#x27;s connection if joins or leaves are missing. The five-minute fallback can refresh the list if an event was missed.</li>
 <li>Confirm the bot remains online and has access to the destination channel.</li>
 <li>Reconnect the Microsoft/Xbox account if authentication has expired.</li>
 </ul>
-<h3 id="deviceplaytime-fields-are-missing">Device/playtime fields are missing</h3>
+<h3 id="player-details-or-recent-sessions-are-missing">Player details or recent sessions are missing</h3>
 <ul>
 <li>Ensure the corresponding Display Settings toggles are enabled.</li>
-<li>Some fields may depend on what information is available from the Realm at the time of update.</li>
+<li>Device, playtime, and join details depend on what Realm Bot could detect or record. A missing session start does not mean the player is offline.</li>
+<li>For recent sessions, check <strong>Show activity history</strong> and the selected window. A session still in progress is not a completed session.</li>
 </ul>
 <hr>
+<div id="retype-backlinks">
+    <h2>See also</h2>
+<div class="card-compact-group">
+<div class="card-compact-container">
+    <a href="/realm-modules/overview/" class="group card-compact no-link">
+        <div class="card-compact-body">
+            <div class="card-compact-header">
+                <span class="card-compact-title">Overview</span>
+            </div>
+            <p class="card-compact-description">A central hub for managing your Realm connection, bot join behaviour, GameTest Pack dependencies, and all available Realm Modules.</p>
+        </div>
+    </a>
+</div>
+<div class="card-compact-container">
+    <a href="/realm-modules/relay-account-and-gametest/" class="group card-compact no-link">
+        <div class="card-compact-body">
+            <div class="card-compact-header">
+                <span class="card-compact-title">Relay Account and GameTest Dependencies</span>
+            </div>
+            <p class="card-compact-description">Check Relay Account access, install the GameTest bridge, and diagnose connection-dependent Realm Bot features.</p>
+        </div>
+    </a>
+</div>
+</div>
+</div>
 
                 
                 <!-- Required only on API pages -->

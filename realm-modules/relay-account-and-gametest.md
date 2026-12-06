@@ -29,7 +29,8 @@ The **Realm Bot GameTest Pack** provides an in-game bridge for features such as 
 | Scoreboard Leaderboards                    | Yes               | Yes                                         |
 | Player Lookup enriched live data           | Conditional       | Yes for live data                           |
 | Tebex empty-slot conditions                | Conditional       | Yes                                         |
-| Live Playerlist, Leveling System           | No                | Yes                                         |
+| [Live Playerlist](live-playerlist.md)      | No                | For live events; Microsoft's roster or a saved snapshot can be used during an outage |
+| Leveling System                            | No                | Yes                                         |
 | Live Map terrain updates                   | No                | Yes; a map-only connection is sufficient    |
 | Live Map player coordinates                | Yes               | Yes; a map-only connection is sufficient    |
 | Bot Detection, Member Gate, Skin Filtering | No                | Yes                                         |

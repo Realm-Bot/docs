@@ -8,9 +8,15 @@ Provides a link to Realm Bot subscription information in the dashboard.
 
 No Realm Bot custom command permission, connected account, or existing Premium subscription is required. The command must still be used in a Discord server.
 
+## Buy a Premium Gift
+
+1. Open [Premium gifting](https://dashboard.realmbot.dev/gifting) and buy **one month** of Realm Bot Premium as a one-time gift. The current price is shown at checkout.
+2. Copy the gift link from the purchase confirmation and send it privately to the recipient. Anyone with an unused link can claim it.
+3. If you closed the confirmation, open **Account > Inventory > Gift Inventory** and select **Copy gift link**. You do not need to buy another gift or replace the link.
+
 ## Claim a Premium Gift
 
-A Premium gift link is separate from the `/premium` command. Share it privately: an unused link is not reserved for a named recipient.
+A recipient claims the gift on the dashboard, not through the `/premium` command.
 
 1. Open the gift link. If Discord shows a **Claim Gift** button, it opens the dashboard; it does not redeem the gift.
 2. Sign in with Discord if prompted. Check the account that will receive the time, the gift duration and the expiry.

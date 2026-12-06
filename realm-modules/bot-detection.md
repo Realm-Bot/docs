@@ -46,6 +46,10 @@ When enabled, detected accounts may be banned in addition to being removed. Begi
 
 ## Troubleshooting
 
+### Spam was blocked but no player was removed
+
+Realm Bot can stop suspected spam from reaching [Chat Relay](chat-relay.md) even when it cannot identify the sender. A suppressed message is not a kick or ban. Check the Automod log before concluding that a player was removed.
+
 ### Suspected bots are not removed
 
 - Confirm the Relay Account is online in the selected Realm.

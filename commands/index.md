@@ -13,6 +13,8 @@ Realm Bot commands use several access models:
 
 Discord members with the **Administrator** permission bypass Realm Bot's custom command permission map. This does not bypass Premium, account-linking, Realm access, Relay Account, GameTest, or Minecraft permission requirements.
 
+Admins can also [disable a command for the entire server](<../Server Dashboard/server-command-settings.md#enabled-commands>). This takes precedence over role access.
+
 ## Separate Permission Systems
 
 These permissions are independent:
@@ -45,6 +47,7 @@ Discord displays command arguments as named fields. Examples such as `realm:<sel
 - [Verify](Verify/index.md) - publish the Microsoft/Xbox account-linking panel.
 - [Warn](Warn/index.md) - create and review player warning records.
 - [World](World/index.md) - connect the Relay Account and perform live in-game actions.
+- [Graph](Graph/index.md) - chart Realm-wide playtime by date, hour of day, or weekday.
 
 For the central review system and custom-list format, see [Global Ban](<../Global Ban/index.md>).
 

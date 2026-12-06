@@ -15,7 +15,7 @@
 - [Account Linking](https://help.realmbot.dev/server-dashboard/server-account-linking.md): Configure how members link their Minecraft account to Discord, including automatic role assignment, optional nickname syncing, auto-invites to selected Realms, and join log reporting.
 - [Message Actions](https://help.realmbot.dev/server-dashboard/server-message-actions.md): Configure the automated moderation messages sent to players when actions are taken, using variables to keep messages consistent, informative, and compliant.
 - [Warn Settings](https://help.realmbot.dev/server-dashboard/server-warnings.md): Configure warning types with custom reasons and thresholds, allowing consistent moderation and automatic escalation based on the number of warnings issued.
-- [Command Settings](https://help.realmbot.dev/server-dashboard/server-command-settings.md): Control how Realm Bot displays player information in commands, including a compact view or a more detailed output for moderation and auditing.
+- [Command Settings](https://help.realmbot.dev/server-dashboard/server-command-settings.md): Enable or disable commands for a Discord server and choose how much player information to display.
 - [Permissions](https://help.realmbot.dev/server-dashboard/server-permissions.md): Control which Discord roles can use specific Realm Bot commands by assigning granular permissions per role.
 - [Allowlist](https://help.realmbot.dev/server-dashboard/server-allowlist.md): Maintain an allowlist of trusted users who can bypass automated enforcement systems such as Member Gate, Bot Detection, and Skin Filtering.
 - [Moderation Logs](https://help.realmbot.dev/server-dashboard/server-mod-logs.md): Review and audit moderation actions taken across your connected realms, with filtering and per-user history views.
@@ -34,7 +34,7 @@
 - [Vanity URL](https://help.realmbot.dev/realm-modules/vanity-url.md): Create a stable, memorable realmbot.link address that uses Realm Bot's managed Microsoft-authenticated invite flow.
 - [Skin Filtering](https://help.realmbot.dev/realm-modules/skin-filtering.md): Automatically detect and remove players using irregular skins (small, invisible/transparent, or 4D/Horion-style skins) to improve fairness and reduce exploit abuse.
 - [Leveling System](https://help.realmbot.dev/realm-modules/leveling-system.md): Award XP for eligible chat activity and online play, with persistent levels, rankings, leaderboards, and configurable level-up announcements.
-- [Live Playerlist](https://help.realmbot.dev/realm-modules/live-playerlist.md): Publish an automatically updating list of online Realm players to a Discord channel, with optional playtime and device identification.
+- [Live Playerlist](https://help.realmbot.dev/realm-modules/live-playerlist.md): Show online Realm players and recent sessions in one Discord message, with optional join dates, total playtime, and device information.
 - [Live Map](https://help.realmbot.dev/realm-modules/live-map.md): Share a browser map of your Realm's Overworld, Nether, and End, and choose which player locations and landmarks visitors can see.
 - [Relay Account and GameTest Dependencies](https://help.realmbot.dev/realm-modules/relay-account-and-gametest.md): Check Relay Account access, install the GameTest bridge, and diagnose connection-dependent Realm Bot features.
 
@@ -137,6 +137,12 @@
 - [/world leave](https://help.realmbot.dev/commands/world/leave.md): Disable persistent joining and disconnect the Relay Account from one or all selected Realms.
 - [/world broadcast](https://help.realmbot.dev/commands/world/broadcast.md): Send a prefixed announcement to in-game chat through the active Relay Account.
 - [/world execute](https://help.realmbot.dev/commands/world/execute.md): Execute a Minecraft command through the active Relay Account with its in-game authority.
+
+### Graph
+
+- [Graph Commands](https://help.realmbot.dev/commands/graph/index.md): Chart a Realm's recorded playtime by date, hour of day, or weekday.
+- [/graph realm](https://help.realmbot.dev/commands/graph/realm.md): Chart the total recorded player-minutes for each date on a selected Realm.
+- [/graph realm-summary](https://help.realmbot.dev/commands/graph/realm-summary.md): Compare a Realm's recorded playtime by hour of day or weekday.
 - [Command Troubleshooting](https://help.realmbot.dev/commands/troubleshooting.md): Resolve common Realm Bot slash-command permission, connection, Premium, Relay Account, GameTest, and input errors.
 
 ## Global Ban

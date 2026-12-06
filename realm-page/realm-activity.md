@@ -32,6 +32,8 @@ Compare two counts for each day:
 
 ![Daily Activity Chart](/images/daily-activity.png)
 
+For **playtime** rather than session or player counts, use [`/graph realm`](../Commands/Graph/realm.md) in Discord. To compare playtime by hour of day or weekday, use [`/graph realm-summary`](../Commands/Graph/realm-summary.md).
+
 ---
 
 ## Peak Hours
