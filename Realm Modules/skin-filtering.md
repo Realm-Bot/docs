@@ -2,6 +2,8 @@
 label: Skin Filtering
 description: Automatically detect and remove players using irregular skins (small, invisible/transparent, or 4D/Horion-style skins) to improve fairness and reduce exploit abuse.
 order: 30
+nav:
+  badge: Beta|info
 image: /images/custom/skinfiltering.png
 authors:
   - name: Frazer
@@ -12,7 +14,7 @@ authors:
 
 Skin Filtering removes players whose skins match a category you have blocked, such as invisible or half-sized skins.
 
-Skin Filtering is currently a **Beta** feature. Some false positives may occur depending on the skin type and platform behaviour.
+Skin Filtering is currently a [!badge Beta|info] feature. Some false positives may occur depending on the skin type and platform behaviour.
 
 ![Skin Filtering Configuration](/images/skin-filtering.png)
 

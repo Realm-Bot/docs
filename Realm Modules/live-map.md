@@ -20,7 +20,7 @@ Live Map shows terrain from your Minecraft Bedrock Realm as Realm Bot receives i
 ## Set Up Live Map
 
 1. Select the connected server and Realm in the [Realm Bot Dashboard](https://dashboard.realmbot.dev). For a new connection, follow [Getting Started](../setup.md) using the Realm owner's Microsoft account and a Discord server you own or administer. Do not move an already connected Realm just to enable the map: moving it can clear its module settings.
-2. Check **Beta** access. Live Map is available to Premium users and selected free accounts. The administrator configuring the map needs access. On a free Realm, the linked Realm owner must also have access for the bot to join.
+2. Check [!badge Beta|info] access. Live Map is available to Premium users and selected free accounts. The administrator configuring the map needs access. On a free Realm, the linked Realm owner must also have access for the bot to join.
 3. Open **Overview > Bot Join Settings** and turn on **Enable Bot to Join Game**. The account the bot uses must have access to the Realm. **Use Beta Joining** is not required for Live Map.
 4. For player locations, open **Overview > Gametest Pack Management**. Select **Install Pack** or **Update Pack**, check the version against **Latest build**, and make sure the pack is active on the world slot you play. Terrain does not require the pack; player coordinates do, including in **Self Only** mode. See [Relay Account and GameTest Dependencies](relay-account-and-gametest.md).
 5. Open **Live Map** in the Realm sidebar or under **Overview > Realm Modules**. Set **Live Map Configuration** to **Enabled**. The map starts empty and fills as the bot receives terrain; it does not load a world backup.

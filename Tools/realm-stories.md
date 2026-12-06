@@ -2,6 +2,8 @@
 label: Realm Stories
 description: Share new Minecraft Realm Story Feed posts, screenshots, and supported events in a selected Discord channel.
 order: 99
+nav:
+  badge: Beta|info
 authors:
   - name: Frazer
     avatar: https://avatars.githubusercontent.com/u/136254012?s=96&v=4
@@ -11,7 +13,7 @@ authors:
 
 Realm Stories posts new Minecraft **Story Feed** entries, screenshots and supported Realm events in a Discord channel.
 
-This is a **Realm Bot Premium** feature and is currently in **Beta**. Each Realm has its own configuration under **Tools > Realm Stories** in the dashboard.
+This is a **Realm Bot Premium** feature and is currently in [!badge Beta|info]. Each Realm has its own configuration under **Tools > Realm Stories** in the dashboard.
 
 ---
 
