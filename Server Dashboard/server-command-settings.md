@@ -1,6 +1,6 @@
 ---
 label: Command Settings
-description: Control how Realm Bot displays player information in commands, including a compact view or a more detailed output for moderation and auditing.
+description: Enable or disable commands for a Discord server and choose how much player information to display.
 order: 94
 authors:
   - name: Frazer
@@ -9,7 +9,7 @@ authors:
 
 # Command Settings
 
-Choose how much player information Realm Bot shows in Discord commands such as [`/realm players`](../Commands/Realm/players.md).
+Open **Command Settings** for the selected Discord server to manage command availability and player information display.
 
 ![Command Settings](/images/server-command-settings.png)
 
@@ -17,11 +17,21 @@ Choose how much player information Realm Bot shows in Discord commands such as [
 
 ## Player Information Display
 
+For commands such as [`/realm players`](../Commands/Realm/players.md), choose one of the following:
+
 | Mode | Information shown when available |
 |---|---|
 | **Compact Display** | Player name and device type |
 | **Detailed Display** | Player name, device type and the player's Minecraft Realm permission |
 
 Use **Compact Display** if staff do not need the extra profile details. Changing the display does not grant command permissions.
+
+## Enabled Commands
+
+1. Open **Command Settings > Enabled Commands**.
+2. Use **Search commands** to find an individual command and switch it off. To disable a whole category, use **Disable all** beside its name.
+3. To restore access, switch the command back on or use the category's **Enable all** control.
+
+Disabled commands **still appear in Discord**, but Realm Bot refuses to run them anywhere in that server. Disabling a command does not switch off the Realm module. To keep the command available only to certain roles, leave it enabled here and configure [Server Permissions](server-permissions.md) instead.
 
 ---

@@ -74,7 +74,7 @@ Select **Configure** beside the module you want to change.
 - **Chat Relay** - a two-way chat bridge with category-specific channels, custom messages, Fun Mode, and Anti-Spam
 - **Leveling System** - chat and online-activity XP with persistent rankings and configurable announcements
 - [Live Map](live-map.md) - share mapped terrain in all three dimensions, with optional player locations and landmarks
-- **Live Playerlist** - automatically publish and refresh a Discord view of which players are online
+- [Live Playerlist](live-playerlist.md) - show online players and optional recent session history in one Discord message
 - **Member Gate** - rule-based entry moderation using device, gamerscore, social metrics, and private-title-history checks
 - **Realm Console** - run Minecraft commands through a secured Discord console channel
 - [Realm Security](realm-security.md) - configure Lockdown access restrictions and Watchlist join alerts under **Automod > Security**

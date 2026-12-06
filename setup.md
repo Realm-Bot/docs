@@ -58,6 +58,13 @@ Choose **one** route. Both refresh the Realms associated with your linked Xbox a
 
 Confirm that the expected Realms appear in the server dashboard before configuring modules.
 
+### Hide or Restore a Realm
+
+If you manage several Realms, you can hide one from Realm Bot without deleting its module settings or disconnecting your account.
+
+- **Hide:** In the owner's dashboard, open **Account settings > Realms > Your Realms** and turn off the switch for that Realm. Run [`/connect`](Commands/Utility/connect.md) in the intended Discord server to apply the change.
+- **Restore:** Turn the Realm's switch back on, run `/connect` in the same server, then have the bot [rejoin that Realm](Commands/World/join.md).
+
 ---
 
 ## Step 3 - Configure Your Realm Settings
@@ -74,6 +81,7 @@ For command help in Discord, run `/help`.
 ## Common Issues
 
 ### “I can’t see my Realms in the dashboard.”
+- If only one Realm is missing, [check whether it is hidden](#hide-or-restore-a-realm) before disconnecting anything.
 - Confirm you linked the correct Microsoft/Xbox account.
 - Ensure the account actually owns (or has access to) the Realms you expect.
 - Re-open the dashboard and refresh after linking.

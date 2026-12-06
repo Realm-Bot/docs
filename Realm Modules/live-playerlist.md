@@ -1,6 +1,6 @@
 ---
 label: Live Playerlist
-description: Publish an automatically updating list of online Realm players to a Discord channel, with optional playtime and device identification.
+description: Show online Realm players and recent sessions in one Discord message, with optional join dates, total playtime, and device information.
 order: 10
 image: /images/custom/liveplayerlist.png
 authors:
@@ -10,9 +10,9 @@ authors:
 
 # Live Playerlist
 
-Live Playerlist shows who's online in a Realm in one Discord message. Realm Bot updates it every **five minutes** and creates a replacement if the original message is unavailable.
+Live Playerlist shows who's online in a Realm in one Discord message. Player joins, leaves, and Realm connection events trigger a refresh. Realm Bot also checks every **five minutes** as a fallback and replaces the message if the original is unavailable.
 
-It requires an active Realm Bot Premium subscription and a connected Relay Account. The GameTest Pack and Beta APIs are not required.
+An active Realm Bot Premium subscription is required. The connected Relay Account provides live updates. During a temporary disconnection, Realm Bot can use Microsoft's player list or a saved snapshot instead. The GameTest Pack and Beta APIs are not required.
 
 ---
 
@@ -20,7 +20,7 @@ It requires an active Realm Bot Premium subscription and a connected Relay Accou
 
 ![Live Playerlist Example](/images/live-playerlist-example.png)
 
-Each entry shows a gamertag, optionally with total playtime and device type.
+Each online entry shows a gamertag. Use **Display Settings** to choose which details appear beside it.
 
 ---
 
@@ -39,9 +39,14 @@ Ensure the bot has:
 ### Display Settings
 
 - **Display Playtime** shows the player's recorded total across sessions, not the length of the current session.
+- **Display Join Date** shows the first date Realm Bot recorded for the player and, when observed, the start of their current session. The first recorded date is not necessarily their first visit to the Realm.
 - **Device Identification** shows the platform, such as Android, Windows or a console, when it can be detected.
 
 For a read-only player list, restrict who can post in the destination channel.
+
+### Recent Sessions
+
+Under **Hourly Playerlist**, enable **Show activity history** and choose a window from **1 to 24 hours** (default **12 hours**). This adds each player's latest **completed** session within that window to the same Discord message. It does not post a new report every hour.
 
 ---
 
@@ -56,13 +61,15 @@ For a read-only player list, restrict who can post in the destination channel.
 
 ### The playerlist is not updating
 
-- Updates occur every 5 minutes; wait for the next cycle.
+- Check the message's **As of** time. If the relay disconnects, a saved list may still be visible; it is not confirmation those players are still online.
+- Check the Relay Account's connection if joins or leaves are missing. The five-minute fallback can refresh the list if an event was missed.
 - Confirm the bot remains online and has access to the destination channel.
 - Reconnect the Microsoft/Xbox account if authentication has expired.
 
-### Device/playtime fields are missing
+### Player details or recent sessions are missing
 
 - Ensure the corresponding Display Settings toggles are enabled.
-- Some fields may depend on what information is available from the Realm at the time of update.
+- Device, playtime, and join details depend on what Realm Bot could detect or record. A missing session start does not mean the player is offline.
+- For recent sessions, check **Show activity history** and the selected window. A session still in progress is not a completed session.
 
 ---

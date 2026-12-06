@@ -13,6 +13,8 @@ authors:
 
 Calculates a player's total from the recorded activity intervals returned for one selected Realm.
 
+For totals across **all players** on that Realm, use [`/graph realm`](../Graph/realm.md) for daily playtime or [`/graph realm-summary`](../Graph/realm-summary.md) for hours and weekdays.
+
 ## Syntax
 
 `/realm playtime <user> <realm>`

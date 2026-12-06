@@ -62,7 +62,7 @@ Select **View** beside the Realm you want to manage.
 - [Account Linking](server-account-linking.md) - assign roles or invite verified members to a Realm.
 - [Message Actions](server-message-actions.md) - customise the messages players receive after moderation actions.
 - [Warn Settings](server-warnings.md) - set warning reasons and ban thresholds.
-- [Command Settings](server-command-settings.md) - choose how much player information appears in Discord.
+- [Command Settings](server-command-settings.md) - enable or disable commands for the server and choose how much player information appears in Discord.
 - [Permissions](server-permissions.md) - assign commands to staff roles.
 - [Allowlist](server-allowlist.md) - exempt trusted players from automated checks.
 - [Moderation Logs](server-mod-logs.md) - review past actions by player or action type.
@@ -87,6 +87,7 @@ A list of all connected Realms is shown at the bottom. Selecting a Realm expands
 ## Common Issues
 
 ### “My Realms are not showing.”
+- If only one Realm is missing, check whether it is [hidden in the owner's account settings](../setup.md#hide-or-restore-a-realm).
 - Ensure the correct Microsoft/Xbox account is linked.
 - Re-run the linking flow in **Account Linking** if needed.
 - Confirm the account actually owns or has access to the Realms expected.
