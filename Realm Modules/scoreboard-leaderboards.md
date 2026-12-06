@@ -43,6 +43,15 @@ Publish the rankings for a Minecraft scoreboard objective in a Discord channel. 
 
 Realm Bot requires **View Channel**, **Send Messages**, **Embed Links**, and **Read Message History** in each destination channel.
 
+## Manage Recorded Data
+
+To stop publishing a leaderboard in Discord, remove its configuration. To erase stored scores instead, open **Manage Recorded Data** for the selected Realm:
+
+- **Delete Selected** clears the selected recorded scoreboard and its history.
+- **Delete All Data** clears **every recorded scoreboard and its history** for this Realm.
+
+> **Warning:** Check the Realm and scoreboard before confirming. Recorded-data deletion cannot be undone. Neither action deletes scoreboard objectives inside Minecraft.
+
 ## Recommended Usage
 
 Scoreboard Leaderboards are ideal for:

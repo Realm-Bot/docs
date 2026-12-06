@@ -51,7 +51,7 @@ This is strongly recommended before you:
 Replace World allows you to upload a new world file to the active slot.
 
 - Supported file type: **.mcworld**
-- Maximum file size: **100MB** (as displayed in the uploader)
+- Check the maximum file size shown in the world uploader for your account.
 
 > **Warning:** Replacing the world will permanently delete the current world for that slot. Download a backup first to avoid losing progress.
 
@@ -70,7 +70,7 @@ Behaviour packs change gameplay, such as entity behaviour and game mechanics.
 
 ### Uploading Behaviour Packs
 - Supported file types: **.mcpack** or **.zip**
-- Maximum upload size: **25 MB** on Free plans or **50 MB** with Premium
+- Check the maximum shown in this pack uploader; limits depend on the account and upload type.
 - Drag-and-drop is supported, or click to upload.
 
 ### Pack Priority
@@ -95,7 +95,7 @@ Resource packs change textures, sounds and other client-side assets.
 
 ### Uploading Resource Packs
 - Supported file types: **.mcpack** or **.zip**
-- Maximum upload size: **25 MB** on Free plans or **50 MB** with Premium
+- Check the maximum shown in this pack uploader; limits depend on the account and upload type.
 - Drag-and-drop is supported, or click to upload.
 
 Enable the pack for the world after uploading it. If all players must use it, check the world's **Texture pack required** setting.

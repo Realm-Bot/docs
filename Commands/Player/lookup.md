@@ -28,7 +28,7 @@ Retrieves detailed information about a player associated with a selected Realm. 
 
 - The Discord server must be connected to a Microsoft/Xbox account.
 - Realm Bot Premium must be active.
-- The member must have `command.player.lookup`, or be a Discord Administrator.
+- No custom Realm Bot role permission is checked for this command.
 - Live enriched data requires the Relay Account to be online with a compatible GameTest Pack.
 - **Beta APIs** must be enabled where required by the installed GameTest Pack.
 
@@ -55,7 +55,7 @@ If the player is online and the Relay/GameTest request succeeds, the result can 
 
 ## Privacy
 
-Location, tags, and inventory can be sensitive moderation data. Grant `command.player.lookup` only to trusted staff and run the command in a restricted channel where appropriate.
+Coordinates, tags and inventory can reveal private player information. To limit who can run lookup, restrict the command through Discord's application-command permissions, or [disable it for the server](<../../Server Dashboard/server-command-settings.md#enabled-commands>). The Player Lookup switch in Realm Bot's role editor does not restrict this command. Using it in a staff channel does not prevent members from running it elsewhere.
 
 ## Common Issues
 

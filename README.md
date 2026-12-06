@@ -71,7 +71,7 @@ Use [`/world broadcast`](Commands/World/broadcast.md) to send an in-game announc
 ### Tools and Troubleshooting
 
 - Build Discord messages with the [Embed Panel](Tools/embed-panel.md).
-- Resolve common access issues in [Troubleshooting](Troubleshooting/private-title-history.md).
+- Resolve common access issues in [Troubleshooting](Troubleshooting/private-title-history.md), or [open a support ticket](Troubleshooting/support.md).
 - Diagnose command-specific problems with [Command Troubleshooting](Commands/troubleshooting.md).
 
 ---

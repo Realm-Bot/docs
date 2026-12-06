@@ -15,7 +15,7 @@ A successful submission creates a **pending review**. It does not immediately ba
 
 ## Report Through the Website
 
-Open `/ban-list/report` and sign in with Discord. Website reporters do not need to link their own Microsoft/Xbox account.
+Open the [report form](https://dashboard.realmbot.dev/ban-list/report) and sign in with Discord. Website reporters do not need to link their own Microsoft/Xbox account.
 
 1. Enter the player's exact Microsoft/Xbox gamertag.
 2. Select **Find Player**.
@@ -29,30 +29,11 @@ Keep the case number to track the report.
 
 Website explanations must contain meaningful context and be between **40 and 4,000 characters**.
 
-For additional website guidance, open `/help/database-reports`.
-
 ## Report Through Discord
 
-In a fully connected Discord server, use:
+Run [`/db report <user> <reason> <category> [evidence]`](../Commands/Banlist/report.md) in a Discord server. Give the gamertag or XUID, the reason and a category. The optional evidence field accepts text, not image attachments. A connected Realm or custom Realm Bot role is not required.
 
-`/db report`
-
-| Field | Requirement |
-|---|---|
-| `user` | Exact Microsoft/Xbox gamertag |
-| `category` | Required report category |
-| `details` | Clear explanation between 40 and 1,000 characters |
-| `evidence` | Required screenshot |
-| `evidence_2` | Optional additional screenshot |
-| `evidence_3` | Optional additional screenshot |
-
-Realm Bot resolves the account and presents a private confirmation containing the avatar, gamertag, XUID, category, explanation, and evidence preview.
-
-Select **Submit Report** to create the case or **Cancel** to abandon it. No case exists before **Submit Report** is selected, and the confirmation expires after ten minutes.
-
-If the command is missing or displays outdated options, close and reopen Discord's command menu. If it remains unavailable, use the website report page.
-
-See the full [`/db report` command reference](<../Commands/Banlist/report.md>).
+**Check the target and reason before sending.** A valid submission creates the review case immediately, without a second confirmation. The reply shows the target, reason and case number in the channel; do not assume it is private. Use the website form above to submit screenshots for review.
 
 ## Report Categories
 
@@ -66,7 +47,7 @@ Reports use broad categories so reviewers can determine the exact classification
 
 Choose the closest category. Do not select **Other** for an incident already covered by a named option.
 
-## Evidence Requirements
+## Website Evidence Requirements
 
 | Requirement | Limit |
 |---|---|
@@ -84,7 +65,7 @@ Avoid unrelated screenshots, duplicates, or edited evidence that changes the ori
 
 ## Evidence Privacy
 
-Submitted evidence begins as private review material. It appears on a public Realm Hub record only when specifically approved for public display.
+Images submitted through the website start as private review material. This does not make a Discord command reply private. It appears on a public Realm Hub record only when specifically approved for public display.
 
 Before submitting:
 
@@ -144,9 +125,8 @@ Open [Your Reports](#track-your-reports) and wait for the existing pending repor
 
 ### A recent report is missing
 
-- Confirm the final **Submit Report** action was completed.
+- On the website, confirm you completed **Submit Report**. On Discord, check the command reply for a case number.
 - Sign in with the same Discord account used for the submission.
-- Check whether the confirmation expired before submission.
 - Keep the original evidence if the submission may have failed.
 
 ### A report remains pending
@@ -160,7 +140,7 @@ Open [Your Reports](#track-your-reports) and wait for the existing pending repor
 - Realm protection updates are asynchronous.
 - Confirm the Realm has Global Ban protection enabled.
 - Confirm the approved category is enabled for that Realm.
-- Use **Check Global Ban Database** and **Check Realm** on the Realm Banlist page.
+- On **Realm > Tools > Ban List**, check the **Official Database / Realm Hub** switch and use **Refresh** to reload the displayed status.
 - Verify the result against the Realm's native banlist.
 
 ### A report expired

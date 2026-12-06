@@ -19,11 +19,11 @@ The **Realm Hub Global Ban Database** is Realm Bot's shared moderation system fo
 | Manage your saved lists | `/ban-list/lists` |
 | Report a player | `/ban-list/report` |
 | View your reports | `/ban-list/reports` |
-| Reporting help | `/help/database-reports` |
+| Reporting help | [Reporting Players](reporting-players.md) |
 | View your appeals | `/appeal` |
 | Manage Realm protection | Dashboard -> Server -> Realm -> Tools -> Banlist |
 
-These paths refer to Realm Bot's main website or dashboard, not this documentation site.
+Open the listed dashboard paths while signed in.
 
 ## Different Lists and Sources
 
@@ -35,10 +35,12 @@ These paths refer to Realm Bot's main website or dashboard, not this documentati
 
 Reports submitted through Realm Bot affect only the Realm Hub Database. They do not modify a third-party source.
 
+In Discord, use [`/db lookup`](../Commands/Banlist/db-lookup.md) for a Realm Hub case or [`/db stats`](../Commands/Banlist/db-stats.md) for database-wide totals.
+
 ## Moderation Lifecycle
 
 1. A player submits a report through the website or `/db report`.
-2. Realm Bot creates a pending case after the reporter confirms the submission.
+2. Realm Bot creates a pending case when the website form or Discord command is successfully submitted.
 3. Authorised reviewers assess the report and its private evidence.
 4. An approved report can create a public Realm Hub record.
 5. Connected Realms with matching protection categories enabled are updated asynchronously.

@@ -38,7 +38,7 @@ Realm Bot reports the player's blocklist status for the selected Realm.
 
 > **Current limitation:** An official Realm API failure can produce an incomplete result or make a blocked player appear unblocked. Verify important decisions against the Realm's official blocklist.
 
-This command does not check Realm Bot Global Ban. Use [`/db report`](report.md) to submit evidence for Global Ban review.
+For a Realm Hub case rather than a native ban, use [`/db lookup`](db-lookup.md). Use [`/db report`](report.md) to submit evidence for Global Ban review.
 
 ## Related Commands
 

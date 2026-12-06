@@ -19,6 +19,8 @@ Provides a link to Realm Bot subscription information in the dashboard.
 
 No Realm Bot custom command permission, connected account, or existing Premium subscription is required. The command must still be used in a Discord server.
 
+For payment changes, cancellation or reactivation, see [Subscription Management](../../Tools/subscriptions.md).
+
 ## Buy a Premium Gift
 
 1. Open [Premium gifting](https://dashboard.realmbot.dev/gifting) and buy **one month** of Realm Bot Premium as a one-time gift. The current price is shown at checkout.

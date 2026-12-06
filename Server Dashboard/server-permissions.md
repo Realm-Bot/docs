@@ -21,7 +21,7 @@ Grant individual actions or command groups. Changes apply immediately to every m
 
 Discord members with the **Administrator** permission bypass Realm Bot's custom role map. Other Discord permissions, such as Manage Server, do not automatically grant every Realm Bot command.
 
-> **Important:** Only commands that participate in Realm Bot's permission framework are governed by these role settings. Some public utility commands remain available without a custom role assignment.
+> **Important:** Only commands that participate in Realm Bot's permission framework are governed by these role settings. In particular, [Player Lookup](../Commands/Player/lookup.md) does not enforce the role editor's Player Lookup setting. Use Discord's application-command permissions or disable the command for the server.
 
 Channel-based systems are separate:
 
@@ -90,7 +90,7 @@ Grant full permissions, including:
 Grant operational moderation + management, but limit high-risk actions:
 
 - Kick/ban/unban (optional)
-- Player lookup, realm players, recents
+- Realm players and recents
 - Warnings and allowlist management
 - Limited world actions if required (broadcast/live), avoid `World Execute` unless fully trusted
 
@@ -100,7 +100,6 @@ Grant routine moderation only:
 
 - Kick (optional)
 - Warn add/lookup/remove
-- Player lookup
 - Allowlist check/list
 - View realm players
 
@@ -108,7 +107,6 @@ Grant routine moderation only:
 
 Minimal access:
 
-- Player lookup
 - Allowlist check/list
 - Verify tools (if your server uses them)
 - No kick/ban and no realm management
