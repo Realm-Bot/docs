@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849838979117">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.850527514665">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -23,6 +23,10 @@
     <meta property="og:url" content="https://help.realmbot.dev/realm-modules/live-map/">
     <meta property="og:title" content="Live Map | Realm Bot Docs">
     <meta property="og:description" content="Share a browser map of your Realm's Overworld, Nether, and End, and choose which player locations and landmarks visitors can see.">
+    <meta property="og:image" content="https://help.realmbot.dev/images/modules/rb_banner_live-map.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Live Map | Realm Bot Docs">
     <meta property="og:site_name" content="Realm Bot">
     <meta property="og:locale" content="en_US">
 
@@ -31,6 +35,8 @@
     <meta name="twitter:url" content="https://help.realmbot.dev/realm-modules/live-map/">
     <meta name="twitter:title" content="Live Map | Realm Bot Docs">
     <meta name="twitter:description" content="Share a browser map of your Realm's Overworld, Nether, and End, and choose which player locations and landmarks visitors can see.">
+    <meta name="twitter:image" content="https://help.realmbot.dev/images/modules/rb_banner_live-map.png">
+    <meta name="twitter:image:alt" content="Live Map | Realm Bot Docs">
 
     <!-- Alternate Markdown -->
     <link rel="alternate" type="text/markdown" href="https://help.realmbot.dev/realm-modules/live-map.md">
@@ -38,11 +44,11 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="../../favicon.ico" />
-    <link href="../../resources/css/retype.css?v=4.6.0.849838979117" rel="stylesheet">
+    <link href="../../resources/css/retype.css?v=4.6.0.850527514665" rel="stylesheet">
 
-    <script data-cfasync="false" src="../../resources/js/config.js?v=4.6.0.849838979117" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../../resources/js/config.js?v=4.6.0.850527514665" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../../resources/js/lunr.js?v=4.6.0.849838979117" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../../resources/js/lunr.js?v=4.6.0.850527514665" data-turbo-eval="false" defer></script>
 </head>
 <body>
     <div id="retype-app" class="relative text-base antialiased text-base-text bg-base-bg font-body">
@@ -196,12 +202,12 @@
 <p>In a connected Discord server, <code translate="no" v-pre>/map</code> provides <strong>View Map</strong> and <strong>Map Settings</strong>. Use its optional <code translate="no" v-pre>realm</code> field to select a Realm. The command opens an existing map; it does not enable one.</p>
 <hr>
 <h2 id="visibility-settings">Visibility Settings</h2>
-<retype-table copy-text="| Setting | Default | What visitors see |
-| --- | --- | --- |
-| **Show Players** | On | The online roster and any available player positions. Turn it off to share terrain without player locations. |
-| **Self Only** | Off | Signed-out visitors see no players. A visitor signed in with Discord can see only their own marker while their linked Xbox account is playing and its position is available. Enabling this turns off **Show Players**; turn **Show Players** back on explicitly if you want public positions again. |
-| **Show Structures** | On | Available landmarks. Under **Structure types**, search or hide individual types. With a search active, **Show all** and **Hide all** apply only to matching types. |
-| **Show World Clock** | On | The Realm's in-game time of day when the bot receives it. |">
+<retype-table copy-text="| Setting              | Default | What visitors see                                                                                                                                                                                                                                                                                   |
+| -------------------- | ------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Show Players**     | On      | The online roster and any available player positions. Turn it off to share terrain without player locations.                                                                                                                                                                                        |
+| **Self Only**        | Off     | Signed-out visitors see no players. A visitor signed in with Discord can see only their own marker while their linked Xbox account is playing and its position is available. Enabling this turns off **Show Players**; turn **Show Players** back on explicitly if you want public positions again. |
+| **Show Structures**  | On      | Available landmarks. Under **Structure types**, search or hide individual types. With a search active, **Show all** and **Hide all** apply only to matching types.                                                                                                                                  |
+| **Show World Clock** | On      | The Realm's in-game time of day when the bot receives it.                                                                                                                                                                                                                                           |">
 <div class="table-wrapper scrollbar overflow-hidden">
 <table class="comfortable">
 <thead>
@@ -250,11 +256,11 @@
 <p>A linked Realm owner or Minecraft operator can also whisper to or kick an online player. Discord Administrator permission alone does not grant these actions. A free map-only connection cannot run in-game commands.</p>
 <hr>
 <h2 id="disable-or-reset-the-map">Disable or Reset the Map</h2>
-<retype-table copy-text="| Action | Effect |
-| --- | --- |
-| **Disable** | Stops the public link from showing the map. Re-enable within **48 hours** to restore the same link and terrain. After that, the saved map is deleted. |
-| **Reset Map** | Permanently clears mapped terrain and starts mapping again. It **keeps the same public link** and does not reset your Minecraft world. |
-| **Reset Structures** | Recalculates landmarks without clearing mapped terrain. |">
+<retype-table copy-text="| Action               | Effect                                                                                                                                                |
+| -------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Disable**          | Stops the public link from showing the map. Re-enable within **48 hours** to restore the same link and terrain. After that, the saved map is deleted. |
+| **Reset Map**        | Permanently clears mapped terrain and starts mapping again. It **keeps the same public link** and does not reset your Minecraft world.                |
+| **Reset Structures** | Recalculates landmarks without clearing mapped terrain.                                                                                               |">
 <div class="table-wrapper scrollbar overflow-hidden">
 <table class="comfortable">
 <thead>

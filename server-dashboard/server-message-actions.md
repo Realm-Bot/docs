@@ -2,7 +2,7 @@
 
 Choose which Xbox messages Realm Bot sends to players after a kick, ban, unban or warning.
 
-![Message Actions Notice and Variables](/images/server-message-actions-explanation.png)
+![Message Actions Notice and Variables](/images/server-dashboard/message-actions/showcase.png)
 
 ---
 
@@ -11,6 +11,7 @@ Choose which Xbox messages Realm Bot sends to players after a kick, ban, unban o
 Moderation messages are sent **through your Xbox account**. You are responsible for ensuring any content sent is compliant with the **Xbox Community Standards** and appropriate for your audience.
 
 Practical implications:
+
 - Avoid harassment, threats, slurs, or inflammatory language
 - Keep messages factual, calm, and procedural
 - Do not share personal data or internal staff discussion
@@ -25,7 +26,7 @@ For each moderation action, you can:
 2. Customise the message text
 3. Insert variables so the message automatically adapts to each case
 
-![Message Templates (Kick / Ban / Unban / Warn)](/images/server-message-actions-messages.png)
+![Message Templates (Kick / Ban / Unban / Warn)](/images/server-dashboard/message-actions/messages_showcase.png)
 
 ---
 
@@ -47,42 +48,49 @@ Insert a variable where you want its value to appear:
 
 ## Message Types
 
-| Message | What to include |
-|---|---|
-| **Kick** | The reason and whether the player can rejoin. |
-| **Ban** | The reason, duration if temporary, and where to appeal. |
+| Message   | What to include                                                              |
+| --------- | ---------------------------------------------------------------------------- |
+| **Kick**  | The reason and whether the player can rejoin.                                |
+| **Ban**   | The reason, duration if temporary, and where to appeal.                      |
 | **Unban** | Confirmation that the ban has been removed and any conditions for rejoining. |
-| **Warn** | The behaviour to change and the consequence of another warning. |
+| **Warn**  | The behaviour to change and the consequence of another warning.              |
 
 ---
 
 ## Suggested Templates (Copy/Paste)
 
 ### Kick
+
 `{target}, you were removed from {realm}. Reason: {reason}. You may rejoin if you follow the rules.`
 
-### Kick 
+### Kick
+
 `{target} was kicked from {realm} by {user}. Reason: {reason}.`
 
 ---
 
-### Ban 
+### Ban
+
 `{target}, you have been banned from {realm}. Reason: {reason}. Duration: {length}.`
 
 ### Ban
+
 `{target}, you have been banned from {realm}. Reason: {reason}. If you believe this is an error, contact staff in {guild}.`
 
 ---
 
 ### Unban
+
 `{target}, your ban has been removed in {realm}. Please review the rules before rejoining.`
 
 ---
 
-### Warn 
+### Warn
+
 `{target}, you have received a warning in {guild}. Reason: {reason}. Please stop this behaviour to avoid further action.`
 
 ### Warn
+
 `Warning issued to {target}. Reason: {reason}.`
 
 ---
@@ -100,11 +108,13 @@ Insert a variable where you want its value to appear:
 ## Troubleshooting
 
 ### Messages are not sending
+
 - Confirm the specific message type toggle is **enabled** (Kick/Ban/Unban/Warn).
 - Ensure your moderation commands include a **reason** and **duration** where applicable.
 - If your implementation depends on a linked Xbox account for outbound messages, verify the correct account is linked and operational.
 
 ### Variables are showing literally (not replaced)
+
 - Ensure variables match the supported format exactly: `{user}`, `{target}`, `{reason}`, `{length}`, `{guild}`, `{realm}`, `{proof}`.
 - Avoid extra spaces inside braces (e.g., `{ reason }`).
 

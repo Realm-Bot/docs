@@ -19,17 +19,15 @@ Publish the rankings for a Minecraft scoreboard objective in a Discord channel. 
 
 ## How to Set Up
 
-1. Open the **Scoreboard Leaderboards** module in the Realm Bot Dashboard and enable it.
-   ![Scoreboard Leaderboards Main Page](/images/scoreboard.png)
+1. Open the **Scoreboard Leaderboards** module in the Realm Bot Dashboard and enable it. ![Scoreboard Leaderboards Main Page](/images/modules/scoreboard-leaderboards/showcase.png)
 2. Select **Create Leaderboard**.
-3. Configure the leaderboard using the creation menu.
-   ![Create Scoreboard Leaderboard Menu](/images/scoreboard-definitions.png)
+3. Configure the leaderboard using the creation menu. ![Create Scoreboard Leaderboard Menu](/images/modules/scoreboard-leaderboards/create_showcase.png)
 4. Set the following:
-    - **Select channel** - the Discord channel where the leaderboard should be displayed.
-    - **Minecraft Scoreboard** - the scoreboard objective to publish.
+   - **Select channel** - the Discord channel where the leaderboard should be displayed.
+   - **Minecraft Scoreboard** - the scoreboard objective to publish.
 5. (Optional) Customise the embed appearance:
-    - **Embed Title** - the label shown at the top of the embed.
-    - **Embed Colour** - the accent colour used for the embed.
+   - **Embed Title** - the label shown at the top of the embed.
+   - **Embed Colour** - the accent colour used for the embed.
 6. Save the leaderboard configuration.
 
 Realm Bot requires **View Channel**, **Send Messages**, **Embed Links**, and **Read Message History** in each destination channel.
@@ -46,12 +44,14 @@ To stop publishing a leaderboard in Discord, remove its configuration. To erase 
 ## Recommended Usage
 
 Scoreboard Leaderboards are ideal for:
+
 - Factions / prisons progression metrics
 - Kills, deaths, K/D tracking (where implemented via scoreboards)
 - Event wins, captures, or objective scoring
 - Currency or point systems tracked via scoreboard objectives
 
 Operational recommendations:
+
 - Use a dedicated channel such as `#leaderboards`, `#stats`, or `#rankings`.
 - Keep one leaderboard per channel unless you have a structured layout (multiple leaderboards in one channel can become difficult to read).
 - Use clear embed titles aligned with your scoreboard objective name (for example: “Top Kills”, “Top Balance”, “Top Wins”).
@@ -59,15 +59,18 @@ Operational recommendations:
 ## Troubleshooting
 
 ### The leaderboard shows no entries
+
 - Confirm the selected scoreboard objective exists in-game and contains values.
 - Ensure the Relay Account is online in the Realm.
 - Verify the Realm Bot GameTest Pack is installed and current.
 
 ### The leaderboard is not posting to Discord
+
 - Confirm the bot has permission to **View Channel**, **Send Messages**, **Embed Links**, and **Read Message History** in the selected channel.
 - Verify the correct channel was selected during setup.
 
 ### The scoreboard name is not appearing in the dropdown
+
 - The scoreboard objective may not be created in-game yet, or the environment may not be detectable if the required pack/account is offline.
 - Create or validate the scoreboard in-game, then refresh the dashboard and try again.
 - Confirm the Relay Account is connected and the GameTest bridge is responding.

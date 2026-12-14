@@ -20,9 +20,9 @@ Not every provider supplies every field. The Explorer shows only the filters, co
 
 ## Available Sources
 
-| Source | Ownership and behaviour |
-|---|---|
-| Realm Hub Database | Native reviewed records managed through Realm Hub reporting, review, publication, and appeals |
+| Source              | Ownership and behaviour                                                                                  |
+| ------------------- | -------------------------------------------------------------------------------------------------------- |
+| Realm Hub Database  | Native reviewed records managed through Realm Hub reporting, review, publication, and appeals            |
 | Custom GitHub lists | Publisher-managed JSON records available to preview. Signed-in users can save a source to their account. |
 
 ## Realm Hub Records
@@ -41,13 +41,13 @@ A public Realm Hub record may display:
 
 Possible public statuses include:
 
-| Status | Meaning |
-|---|---|
-| Active | The record is active |
-| Temporary | The record has a defined expiry |
+| Status       | Meaning                                                   |
+| ------------ | --------------------------------------------------------- |
+| Active       | The record is active                                      |
+| Temporary    | The record has a defined expiry                           |
 | Under Appeal | An appeal is being considered; enforcement remains active |
-| Expired | The temporary record has reached its end |
-| Revoked | The record was withdrawn or overturned |
+| Expired      | The temporary record has reached its end                  |
+| Revoked      | The record was withdrawn or overturned                    |
 
 ## External Records
 

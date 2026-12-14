@@ -15,9 +15,10 @@
 - [Account Linking](https://help.realmbot.dev/server-dashboard/server-account-linking.md): Configure how members link their Minecraft account to Discord, including automatic role assignment, optional nickname syncing, auto-invites to selected Realms, and join log reporting.
 - [Message Actions](https://help.realmbot.dev/server-dashboard/server-message-actions.md): Configure the automated moderation messages sent to players when actions are taken, using variables to keep messages consistent, informative, and compliant.
 - [Warn Settings](https://help.realmbot.dev/server-dashboard/server-warnings.md): Configure warning types with custom reasons and thresholds, allowing consistent moderation and automatic escalation based on the number of warnings issued.
+- [Ban Appeals](https://help.realmbot.dev/server-dashboard/ban-appeals.md): Configure a ban appeal portal, collect player responses and evidence, and review appeals on the dashboard or in Discord.
 - [Command Settings](https://help.realmbot.dev/server-dashboard/server-command-settings.md): Enable or disable commands for a Discord server and choose how much player information to display.
-- [Permissions](https://help.realmbot.dev/server-dashboard/server-permissions.md): Control which Discord roles can use specific Realm Bot commands by assigning granular permissions per role.
 - [Allowlist](https://help.realmbot.dev/server-dashboard/server-allowlist.md): Maintain an allowlist of trusted users who can bypass automated enforcement systems such as Member Gate, Bot Detection, and Skin Filtering.
+- [Permissions](https://help.realmbot.dev/server-dashboard/server-permissions.md): Control which Discord roles can use specific Realm Bot commands by assigning granular permissions per role.
 - [Moderation Logs](https://help.realmbot.dev/server-dashboard/server-mod-logs.md): Review and audit moderation actions taken across your connected realms, with filtering and per-user history views.
 - [Invite Links](https://help.realmbot.dev/server-dashboard/server-invites.md): Create secure, shareable invite links (realmbot.link/...) that let players join your Minecraft Bedrock Realms through a controlled, auditable flow with optional VPN/Tor blocking.
 - [Bot Server Profile](https://help.realmbot.dev/server-dashboard/bot-server-profile.md): Change or reset Realm Bot's avatar and nickname for one Discord server.
@@ -68,10 +69,11 @@
 - [/db lookup](https://help.realmbot.dev/commands/banlist/db-lookup.md): Check for a current Realm Hub case by gamertag or Xbox user ID.
 - [/db stats](https://help.realmbot.dev/commands/banlist/db-stats.md): View aggregate Realm Hub database and appeal counts in Discord.
 
-### Player
+### Lookup
 
-- [Player Commands](https://help.realmbot.dev/commands/player/index.md): Retrieve enriched live player information or the most recent stored fallback record.
-- [/player lookup](https://help.realmbot.dev/commands/player/lookup.md): Retrieve enriched live player details when available, with a potentially older stored fallback.
+- [Lookup Commands](https://help.realmbot.dev/commands/lookup/index.md): Look up saved Realm player information or an Xbox profile.
+- [/lookup player](https://help.realmbot.dev/commands/lookup/player.md): Look up a player's saved Realm information and inventory.
+- [/lookup xbox](https://help.realmbot.dev/commands/lookup/xbox.md): Look up an Xbox profile and recently played games.
 
 ### Realm
 

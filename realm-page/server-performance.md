@@ -4,7 +4,7 @@ Use **Realm manager > Overview > Server Performance** to check how the Realm is 
 
 You need a linked Xbox account with game-settings permission on a **Minecraft Realms Pro** Realm.
 
-![Server Performance Dashboard](../images/server-performance.png)
+![Server Performance Dashboard](../images/realm-page/server-performance/showcase.png)
 
 ---
 

@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849838979117">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.850527514665">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -23,6 +23,10 @@
     <meta property="og:url" content="https://help.realmbot.dev/global-ban/custom-ban-list-format/">
     <meta property="og:title" content="Custom Ban List Format | Realm Bot Docs">
     <meta property="og:description" content="Prepare and validate a public GitHub JSON source for previewing, saving, and optional Realm protection.">
+    <meta property="og:image" content="https://help.realmbot.dev/images/global-ban/rb_banner_custom-ban-list-format.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Custom Ban List Format | Realm Bot Docs">
     <meta property="og:site_name" content="Realm Bot">
     <meta property="og:locale" content="en_US">
 
@@ -31,6 +35,8 @@
     <meta name="twitter:url" content="https://help.realmbot.dev/global-ban/custom-ban-list-format/">
     <meta name="twitter:title" content="Custom Ban List Format | Realm Bot Docs">
     <meta name="twitter:description" content="Prepare and validate a public GitHub JSON source for previewing, saving, and optional Realm protection.">
+    <meta name="twitter:image" content="https://help.realmbot.dev/images/global-ban/rb_banner_custom-ban-list-format.png">
+    <meta name="twitter:image:alt" content="Custom Ban List Format | Realm Bot Docs">
 
     <!-- Alternate Markdown -->
     <link rel="alternate" type="text/markdown" href="https://help.realmbot.dev/global-ban/custom-ban-list-format.md">
@@ -38,12 +44,12 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="../../favicon.ico" />
-    <link href="../../resources/css/retype.css?v=4.6.0.849838979117" rel="stylesheet">
+    <link href="../../resources/css/retype.css?v=4.6.0.850527514665" rel="stylesheet">
 
-    <script data-cfasync="false" src="../../resources/js/config.js?v=4.6.0.849838979117" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../../resources/js/config.js?v=4.6.0.850527514665" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../../resources/js/lunr.js?v=4.6.0.849838979117" data-turbo-eval="false" defer></script>
-    <script id="prism-js" data-cfasync="false" src="../../resources/js/prism.js?v=4.6.0.849838979117" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../../resources/js/lunr.js?v=4.6.0.850527514665" data-turbo-eval="false" defer></script>
+    <script id="prism-js" data-cfasync="false" src="../../resources/js/prism.js?v=4.6.0.850527514665" defer></script>
 </head>
 <body>
     <div id="retype-app" class="relative text-base antialiased text-base-text bg-base-bg font-body">
@@ -185,26 +191,26 @@
 <p>Use the array itself as the root of the file; do not wrap it in a format object.</p>
 <h2 id="compatibility-levels">Compatibility Levels</h2>
 <p>A custom list can provide extensive Explorer functionality, but it is not equivalent to a native Realm Hub Database source.</p>
-<retype-table copy-text="| Feature | Custom GitHub preview |
-|---|---:|
-| Display players and reasons | Yes |
-| Search by gamertag or XUID | Yes |
-| Ban-type filtering | Yes, when `type` is supplied |
-| Status filtering | Yes, when `status` is supplied |
-| Duration filtering | Yes, when `expiresAt` is supplied |
-| Recorded-date sorting | Yes, when `effectiveAt` is supplied |
-| Reported Realm column | Yes, when `reportedRealm` is supplied |
-| Public evidence links | Yes, when `evidence` is supplied |
-| CSV export fields | Yes, based on available fields |
-| Profile avatars resolved by Realm Bot | No |
-| Realm Hub public case numbers | No |
-| Realm Hub record detail pages | No |
-| Account-owned appeals | No |
-| Staff report and evidence-review workflow | No |
-| Automatic Global Ban enforcement | No |
-| Realm ban operations | No |
-| Trusted source registration | No |
-| Database import or synchronisation | No |">
+<retype-table copy-text="| Feature                                   |                 Custom GitHub preview |
+| ----------------------------------------- | ------------------------------------: |
+| Display players and reasons               |                                   Yes |
+| Search by gamertag or XUID                |                                   Yes |
+| Ban-type filtering                        |          Yes, when `type` is supplied |
+| Status filtering                          |        Yes, when `status` is supplied |
+| Duration filtering                        |     Yes, when `expiresAt` is supplied |
+| Recorded-date sorting                     |   Yes, when `effectiveAt` is supplied |
+| Reported Realm column                     | Yes, when `reportedRealm` is supplied |
+| Public evidence links                     |      Yes, when `evidence` is supplied |
+| CSV export fields                         |        Yes, based on available fields |
+| Profile avatars resolved by Realm Bot     |                                    No |
+| Realm Hub public case numbers             |                                    No |
+| Realm Hub record detail pages             |                                    No |
+| Account-owned appeals                     |                                    No |
+| Staff report and evidence-review workflow |                                    No |
+| Automatic Global Ban enforcement          |                                    No |
+| Realm ban operations                      |                                    No |
+| Trusted source registration               |                                    No |
+| Database import or synchronisation        |                                    No |">
 <div class="table-wrapper scrollbar overflow-hidden">
 <table class="comfortable">
 <thead>
@@ -400,18 +406,18 @@
 </ul>
 <p>An empty array, <code translate="no" v-pre>[]</code>, is valid and displays zero records.</p>
 <h2 id="record-fields">Record Fields</h2>
-<retype-table copy-text="| Field | Required | Accepted value | Limit and behaviour |
-|---|---:|---|---|
-| `xuid` | Yes | String containing exactly 16 digits | Must be quoted. Numeric values are rejected. |
-| `username` | Yes | Non-empty string | Maximum 64 characters. Displayed as the player's gamertag. |
-| `reason` | Yes | Non-empty string | Maximum 2,000 characters. |
-| `type` | No | Supported ban-type identifier | Enables the Ban Type column and filter. |
-| `status` | No | `active`, `expired`, or `revoked` | Enables the Status column and filter. |
-| `effectiveAt` | No | ISO 8601 date-time or `null` | A non-null value enables the Recorded column and date sorting. |
-| `expiresAt` | No | ISO 8601 date-time or `null` | Enables Duration and Expiry support. |
-| `updatedAt` | No | ISO 8601 date-time or `null` | Retained as source metadata. It does not replace `effectiveAt` for Recorded sorting. |
-| `reportedRealm` | No | String, `null`, or empty value | Maximum 160 characters. A non-empty value enables the Reported Realm column. |
-| `evidence` | No | Array of evidence objects | Maximum eight evidence entries per record. |">
+<retype-table copy-text="| Field           | Required | Accepted value                      | Limit and behaviour                                                                  |
+| --------------- | -------: | ----------------------------------- | ------------------------------------------------------------------------------------ |
+| `xuid`          |      Yes | String containing exactly 16 digits | Must be quoted. Numeric values are rejected.                                         |
+| `username`      |      Yes | Non-empty string                    | Maximum 64 characters. Displayed as the player's gamertag.                           |
+| `reason`        |      Yes | Non-empty string                    | Maximum 2,000 characters.                                                            |
+| `type`          |       No | Supported ban-type identifier       | Enables the Ban Type column and filter.                                              |
+| `status`        |       No | `active`, `expired`, or `revoked`   | Enables the Status column and filter.                                                |
+| `effectiveAt`   |       No | ISO 8601 date-time or `null`        | A non-null value enables the Recorded column and date sorting.                       |
+| `expiresAt`     |       No | ISO 8601 date-time or `null`        | Enables Duration and Expiry support.                                                 |
+| `updatedAt`     |       No | ISO 8601 date-time or `null`        | Retained as source metadata. It does not replace `effectiveAt` for Recorded sorting. |
+| `reportedRealm` |       No | String, `null`, or empty value      | Maximum 160 characters. A non-empty value enables the Reported Realm column.         |
+| `evidence`      |       No | Array of evidence objects           | Maximum eight evidence entries per record.                                           |">
 <div class="table-wrapper scrollbar overflow-hidden">
 <table class="comfortable">
 <thead>
@@ -509,16 +515,16 @@
 <p>Use the XUID as the stable player identity. Gamertags can change, but the XUID should remain associated with the same Xbox account.</p>
 <h2 id="supported-ban-types">Supported Ban Types</h2>
 <p>Use the exact lowercase identifier in the <code translate="no" v-pre>type</code> field.</p>
-<retype-table copy-text="| Display name | JSON value | Suggested use |
-|---|---|---|
-| Nuking | `nuking` | Large-scale destructive activity |
-| Crashing | `crashing` | Deliberately disrupting clients, Realms, or services |
-| Cheating | `cheating` | Prohibited unfair gameplay modifications or tools |
-| Exploiting | `exploiting` | Abusing software, game, command, or system flaws |
-| Harassment | `harassment` | Targeted abusive or intimidating conduct |
-| Threats | `threats` | Credible or serious threatening conduct |
-| Ban Evasion | `ban_evasion` | Returning through another account or bypassing enforcement |
-| Other | `other` | Conduct that does not fit another supported category |">
+<retype-table copy-text="| Display name | JSON value    | Suggested use                                              |
+| ------------ | ------------- | ---------------------------------------------------------- |
+| Nuking       | `nuking`      | Large-scale destructive activity                           |
+| Crashing     | `crashing`    | Deliberately disrupting clients, Realms, or services       |
+| Cheating     | `cheating`    | Prohibited unfair gameplay modifications or tools          |
+| Exploiting   | `exploiting`  | Abusing software, game, command, or system flaws           |
+| Harassment   | `harassment`  | Targeted abusive or intimidating conduct                   |
+| Threats      | `threats`     | Credible or serious threatening conduct                    |
+| Ban Evasion  | `ban_evasion` | Returning through another account or bypassing enforcement |
+| Other        | `other`       | Conduct that does not fit another supported category       |">
 <div class="table-wrapper scrollbar overflow-hidden">
 <table class="comfortable">
 <thead>
@@ -582,11 +588,11 @@
 <p>Use <code translate="no" v-pre>&quot;type&quot;: &quot;other&quot;</code> explicitly when the record is intentionally categorised as Other.</p>
 <p>Realm Bot does not infer a type from the reason text.</p>
 <h2 id="supported-status-values">Supported Status Values</h2>
-<retype-table copy-text="| Status | Meaning |
-|---|---|
-| `active` | The moderation record is currently active |
-| `expired` | A temporary record has reached its end |
-| `revoked` | The record was withdrawn or overturned |">
+<retype-table copy-text="| Status    | Meaning                                   |
+| --------- | ----------------------------------------- |
+| `active`  | The moderation record is currently active |
+| `expired` | A temporary record has reached its end    |
+| `revoked` | The record was withdrawn or overturned    |">
 <div class="table-wrapper scrollbar overflow-hidden">
 <table class="comfortable">
 <thead>
@@ -644,11 +650,11 @@
 <p>A valid non-null <code translate="no" v-pre>effectiveAt</code> enables recorded-date support for the list.</p>
 <h3 id="expiresat"><code translate="no" v-pre>expiresAt</code></h3>
 <p>The presence and value of <code translate="no" v-pre>expiresAt</code> determine duration:</p>
-<retype-table copy-text="| Source value | Explorer duration |
-|---|---|
-| Field omitted | Unknown |
-| `&quot;expiresAt&quot;: null` | Permanent |
-| Valid date-time | Temporary |">
+<retype-table copy-text="| Source value        | Explorer duration |
+| ------------------- | ----------------- |
+| Field omitted       | Unknown           |
+| `&quot;expiresAt&quot;: null` | Permanent         |
+| Valid date-time     | Temporary         |">
 <div class="table-wrapper scrollbar overflow-hidden">
 <table class="comfortable">
 <thead>
@@ -701,11 +707,11 @@
 ]</code></pre>
 </doc-codeblock></div>
 <h3 id="evidence-fields">Evidence Fields</h3>
-<retype-table copy-text="| Field | Required | Limit | Behaviour |
-|---|---:|---:|---|
-| `url` | Yes | 2,048 characters | Must be an absolute HTTPS URL without embedded credentials |
-| `title` | No | 120 characters | Used as the evidence link label |
-| `caption` | No | 500 characters | Retained as supplementary evidence metadata |">
+<retype-table copy-text="| Field     | Required |            Limit | Behaviour                                                  |
+| --------- | -------: | ---------------: | ---------------------------------------------------------- |
+| `url`     |      Yes | 2,048 characters | Must be an absolute HTTPS URL without embedded credentials |
+| `title`   |       No |   120 characters | Used as the evidence link label                            |
+| `caption` |       No |   500 characters | Retained as supplementary evidence metadata                |">
 <div class="table-wrapper scrollbar overflow-hidden">
 <table class="comfortable">
 <thead>
@@ -766,15 +772,15 @@
 <p>Removing a file from GitHub may not remove it from commit history, forks, downloads, or caches.</p>
 <h2 id="explorer-capability-activation">Explorer Capability Activation</h2>
 <p>Optional columns and filters are activated at the list level.</p>
-<retype-table copy-text="| Explorer capability | Activation condition |
-|---|---|
-| Player and Reason | Always available because the fields are required |
-| Ban Type | At least one valid, non-empty `type` |
-| Status | At least one valid `status` |
+<retype-table copy-text="| Explorer capability | Activation condition                             |
+| ------------------- | ------------------------------------------------ |
+| Player and Reason   | Always available because the fields are required |
+| Ban Type            | At least one valid, non-empty `type`             |
+| Status              | At least one valid `status`                      |
 | Duration and Expiry | At least one record contains the `expiresAt` key |
-| Recorded Date | At least one non-null valid `effectiveAt` |
-| Reported Realm | At least one non-empty `reportedRealm` |
-| Evidence | At least one record contains the `evidence` key |">
+| Recorded Date       | At least one non-null valid `effectiveAt`        |
+| Reported Realm      | At least one non-empty `reportedRealm`           |
+| Evidence            | At least one record contains the `evidence` key  |">
 <div class="table-wrapper scrollbar overflow-hidden">
 <table class="comfortable">
 <thead>
@@ -912,20 +918,20 @@ git push</code></pre>
 </ol>
 <p>Reload an unsaved preview after publishing changes. For a saved source, check its last successful refresh under <strong>My Ban Lists</strong>; saving and refresh limits are explained in the <a href="../ban-list-explorer/#save-to-my-ban-lists">Ban List Explorer</a>.</p>
 <h2 id="validation-limits">Validation Limits</h2>
-<retype-table copy-text="| Limit | Current value |
-|---|---:|
-| Maximum JSON response size | 2 MiB, or 2,097,152 bytes |
-| Maximum input records | 5,000 |
-| Maximum evidence entries per record | 8 |
-| Maximum `username` length | 64 characters |
-| Maximum `reason` length | 2,000 characters |
-| Maximum `reportedRealm` length | 160 characters |
-| Maximum evidence title length | 120 characters |
-| Maximum evidence caption length | 500 characters |
-| Maximum evidence URL length | 2,048 characters |
-| Maximum custom-list URL length | 2,048 characters |
-| Remote request timeout | 8 seconds |
-| Preview rate limit | 5 attempts per 60 seconds per requester |">
+<retype-table copy-text="| Limit                               |                           Current value |
+| ----------------------------------- | --------------------------------------: |
+| Maximum JSON response size          |               2 MiB, or 2,097,152 bytes |
+| Maximum input records               |                                   5,000 |
+| Maximum evidence entries per record |                                       8 |
+| Maximum `username` length           |                           64 characters |
+| Maximum `reason` length             |                        2,000 characters |
+| Maximum `reportedRealm` length      |                          160 characters |
+| Maximum evidence title length       |                          120 characters |
+| Maximum evidence caption length     |                          500 characters |
+| Maximum evidence URL length         |                        2,048 characters |
+| Maximum custom-list URL length      |                        2,048 characters |
+| Remote request timeout              |                               8 seconds |
+| Preview rate limit                  | 5 attempts per 60 seconds per requester |">
 <div class="table-wrapper scrollbar overflow-hidden">
 <table class="comfortable">
 <thead>
@@ -998,23 +1004,23 @@ git push</code></pre>
 <p>The response must decode as valid UTF-8 JSON. Redirect responses are rejected rather than followed.</p>
 <p>If the preview limit is reached, wait at least one minute before trying again.</p>
 <h2 id="common-errors">Common Errors</h2>
-<retype-table copy-text="| Error or symptom | Likely cause | Resolution |
-|---|---|---|
-| JSON root must be an array | File uses `{ &quot;records&quot;: [...] }` | Remove the wrapper and use the array directly |
-| Invalid 16-digit XUID | XUID is numeric, too short, too long, or contains other characters | Use a quoted string containing exactly 16 digits |
-| Record requires a username | File uses `gamertag` instead of `username` | Rename the property to `username` |
-| Unsupported ban type | Display label or unknown value was supplied | Use an exact supported lowercase type identifier |
-| Unsupported status | Invalid, uppercase, null, or unknown status | Use `active`, `expired`, or `revoked`, or omit the field |
-| Invalid ISO 8601 date-time | Date is missing a time or timezone | Use a complete value ending in `Z` or an offset |
-| Invalid evidence list | Evidence is not an array or exceeds eight entries | Use an array containing no more than eight objects |
-| Evidence requires a URL | Evidence object has no usable `url` | Add a non-empty absolute HTTPS URL |
-| List is too large | File exceeds 2 MiB or 5,000 entries | Split or reduce the list |
-| Unsupported URL | Link points to a repository, folder, private file, or unsupported host | Use a public GitHub `.json` file URL |
-| List could not be reached | GitHub or the network did not respond within eight seconds | Verify the URL and retry |
-| Fewer records than expected | Exact duplicate records were removed | Remove duplicates or verify that records are genuinely distinct |
-| Optional filters do not appear | Relevant optional fields are absent | Add supported fields to the records |
-| Too many preview attempts | More than five attempts were made within one minute | Wait one minute and retry |
-| One bad record blocks everything | Validation is all-or-nothing | Correct the indicated record and reload |">
+<retype-table copy-text="| Error or symptom                 | Likely cause                                                           | Resolution                                                      |
+| -------------------------------- | ---------------------------------------------------------------------- | --------------------------------------------------------------- |
+| JSON root must be an array       | File uses `{ &quot;records&quot;: [...] }`                                       | Remove the wrapper and use the array directly                   |
+| Invalid 16-digit XUID            | XUID is numeric, too short, too long, or contains other characters     | Use a quoted string containing exactly 16 digits                |
+| Record requires a username       | File uses `gamertag` instead of `username`                             | Rename the property to `username`                               |
+| Unsupported ban type             | Display label or unknown value was supplied                            | Use an exact supported lowercase type identifier                |
+| Unsupported status               | Invalid, uppercase, null, or unknown status                            | Use `active`, `expired`, or `revoked`, or omit the field        |
+| Invalid ISO 8601 date-time       | Date is missing a time or timezone                                     | Use a complete value ending in `Z` or an offset                 |
+| Invalid evidence list            | Evidence is not an array or exceeds eight entries                      | Use an array containing no more than eight objects              |
+| Evidence requires a URL          | Evidence object has no usable `url`                                    | Add a non-empty absolute HTTPS URL                              |
+| List is too large                | File exceeds 2 MiB or 5,000 entries                                    | Split or reduce the list                                        |
+| Unsupported URL                  | Link points to a repository, folder, private file, or unsupported host | Use a public GitHub `.json` file URL                            |
+| List could not be reached        | GitHub or the network did not respond within eight seconds             | Verify the URL and retry                                        |
+| Fewer records than expected      | Exact duplicate records were removed                                   | Remove duplicates or verify that records are genuinely distinct |
+| Optional filters do not appear   | Relevant optional fields are absent                                    | Add supported fields to the records                             |
+| Too many preview attempts        | More than five attempts were made within one minute                    | Wait one minute and retry                                       |
+| One bad record blocks everything | Validation is all-or-nothing                                           | Correct the indicated record and reload                         |">
 <div class="table-wrapper scrollbar overflow-hidden">
 <table class="comfortable">
 <thead>

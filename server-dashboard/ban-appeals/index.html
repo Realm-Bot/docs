@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en" class="h-full">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="color-scheme" content="light dark">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.850527514665">
+
+    <!-- See retype.com -->
+    <meta name="generator" content="Retype 4.6.0">
+
+    <!-- Primary Meta Tags -->
+    <title>Ban Appeals | Realm Bot Docs</title>
+    <meta name="title" content="Ban Appeals | Realm Bot Docs">
+    <meta name="description" content="Configure a ban appeal portal, collect player responses and evidence, and review appeals on the dashboard or in Discord.">
+
+    <!-- Canonical -->
+    <link rel="canonical" href="https://help.realmbot.dev/server-dashboard/ban-appeals/">
+    <link rel="sitemap" type="application/xml" title="Sitemap" href="https://help.realmbot.dev/sitemap.xml">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://help.realmbot.dev/server-dashboard/ban-appeals/">
+    <meta property="og:title" content="Ban Appeals | Realm Bot Docs">
+    <meta property="og:description" content="Configure a ban appeal portal, collect player responses and evidence, and review appeals on the dashboard or in Discord.">
+    <meta property="og:site_name" content="Realm Bot">
+    <meta property="og:locale" content="en_US">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://help.realmbot.dev/server-dashboard/ban-appeals/">
+    <meta name="twitter:title" content="Ban Appeals | Realm Bot Docs">
+    <meta name="twitter:description" content="Configure a ban appeal portal, collect player responses and evidence, and review appeals on the dashboard or in Discord.">
+
+    <!-- Alternate Markdown -->
+    <link rel="alternate" type="text/markdown" href="https://help.realmbot.dev/server-dashboard/ban-appeals.md">
+
+    <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
+
+    <link id="retype-favicon" rel="icon" href="../../favicon.ico" />
+    <link href="../../resources/css/retype.css?v=4.6.0.850527514665" rel="stylesheet">
+
+    <script data-cfasync="false" src="../../resources/js/config.js?v=4.6.0.850527514665" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../../resources/js/lunr.js?v=4.6.0.850527514665" data-turbo-eval="false" defer></script>
+</head>
+<body>
+    <div id="retype-app" class="relative text-base antialiased text-base-text bg-base-bg font-body">
+    <div class="absolute bottom-0 left-0" style="top: 5rem; right: 50%"></div>
+
+    <header id="retype-header" class="sticky top-0 z-30 flex w-full h-16 bg-header-bg border-b border-header-border md:h-20">
+        <div class="container relative flex items-center justify-between pr-6 grow md:justify-start">
+            <!-- Mobile menu button skeleton -->
+            <button v-cloak class="skeleton retype-mobile-menu-button flex items-center justify-center shrink-0 overflow-hidden dark:text-white focus:outline-hidden rounded-full w-10 h-10 ml-3.5 md:hidden"><svg xmlns="http://www.w3.org/2000/svg" class="mb-px shrink-0" width="24" height="24" viewBox="0 0 24 24" role="presentation" style="margin-bottom: 0px;"><g fill="currentColor"><path d="M2 4h20v2H2zM2 11h20v2H2zM2 18h20v2H2z"></path></g></svg></button>
+            <div v-cloak id="retype-sidebar-left-toggle-button"></div>
+    
+            <!-- Logo -->
+            <div class="flex items-center justify-between h-full py-2 md:w-75">
+                <div class="flex items-center px-2 md:px-6">
+                    <a id="retype-branding-logo" href="https://help.realmbot.dev/" class="flex items-center leading-snug text-2xl">
+                        <span class="w-10 mr-2 grow-0 shrink-0 overflow-hidden">
+                            <img class="max-h-10 md:inline-block" src="../../images/brand/icon.png" alt="" width="40" height="40">
+                        </span>
+                        <span class="dark:text-white font-bold line-clamp-1 md:line-clamp-2">Realm Bot</span>
+                    </a><span id="retype-branding-label" class="inline-flex mt-1 px-2 py-1 ml-4 text-xs font-medium leading-none items-center rounded-md bg-branding-label-bg text-branding-label-text ring-1 ring-branding-label-border ring-inset md:inline-block">Docs</span>
+                </div>
+    
+                <span class="hidden h-8 border-r md:inline-block border-base-border"></span>
+            </div>
+    
+            <div class="flex justify-between md:grow">
+                <!-- Top Nav -->
+                <nav id="retype-header-nav" class="hidden md:flex">
+                    <ul class="flex flex-col mb-4 md:pl-16 md:mb-0 md:flex-row md:items-center">
+                        
+                    </ul>
+                </nav>
+    
+                <div v-cloak class="flex justify-end grow">
+                    <div id="retype-mobile-search-button"></div>
+                    <doc-search-desktop></doc-search-desktop>
+    
+                    <doc-theme-switch class="lg:ml-2"></doc-theme-switch>
+                    <doc-history></doc-history>
+                </div>
+            </div>
+        </div>
+    </header>
+
+
+    <div id="retype-container" class="container relative flex bg-white">
+        <!-- Sidebar Skeleton -->
+        <div v-cloak class="fixed flex flex-col shrink-0 duration-300 ease-in-out bg-sidebar-left-bg border-sidebar-left-border sidebar top-20 w-75 border-r h-screen md:sticky transition-transform skeleton">
+        
+            <div class="flex items-center h-16 px-6">
+                <input id="retype-filter-input-mock" class="w-full h-10 pl-8 px-3 py-2 transition-colors duration-200 ease-linear bg-filter-bg border border-filter-border rounded-lg shadow-none md:text-sm hover:border-filter-border-hover focus:outline-hidden focus:border-filter-border-focus placeholder-filter-placeholder" type="text">
+            </div>
+        
+            <div class="pl-6 mt-1 mb-4">
+                <div class="w-32 h-3 mb-4 bg-skeleton-bg rounded-full loading"></div>
+                <div class="w-48 h-3 mb-4 bg-skeleton-bg rounded-full loading"></div>
+                <div class="w-40 h-3 mb-4 bg-skeleton-bg rounded-full loading"></div>
+                <div class="w-32 h-3 mb-4 bg-skeleton-bg rounded-full loading"></div>
+                <div class="w-48 h-3 mb-4 bg-skeleton-bg rounded-full loading"></div>
+                <div class="w-40 h-3 mb-4 bg-skeleton-bg rounded-full loading"></div>
+            </div>
+        
+            <div class="shrink-0 mt-auto bg-transparent dark:border-base-border">
+                <a class="flex items-center justify-center flex-nowrap h-16 text-gray-350 dark:text-dark-400 hover:text-gray-600 dark:hover:text-dark-300 transition-colors duration-150 ease-in docs-powered-by" target="_blank" href="https://retype.com/" rel="noopener">
+                    <span class="text-xs whitespace-nowrap">Powered by</span>
+                    <svg xmlns="http://www.w3.org/2000/svg" class="ml-2" fill="currentColor" width="96" height="20" overflow="visible"><path d="M0 0v20h13.59V0H0zm11.15 17.54H2.44V2.46h8.71v15.08zM15.8 20h2.44V4.67L15.8 2.22zM20.45 6.89V20h2.44V9.34z"/><g><path d="M40.16 8.44c0 1.49-.59 2.45-1.75 2.88l2.34 3.32h-2.53l-2.04-2.96h-1.43v2.96h-2.06V5.36h3.5c1.43 0 2.46.24 3.07.73s.9 1.27.9 2.35zm-2.48 1.1c.26-.23.38-.59.38-1.09 0-.5-.13-.84-.4-1.03s-.73-.28-1.39-.28h-1.54v2.75h1.5c.72 0 1.2-.12 1.45-.35zM51.56 5.36V7.2h-4.59v1.91h4.13v1.76h-4.13v1.92h4.74v1.83h-6.79V5.36h6.64zM60.09 7.15v7.48h-2.06V7.15h-2.61V5.36h7.28v1.79h-2.61zM70.81 14.64h-2.06v-3.66l-3.19-5.61h2.23l1.99 3.45 1.99-3.45H74l-3.19 5.61v3.66zM83.99 6.19c.65.55.97 1.4.97 2.55s-.33 1.98-1 2.51-1.68.8-3.04.8h-1.23v2.59h-2.06V5.36h3.26c1.42 0 2.45.28 3.1.83zm-1.51 3.65c.25-.28.37-.69.37-1.22s-.16-.92-.48-1.14c-.32-.23-.82-.34-1.5-.34H79.7v3.12h1.38c.68 0 1.15-.14 1.4-.42zM95.85 5.36V7.2h-4.59v1.91h4.13v1.76h-4.13v1.92H96v1.83h-6.79V5.36h6.64z"/></g></svg>
+                </a>
+            </div>
+        </div>
+        
+        <!-- Sidebar component -->
+        <doc-sidebar v-cloak>
+            <template #sidebar-footer>
+                <div class="shrink-0 mt-auto border-t md:bg-transparent md:border-none dark:border-base-border">
+        
+                    <a class="flex items-center justify-center flex-nowrap h-16 text-gray-350 dark:text-dark-400 hover:text-gray-600 dark:hover:text-dark-300 transition-colors duration-150 ease-in docs-powered-by" target="_blank" href="https://retype.com/" rel="noopener">
+                        <span class="text-xs whitespace-nowrap">Powered by</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" class="ml-2" fill="currentColor" width="96" height="20" overflow="visible"><path d="M0 0v20h13.59V0H0zm11.15 17.54H2.44V2.46h8.71v15.08zM15.8 20h2.44V4.67L15.8 2.22zM20.45 6.89V20h2.44V9.34z"/><g><path d="M40.16 8.44c0 1.49-.59 2.45-1.75 2.88l2.34 3.32h-2.53l-2.04-2.96h-1.43v2.96h-2.06V5.36h3.5c1.43 0 2.46.24 3.07.73s.9 1.27.9 2.35zm-2.48 1.1c.26-.23.38-.59.38-1.09 0-.5-.13-.84-.4-1.03s-.73-.28-1.39-.28h-1.54v2.75h1.5c.72 0 1.2-.12 1.45-.35zM51.56 5.36V7.2h-4.59v1.91h4.13v1.76h-4.13v1.92h4.74v1.83h-6.79V5.36h6.64zM60.09 7.15v7.48h-2.06V7.15h-2.61V5.36h7.28v1.79h-2.61zM70.81 14.64h-2.06v-3.66l-3.19-5.61h2.23l1.99 3.45 1.99-3.45H74l-3.19 5.61v3.66zM83.99 6.19c.65.55.97 1.4.97 2.55s-.33 1.98-1 2.51-1.68.8-3.04.8h-1.23v2.59h-2.06V5.36h3.26c1.42 0 2.45.28 3.1.83zm-1.51 3.65c.25-.28.37-.69.37-1.22s-.16-.92-.48-1.14c-.32-.23-.82-.34-1.5-.34H79.7v3.12h1.38c.68 0 1.15-.14 1.4-.42zM95.85 5.36V7.2h-4.59v1.91h4.13v1.76h-4.13v1.92H96v1.83h-6.79V5.36h6.64z"/></g></svg>
+                    </a>
+                </div>
+            </template>
+        </doc-sidebar>
+
+        <div class="grow min-w-0 bg-body-bg">
+            <!-- Render "toolbar" template here on api pages --><!-- Render page content -->
+<div class="flex">
+    <div id="retype-main" class="min-w-0 p-4 grow md:px-16">
+        <main class="relative pb-12 lg:pt-2">
+            <div class="relative retype-markdown" id="retype-content">
+                <!-- Rendered if sidebar right is enabled -->
+                <div id="retype-sidebar-right-toggle"></div>
+                <nav id="retype-breadcrumb" class="breadcrumb" aria-label="Breadcrumb">
+                    <ol role="list">
+                        <li class="pr-4">
+                            <a href="../../" class="pr-4">
+                                Landing
+                            </a>
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"/>
+                            </svg>
+                        </li>
+                        <li class="pr-4">
+                            <span class="pr-4">
+                                Server Dashboard
+                            </span>
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M8.72 18.78a.75.75 0 0 1 0-1.06L14.44 12 8.72 6.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0Z"/>
+                            </svg>
+                        </li>
+                        <li class="pr-4">
+                            <a href="../../server-dashboard/ban-appeals/" class="pr-4">
+                                Ban Appeals
+                            </a>
+                        </li>
+                    </ol>
+                </nav>
+
+                <doc-page-actions></doc-page-actions>
+
+                <!-- Page content  -->
+<h1 id="ban-appeals">Ban Appeals</h1>
+<div class="-mt-3 mb-12 flex flex-wrap text-sm text-gray-400 dark:text-dark-350 items-center">
+    <div class="flex items-center">
+        <div>By</div>
+        <div class="ml-2 flex items-center">
+          <div class="shrink-0 w-8 h-8 overflow-hidden rounded-full">
+            <img class="object-cover" src="https://avatars.githubusercontent.com/u/295983043?s=96&amp;v=4">
+          </div>
+          <div class="ml-1 whitespace-nowrap text-gray-500 dark:text-dark-350">SerialxxV</div>
+        </div>
+    </div>
+</div>
+
+<div id="retype-page-description" class="description-display text-description font-description leading-description mb-description-margin-bottom mt-description-margin-top tracking-description text-transform-description">Configure a ban appeal portal, collect player responses and evidence, and review appeals on the dashboard or in Discord.</div>
+<p>Ban Appeals gives your server a public portal where eligible players can appeal Realm bans. Staff can review submissions on the dashboard or in a configured Discord channel.</p>
+<hr>
+<h2 id="set-up-the-appeal-portal">Set Up the Appeal Portal</h2>
+<ol>
+<li>Open <strong>Ban Appeals</strong> for the selected Discord server and select <strong>Settings</strong>.</li>
+<li>Enable the portal and set a <strong>Portal Title</strong>.</li>
+<li>Add optional instructions or rules for players.</li>
+<li>Choose <strong>Eligible Realms</strong>, or leave the selection empty to accept appeals for all connected Realms.</li>
+<li>Copy the <strong>Public Appeal Portal Link</strong> and share it with players.</li>
+</ol>
+<p>You can also set a custom URL slug using 2–48 lowercase letters, numbers, hyphens, or underscores. Settings save automatically; check the save indicator before leaving the page.</p>
+<hr>
+<h2 id="custom-appeal-questions">Custom Appeal Questions</h2>
+<p>Use the form builder to add up to <strong>15 questions</strong>, or select <strong>Load Starter Questions</strong>. You can edit and reorder questions, provide help text, and mark answers as required.</p>
+<p>Available field types include short text, paragraph, agreement checkbox, multiple-choice checkboxes, and a single-select dropdown.</p>
+<p>Enable <strong>Allow Evidence Uploads</strong> to let players attach up to three images in PNG, JPG, WebP, or GIF format.</p>
+<blockquote>
+<p><strong>Best practice:</strong> Ask for the information staff need to review the ban. Avoid requesting passwords or other sensitive account credentials.</p>
+</blockquote>
+<hr>
+<h2 id="player-experience">Player Experience</h2>
+<p>Players open the public appeal link, sign in using Xbox/Microsoft or Discord, and complete the appeal form for an eligible ban. If evidence uploads are enabled, they can attach images to support their appeal.</p>
+<p>Share the portal link in a place banned players can access, such as your server&#x27;s rules page or ban notification.</p>
+<hr>
+<h2 id="discord-staff-review-and-ban-notifications">Discord Staff Review and Ban Notifications</h2>
+<h3 id="staff-appeals-channel">Staff Appeals Channel</h3>
+<p>Select a <strong>Staff Appeals Channel</strong> for new appeal notifications. If no channel is selected, appeals can still be reviewed on the dashboard.</p>
+<p>Choose <strong>Discord Reviewer Roles</strong> to allow those roles to review appeals in Discord. If no reviewer roles are selected, Discord review is limited to administrators. Enable <strong>Ping Reviewer Roles</strong> if you want the selected roles mentioned when a new appeal is submitted.</p>
+<p>Use a staff-only channel and make sure Realm Bot can view and send messages in it.</p>
+<h3 id="dm-banned-players">DM Banned Players</h3>
+<p>Enable <strong>DM Banned Players</strong> to send linked Discord users an appeal link when they are banned from a Realm. You can customise the message using <code translate="no" v-pre>{guild}</code>, <code translate="no" v-pre>{realms}</code>, <code translate="no" v-pre>{reason}</code>, <code translate="no" v-pre>{duration}</code>, and <code translate="no" v-pre>{appeal_url}</code>.</p>
+<p>A player must have a linked Discord account for Realm Bot to know where to send the message.</p>
+<hr>
+<h2 id="reviewing-appeals">Reviewing Appeals</h2>
+<p>Open the appeals queue in <strong>Ban Appeals</strong> to review submissions.</p>
+<ol>
+<li>Filter by status or search by gamertag, XUID, or appeal number.</li>
+<li>Open an appeal to inspect its details, answers, and any evidence.</li>
+<li>Approve or deny the appeal from the dashboard, or use the review controls in the configured Discord channel.</li>
+</ol>
+<p>The queue includes <strong>Pending</strong>, <strong>Approved</strong>, and <strong>Denied</strong> filters. Review evidence and the original ban before making a decision.</p>
+<hr>
+<h2 id="automated-actions-and-re-appeal-cooldown">Automated Actions and Re-Appeal Cooldown</h2>
+<h3 id="auto-unban-on-approval">Auto-Unban on Approval</h3>
+<p>Enable <strong>Auto-Unban on Approval</strong> to automatically unban the player from the appealed Realm or Realms when their appeal is approved. This action respects Global Ban Database restrictions.</p>
+<h3 id="auto-reinvite-on-approval">Auto-Reinvite on Approval</h3>
+<p>Enable <strong>Auto-Reinvite on Approval</strong> to automatically send the player a Realm invite after approval.</p>
+<p>Check the review result and any reported errors: an approved appeal does not guarantee every automated Realm action succeeded.</p>
+<h3 id="cooldown-after-denied-appeal">Cooldown After Denied Appeal</h3>
+<p>Choose when a player can appeal again after a denial. Options include an immediate re-appeal, preset or custom cooldowns, and never allowing a re-appeal.</p>
+<hr>
+<h2 id="recommended-configuration">Recommended Configuration</h2>
+<ol>
+<li>Enable the portal and write clear appeal instructions.</li>
+<li>Select the Realms you want to include and add the questions staff need.</li>
+<li>Set a staff-only appeals channel and assign reviewer roles.</li>
+<li>Choose whether to notify linked players and automate unbans or reinvites.</li>
+<li>Set a denial cooldown that suits your community and share the portal link.</li>
+</ol>
+<hr>
+<h2 id="troubleshooting">Troubleshooting</h2>
+<h3 id="a-player-cannot-submit-an-appeal">A player cannot submit an appeal</h3>
+<ul>
+<li>Confirm the portal is enabled and the player is using the current portal link.</li>
+<li>Check that the relevant Realm is eligible and the player signs in with the account associated with the ban.</li>
+<li>Check whether a previous denial has a re-appeal cooldown.</li>
+</ul>
+<h3 id="appeal-notifications-are-missing-in-discord">Appeal notifications are missing in Discord</h3>
+<ul>
+<li>Confirm a <strong>Staff Appeals Channel</strong> is selected and Realm Bot can view and send messages in it.</li>
+<li>Check reviewer roles and enable <strong>Ping Reviewer Roles</strong> if mentions are needed.</li>
+<li>Check the dashboard queue for the submission.</li>
+</ul>
+<h3 id="a-player-did-not-receive-a-ban-dm">A player did not receive a ban DM</h3>
+<ul>
+<li>Confirm <strong>DM Banned Players</strong> is enabled and the player&#x27;s Discord account is linked.</li>
+<li>Share the public appeal link directly if a DM cannot be delivered.</li>
+</ul>
+<h3 id="an-approved-player-is-still-banned-or-has-no-invite">An approved player is still banned or has no invite</h3>
+<ul>
+<li>Check whether the corresponding automatic action is enabled and review any reported errors.</li>
+<li>Confirm the ban is not subject to Global Ban Database restrictions.</li>
+<li>Check the affected Realm and handle the unban or invite manually if needed.</li>
+</ul>
+<hr>
+<div id="retype-backlinks">
+    <h2>See also</h2>
+<div class="card-compact-group">
+<div class="card-compact-container">
+    <a href="/server-dashboard/overview/" class="group card-compact no-link">
+        <div class="card-compact-body">
+            <div class="card-compact-header">
+                <span class="card-compact-title">Server Dashboard</span>
+            </div>
+            <p class="card-compact-description">Understand the Server Dashboard overview, including Premium status, linked account details, connected Realms, and where to configure server-wide settings.</p>
+        </div>
+    </a>
+</div>
+</div>
+</div>
+
+                
+                <!-- Required only on API pages -->
+                <doc-toolbar-member-filter-no-results></doc-toolbar-member-filter-no-results>
+            </div>
+            <footer id="retype-content-footer" class="clear-both">
+            
+                <nav id="retype-nextprev" class="print:hidden flex mt-14">
+                    <div class="w-1/2">
+                        <a class="px-5 py-4 h-full flex items-center break-normal font-medium text-body-link border border-base-border hover:border-base-border-hover rounded-l-lg transition-colors duration-150 relative hover:z-5" href="../../server-dashboard/server-warnings/">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="mr-3" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" overflow="visible"><path d="M19 11H7.41l5.29-5.29a.996.996 0 10-1.41-1.41l-7 7a1 1 0 000 1.42l7 7a1.024 1.024 0 001.42-.01.996.996 0 000-1.41L7.41 13H19c.55 0 1-.45 1-1s-.45-1-1-1z" /><path fill="none" d="M0 0h24v24H0z" /></svg>
+                            <span>
+                                <span class="block text-xs font-normal text-base-text-muted">Previous</span>
+                                <span class="block mt-1">Warn Settings</span>
+                            </span>
+                        </a>
+                    </div>
+            
+                    <div class="w-1/2">
+                        <a class="px-5 py-4 -mx-px h-full flex items-center justify-end break-normal font-medium text-body-link border border-base-border hover:border-base-border-hover rounded-r-lg transition-colors duration-150 relative hover:z-5" href="../../server-dashboard/server-command-settings/">
+                            <span>
+                                <span class="block text-xs font-normal text-right text-base-text-muted">Next</span>
+                                <span class="block mt-1">Command Settings</span>
+                            </span>
+                            <svg xmlns="http://www.w3.org/2000/svg" class="ml-3" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" overflow="visible"><path d="M19.92 12.38a1 1 0 00-.22-1.09l-7-7a.996.996 0 10-1.41 1.41l5.3 5.3H5c-.55 0-1 .45-1 1s.45 1 1 1h11.59l-5.29 5.29a.996.996 0 000 1.41c.19.2.44.3.7.3s.51-.1.71-.29l7-7c.09-.09.16-.21.21-.33z" /><path fill="none" d="M0 0h24v24H0z" /></svg>
+                        </a>
+                    </div>
+                </nav>
+            </footer>
+        </main>
+
+        <div id="retype-page-footer" class="print:border-none border-t border-base-border pt-6 mb-8">
+            <footer class="flex flex-wrap items-center justify-between print:justify-center">
+                <div id="retype-footer-links" class="print:hidden">
+                    <ul class="flex flex-wrap items-center text-sm">
+                    </ul>
+                </div>
+                <div id="retype-copyright" class="print:justify-center py-2 text-footer-text font-footer-link text-sm leading-relaxed"><p>© Copyright 2026. All rights reserved.</p></div>
+            </footer>
+        </div>
+    </div>
+
+    <!-- Rendered if sidebar right is enabled -->
+    <!-- Sidebar right skeleton-->
+    <div v-cloak class="fixed top-0 bottom-0 right-0 translate-x-full bg-sidebar-right-bg border-sidebar-right-border lg:sticky lg:border-l lg:shrink-0 lg:pt-6 lg:translate-x-0 sm:w-1/2 lg:w-64 lg:z-0 md:w-104 sidebar-right skeleton">
+        <div class="pl-5">
+            <div class="w-32 h-3 mb-4 bg-skeleton-bg rounded-full loading"></div>
+            <div class="w-48 h-3 mb-4 bg-skeleton-bg rounded-full loading"></div>
+            <div class="w-40 h-3 mb-4 bg-skeleton-bg rounded-full loading"></div>
+        </div>
+    </div>
+
+    <!-- User should be able to hide sidebar right -->
+    <doc-sidebar-right v-cloak></doc-sidebar-right>
+</div>
+
+        </div>
+    </div>
+
+    <doc-search-mobile></doc-search-mobile>
+    <doc-back-to-top></doc-back-to-top>
+</div>
+
+
+    <div id="retype-overlay-target"></div>
+
+        <script data-cfasync="false">window.__DOCS__ = { "title": "Ban Appeals", level: 2, icon: "file", hasPrism: false, hasInstagram: false, hasMermaid: false, hasMath: false, tocDepth: 23, "md": "/server-dashboard/ban-appeals.md" }</script>
+</body>
+</html>

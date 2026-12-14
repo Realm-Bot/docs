@@ -22,7 +22,7 @@ Link-only panels do not require an active in-game command path after the message
 
 ## Create a Panel
 
-1. Open **Tools** and select **Embed Panel** for the intended Realm.
+1. Open **Tools** and select **Embed Panel** for the intended Realm. ![Embed Panel Configuration](../images/modules/embed-panel/showcase.png)
 2. Set the embed title, description and colour, then check the preview.
 3. Add no more than five buttons.
 4. For each button, choose either a trusted URL or a safe Realm command.

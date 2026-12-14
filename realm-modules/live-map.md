@@ -21,12 +21,12 @@ In a connected Discord server, `/map` provides **View Map** and **Map Settings**
 
 ## Visibility Settings
 
-| Setting | Default | What visitors see |
-| --- | --- | --- |
-| **Show Players** | On | The online roster and any available player positions. Turn it off to share terrain without player locations. |
-| **Self Only** | Off | Signed-out visitors see no players. A visitor signed in with Discord can see only their own marker while their linked Xbox account is playing and its position is available. Enabling this turns off **Show Players**; turn **Show Players** back on explicitly if you want public positions again. |
-| **Show Structures** | On | Available landmarks. Under **Structure types**, search or hide individual types. With a search active, **Show all** and **Hide all** apply only to matching types. |
-| **Show World Clock** | On | The Realm's in-game time of day when the bot receives it. |
+| Setting              | Default | What visitors see                                                                                                                                                                                                                                                                                   |
+| -------------------- | ------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Show Players**     | On      | The online roster and any available player positions. Turn it off to share terrain without player locations.                                                                                                                                                                                        |
+| **Self Only**        | Off     | Signed-out visitors see no players. A visitor signed in with Discord can see only their own marker while their linked Xbox account is playing and its position is available. Enabling this turns off **Show Players**; turn **Show Players** back on explicitly if you want public positions again. |
+| **Show Structures**  | On      | Available landmarks. Under **Structure types**, search or hide individual types. With a search active, **Show all** and **Hide all** apply only to matching types.                                                                                                                                  |
+| **Show World Clock** | On      | The Realm's in-game time of day when the bot receives it.                                                                                                                                                                                                                                           |
 
 ## Using the Map
 
@@ -45,11 +45,11 @@ A linked Realm owner or Minecraft operator can also whisper to or kick an online
 
 ## Disable or Reset the Map
 
-| Action | Effect |
-| --- | --- |
-| **Disable** | Stops the public link from showing the map. Re-enable within **48 hours** to restore the same link and terrain. After that, the saved map is deleted. |
-| **Reset Map** | Permanently clears mapped terrain and starts mapping again. It **keeps the same public link** and does not reset your Minecraft world. |
-| **Reset Structures** | Recalculates landmarks without clearing mapped terrain. |
+| Action               | Effect                                                                                                                                                |
+| -------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Disable**          | Stops the public link from showing the map. Re-enable within **48 hours** to restore the same link and terrain. After that, the saved map is deleted. |
+| **Reset Map**        | Permanently clears mapped terrain and starts mapping again. It **keeps the same public link** and does not reset your Minecraft world.                |
+| **Reset Structures** | Recalculates landmarks without clearing mapped terrain.                                                                                               |
 
 ## Troubleshooting
 

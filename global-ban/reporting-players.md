@@ -40,13 +40,13 @@ Choose the closest category. Do not select **Other** for an incident already cov
 
 ## Website Evidence Requirements
 
-| Requirement | Limit |
-|---|---|
-| Supported formats | PNG, JPG, JPEG, WebP, and GIF |
-| Maximum size per file | 10 MB |
-| Maximum combined attachment size | 20 MB |
-| Minimum attachments | 1 |
-| Maximum attachments | 3 |
+| Requirement                      | Limit                         |
+| -------------------------------- | ----------------------------- |
+| Supported formats                | PNG, JPG, JPEG, WebP, and GIF |
+| Maximum size per file            | 10 MB                         |
+| Maximum combined attachment size | 20 MB                         |
+| Minimum attachments              | 1                             |
+| Maximum attachments              | 3                             |
 
 Videos, PDFs, archives, text files, and unsupported image formats are rejected.
 
@@ -83,13 +83,13 @@ Use the gamertag, XUID or case number to identify the report. Each entry shows i
 
 ### Report Statuses
 
-| Status | Meaning |
-|---|---|
-| Pending Review | The case was submitted and is waiting for review |
-| Under Review | An authorised reviewer is assessing the report |
-| Approved | The report was accepted and can produce a Realm Hub record |
-| Denied | The report did not meet the Global Ban standard |
-| Expired | No decision was recorded before the seven-day review window ended |
+| Status         | Meaning                                                           |
+| -------------- | ----------------------------------------------------------------- |
+| Pending Review | The case was submitted and is waiting for review                  |
+| Under Review   | An authorised reviewer is assessing the report                    |
+| Approved       | The report was accepted and can produce a Realm Hub record        |
+| Denied         | The report did not meet the Global Ban standard                   |
+| Expired        | No decision was recorded before the seven-day review window ended |
 
 An approved report can produce an active Realm Hub record. Connected Realms enforcing the resulting category are then updated asynchronously.
 
@@ -151,4 +151,4 @@ Close and reopen Discord's command menu. If `/db report` remains unavailable, us
 - [Global Ban Overview](overview.md)
 - [Realm Protection](realm-protection.md)
 - [Ban List Explorer](ban-list-explorer.md)
-- [`/db report` command reference](<../Commands/Banlist/report.md>)
+- [`/db report` command reference](../Commands/Banlist/report.md)

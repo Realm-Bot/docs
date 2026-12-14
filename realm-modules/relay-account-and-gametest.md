@@ -22,20 +22,20 @@ The **Realm Bot GameTest Pack** provides an in-game bridge for features such as 
 
 ## Feature Dependency Matrix
 
-| Feature                                    | GameTest required | Connected Relay Account required            |
-| ------------------------------------------ | ----------------- | ------------------------------------------- |
-| Chat Relay player chat                     | No                | Yes                                         |
-| Chat Relay emotes                          | No                | Yes                                         |
-| Scoreboard Leaderboards                    | Yes               | Yes                                         |
-| Player Lookup enriched live data           | Conditional       | Yes for live data                           |
-| Tebex empty-slot conditions                | Conditional       | Yes                                         |
+| Feature                                    | GameTest required | Connected Relay Account required                                                     |
+| ------------------------------------------ | ----------------- | ------------------------------------------------------------------------------------ |
+| Chat Relay player chat                     | No                | Yes                                                                                  |
+| Chat Relay emotes                          | No                | Yes                                                                                  |
+| Scoreboard Leaderboards                    | Yes               | Yes                                                                                  |
+| Player Lookup enriched live data           | Conditional       | Yes for live data                                                                    |
+| Tebex empty-slot conditions                | Conditional       | Yes                                                                                  |
 | [Live Playerlist](live-playerlist.md)      | No                | For live events; Microsoft's roster or a saved snapshot can be used during an outage |
-| Leveling System                            | No                | Yes                                         |
-| Live Map terrain updates                   | No                | Yes; a map-only connection is sufficient    |
-| Live Map player coordinates                | Yes               | Yes; a map-only connection is sufficient    |
-| Bot Detection, Member Gate, Skin Filtering | No                | Yes                                         |
-| Realm Console                              | No                | Yes                                         |
-| Realm Stories                              | No                | No; linked account access is still required |
+| Leveling System                            | No                | Yes                                                                                  |
+| Live Map terrain updates                   | No                | Yes; a map-only connection is sufficient                                             |
+| Live Map player coordinates                | Yes               | Yes; a map-only connection is sufficient                                             |
+| Bot Detection, Member Gate, Skin Filtering | No                | Yes                                                                                  |
+| Realm Console                              | No                | Yes                                                                                  |
+| Realm Stories                              | No                | No; linked account access is still required                                          |
 
 **Conditional** means the feature can use GameTest for a specific data source or condition but may retain more limited behaviour without it.
 

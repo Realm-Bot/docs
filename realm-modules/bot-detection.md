@@ -27,7 +27,7 @@ The GameTest Pack is not required for Bot Detection.
 
 ## Configuration
 
-![Bot Detection Configuration](/images/bot-detection.png)
+![Bot Detection Configuration](/images/modules/bot-detection/showcase.png)
 
 ### Experimental Detection
 

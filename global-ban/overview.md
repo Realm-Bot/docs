@@ -4,24 +4,24 @@ The **Realm Hub Global Ban Database** is Realm Bot's shared moderation system fo
 
 ## Quick Links
 
-| Feature | Site path |
-|---|---|
-| Browse public records | `/ban-list` |
-| Manage your saved lists | `/ban-list/lists` |
-| Report a player | `/ban-list/report` |
-| View your reports | `/ban-list/reports` |
-| Reporting help | [Reporting Players](reporting-players.md) |
-| View your appeals | `/appeal` |
+| Feature                 | Site path                                        |
+| ----------------------- | ------------------------------------------------ |
+| Browse public records   | `/ban-list`                                      |
+| Manage your saved lists | `/ban-list/lists`                                |
+| Report a player         | `/ban-list/report`                               |
+| View your reports       | `/ban-list/reports`                              |
+| Reporting help          | [Reporting Players](reporting-players.md)        |
+| View your appeals       | `/appeal`                                        |
 | Manage Realm protection | Dashboard -> Server -> Realm -> Tools -> Banlist |
 
 Open the listed dashboard paths while signed in.
 
 ## Different Lists and Sources
 
-| System | Purpose |
-|---|---|
-| Realm Hub Database | Shared moderation records maintained through Realm Hub reporting and review |
-| Realm banlist | Players currently banned from one specific Realm, including local and applied Global Ban entries |
+| System              | Purpose                                                                                                                                      |
+| ------------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
+| Realm Hub Database  | Shared moderation records maintained through Realm Hub reporting and review                                                                  |
+| Realm banlist       | Players currently banned from one specific Realm, including local and applied Global Ban entries                                             |
 | Custom GitHub lists | Publisher-maintained lists you can preview and save. Enforcement requires a separate assignment and protection settings on the target Realm. |
 
 Reports submitted through Realm Bot affect only the Realm Hub Database. They do not modify a third-party source.

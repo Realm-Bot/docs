@@ -4,7 +4,7 @@ Skin Filtering removes players whose skins match a category you have blocked, su
 
 Skin Filtering is currently a [!badge Beta|info] feature. Some false positives may occur depending on the skin type and platform behaviour.
 
-![Skin Filtering Configuration](/images/skin-filtering.png)
+![Skin Filtering Configuration](/images/modules/skin-filtering/showcase.png)
 
 ---
 
@@ -40,7 +40,7 @@ Filters "4D" or Horion-style skins commonly associated with exploit clients and 
 
 When a player is detected using a disallowed skin type, Realm Bot removes the player with the reason **Unfair Skin** and records the outcome in the configured Automod channel.
 
-![Skin Filtering Example (Discord Output)](/images/skin-filtering-example.png)
+![Skin Filtering Example (Discord Output)](/images/modules/skin-filtering/example.png)
 
 ---
 
@@ -48,7 +48,7 @@ When a player is detected using a disallowed skin type, Realm Bot removes the pl
 
 A small skin can make a player harder to spot in PvP.
 
-![Small Skin Example (In-Game Context)](/images/skin-filtering-example-context.png)
+![Small Skin Example (In-Game Context)](/images/modules/skin-filtering/example-context.png)
 
 ---
 
@@ -70,6 +70,7 @@ Consider filtering on public or competitive Realms where visibility affects play
 ## Beta Notes and False Positives
 
 If you observe false positives:
+
 - disable the category most likely to be causing false positives first
 - enable one filter at a time to isolate the cause
 - log affected gamertags and timestamps for support review

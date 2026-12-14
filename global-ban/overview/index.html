@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849838979117">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.850527514665">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -23,6 +23,10 @@
     <meta property="og:url" content="https://help.realmbot.dev/global-ban/overview/">
     <meta property="og:title" content="Global Ban Overview | Realm Bot Docs">
     <meta property="og:description" content="Understand the Realm Hub Global Ban Database, its public features, source boundaries, and moderation lifecycle.">
+    <meta property="og:image" content="https://help.realmbot.dev/images/global-ban/rb_banner_global-ban-overview.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Global Ban Overview | Realm Bot Docs">
     <meta property="og:site_name" content="Realm Bot">
     <meta property="og:locale" content="en_US">
 
@@ -31,6 +35,8 @@
     <meta name="twitter:url" content="https://help.realmbot.dev/global-ban/overview/">
     <meta name="twitter:title" content="Global Ban Overview | Realm Bot Docs">
     <meta name="twitter:description" content="Understand the Realm Hub Global Ban Database, its public features, source boundaries, and moderation lifecycle.">
+    <meta name="twitter:image" content="https://help.realmbot.dev/images/global-ban/rb_banner_global-ban-overview.png">
+    <meta name="twitter:image:alt" content="Global Ban Overview | Realm Bot Docs">
 
     <!-- Alternate Markdown -->
     <link rel="alternate" type="text/markdown" href="https://help.realmbot.dev/global-ban/overview.md">
@@ -38,11 +44,11 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="../../favicon.ico" />
-    <link href="../../resources/css/retype.css?v=4.6.0.849838979117" rel="stylesheet">
+    <link href="../../resources/css/retype.css?v=4.6.0.850527514665" rel="stylesheet">
 
-    <script data-cfasync="false" src="../../resources/js/config.js?v=4.6.0.849838979117" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../../resources/js/config.js?v=4.6.0.850527514665" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../../resources/js/lunr.js?v=4.6.0.849838979117" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../../resources/js/lunr.js?v=4.6.0.850527514665" data-turbo-eval="false" defer></script>
 </head>
 <body>
     <div id="retype-app" class="relative text-base antialiased text-base-text bg-base-bg font-body">
@@ -179,14 +185,14 @@
 <div id="retype-page-description" class="description-display text-description font-description leading-description mb-description-margin-bottom mt-description-margin-top tracking-description text-transform-description">Understand the Realm Hub Global Ban Database, its public features, source boundaries, and moderation lifecycle.</div>
 <p>The <strong>Realm Hub Global Ban Database</strong> is Realm Bot&#x27;s shared moderation system for Minecraft Bedrock Realms. It lets players submit evidence-backed reports, publishes reviewed moderation records, allows eligible account-owned appeals, and lets Realm owners enforce selected record categories.</p>
 <h2 id="quick-links">Quick Links</h2>
-<retype-table copy-text="| Feature | Site path |
-|---|---|
-| Browse public records | `/ban-list` |
-| Manage your saved lists | `/ban-list/lists` |
-| Report a player | `/ban-list/report` |
-| View your reports | `/ban-list/reports` |
-| Reporting help | [Reporting Players](reporting-players.md) |
-| View your appeals | `/appeal` |
+<retype-table copy-text="| Feature                 | Site path                                        |
+| ----------------------- | ------------------------------------------------ |
+| Browse public records   | `/ban-list`                                      |
+| Manage your saved lists | `/ban-list/lists`                                |
+| Report a player         | `/ban-list/report`                               |
+| View your reports       | `/ban-list/reports`                              |
+| Reporting help          | [Reporting Players](reporting-players.md)        |
+| View your appeals       | `/appeal`                                        |
 | Manage Realm protection | Dashboard -&gt; Server -&gt; Realm -&gt; Tools -&gt; Banlist |">
 <div class="table-wrapper scrollbar overflow-hidden">
 <table class="comfortable">
@@ -231,10 +237,10 @@
 </retype-table>
 <p>Open the listed dashboard paths while signed in.</p>
 <h2 id="different-lists-and-sources">Different Lists and Sources</h2>
-<retype-table copy-text="| System | Purpose |
-|---|---|
-| Realm Hub Database | Shared moderation records maintained through Realm Hub reporting and review |
-| Realm banlist | Players currently banned from one specific Realm, including local and applied Global Ban entries |
+<retype-table copy-text="| System              | Purpose                                                                                                                                      |
+| ------------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
+| Realm Hub Database  | Shared moderation records maintained through Realm Hub reporting and review                                                                  |
+| Realm banlist       | Players currently banned from one specific Realm, including local and applied Global Ban entries                                             |
 | Custom GitHub lists | Publisher-maintained lists you can preview and save. Enforcement requires a separate assignment and protection settings on the target Realm. |">
 <div class="table-wrapper scrollbar overflow-hidden">
 <table class="comfortable">

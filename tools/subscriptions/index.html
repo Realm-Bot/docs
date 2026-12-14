@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849838979117">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.850527514665">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -23,6 +23,10 @@
     <meta property="og:url" content="https://help.realmbot.dev/tools/subscriptions/">
     <meta property="og:title" content="Subscription Management | Realm Bot Docs">
     <meta property="og:description" content="Manage payment details, billing periods and renewal for a paid Realm Bot subscription.">
+    <meta property="og:image" content="https://help.realmbot.dev/images/tools/rb_banner_subscription-management.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Subscription Management | Realm Bot Docs">
     <meta property="og:site_name" content="Realm Bot">
     <meta property="og:locale" content="en_US">
 
@@ -31,6 +35,8 @@
     <meta name="twitter:url" content="https://help.realmbot.dev/tools/subscriptions/">
     <meta name="twitter:title" content="Subscription Management | Realm Bot Docs">
     <meta name="twitter:description" content="Manage payment details, billing periods and renewal for a paid Realm Bot subscription.">
+    <meta name="twitter:image" content="https://help.realmbot.dev/images/tools/rb_banner_subscription-management.png">
+    <meta name="twitter:image:alt" content="Subscription Management | Realm Bot Docs">
 
     <!-- Alternate Markdown -->
     <link rel="alternate" type="text/markdown" href="https://help.realmbot.dev/tools/subscriptions.md">
@@ -38,11 +44,11 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="../../favicon.ico" />
-    <link href="../../resources/css/retype.css?v=4.6.0.849838979117" rel="stylesheet">
+    <link href="../../resources/css/retype.css?v=4.6.0.850527514665" rel="stylesheet">
 
-    <script data-cfasync="false" src="../../resources/js/config.js?v=4.6.0.849838979117" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../../resources/js/config.js?v=4.6.0.850527514665" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../../resources/js/lunr.js?v=4.6.0.849838979117" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../../resources/js/lunr.js?v=4.6.0.850527514665" data-turbo-eval="false" defer></script>
 </head>
 <body>
     <div id="retype-app" class="relative text-base antialiased text-base-text bg-base-bg font-body">
@@ -173,18 +179,25 @@
           </div>
           <div class="ml-1 whitespace-nowrap text-gray-500 dark:text-dark-350">Frazer</div>
         </div>
+        <div>,</div>
+        <div class="ml-2 flex items-center">
+          <div class="shrink-0 w-8 h-8 overflow-hidden rounded-full">
+            <img class="object-cover" src="https://avatars.githubusercontent.com/u/295983043?s=96&amp;v=4">
+          </div>
+          <div class="ml-1 whitespace-nowrap text-gray-500 dark:text-dark-350">SerialxxV</div>
+        </div>
     </div>
 </div>
 
 <div id="retype-page-description" class="description-display text-description font-description leading-description mb-description-margin-bottom mt-description-margin-top tracking-description text-transform-description">Manage payment details, billing periods and renewal for a paid Realm Bot subscription.</div>
 <p>Open <a href="https://dashboard.realmbot.dev/subscriptions" class="outbound" target="_blank"><span>Subscriptions</span><svg xmlns="http://www.w3.org/2000/svg" class="retype-outbound-trigger docs-icon ml-1" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><g fill="currentColor"><path d="M15.5 2.25a.75.75 0 0 1 .75-.75h5.5a.75.75 0 0 1 .75.75v5.5a.75.75 0 0 1-1.5 0V4.06l-6.22 6.22a.75.75 0 1 1-1.06-1.06L19.94 3h-3.69a.75.75 0 0 1-.75-.75Z"/><path d="M2.5 4.25c0-.966.784-1.75 1.75-1.75h8.5a.75.75 0 0 1 0 1.5h-8.5a.25.25 0 0 0-.25.25v15.5c0 .138.112.25.25.25h15.5a.25.25 0 0 0 .25-.25v-8.5a.75.75 0 0 1 1.5 0v8.5a1.75 1.75 0 0 1-1.75 1.75H4.25a1.75 1.75 0 0 1-1.75-1.75V4.25Z"/></g></svg></a> while signed in with the Discord account used for the purchase. Check the current plan and billing period before making changes. Use checkout for the current price.</p>
 <h2 id="manage-a-stripe-subscription">Manage a Stripe Subscription</h2>
-<retype-table copy-text="| Under **Subscription Management** | What to do |
-| --- | --- |
-| **Update Payment Method** | Select **Update** to open the Stripe customer portal and change payment details. |
-| **Change Billing Period** | Select **Switch to Yearly** or **Switch to Monthly**. Review the change before confirming. |
-| **Cancel Subscription** | Select **Cancel** and confirm. Cancellation is scheduled for the end of the current billing period; access continues until then. |
-| **Reactivate** | If cancellation is scheduled and the period has not ended, select **Reactivate** to resume renewal. |">
+<retype-table copy-text="| Under **Subscription Management** | What to do                                                                                                                       |
+| --------------------------------- | -------------------------------------------------------------------------------------------------------------------------------- |
+| **Update Payment Method**         | Select **Update** to open the Stripe customer portal and change payment details.                                                 |
+| **Change Billing Period**         | Select **Switch to Yearly** or **Switch to Monthly**. Review the change before confirming.                                       |
+| **Cancel Subscription**           | Select **Cancel** and confirm. Cancellation is scheduled for the end of the current billing period; access continues until then. |
+| **Reactivate**                    | If cancellation is scheduled and the period has not ended, select **Reactivate** to resume renewal.                              |">
 <div class="table-wrapper scrollbar overflow-hidden">
 <table class="comfortable">
 <thead>
@@ -214,8 +227,41 @@
 </table>
 </div>
 </retype-table>
+<h2 id="manage-a-discord-store-subscription">Manage a Discord Store Subscription</h2>
+<div class="flex mb-6">
+    <div class="shrink-0 w-1.5 rounded-tl-lg rounded-bl-lg bg-callout-warning"></div>
+    <div class="flex w-full py-4 border border-l-0 rounded-tr-lg rounded-br-lg doc-callout bg-callout-base-bg border-callout-base-border" role="alert">
+        <div class="flex items-center ml-4 h-7">
+            <svg xmlns="http://www.w3.org/2000/svg" class="block text-callout-warning" width="22" height="22" viewBox="0 0 24 24" role="presentation">
+                <g fill="currentColor"><g>
+                    <path d="M22.48 15.59L14.01 1.45A2.968 2.968 0 0012.16.09c-.78-.19-1.58-.07-2.27.35-.41.25-.76.6-1.01 1.01v.01L.4 15.6c-.83 1.43-.33 3.27 1.1 4.1.45.26.95.4 1.48.4h16.95c.8-.01 1.55-.33 2.11-.9.56-.57.87-1.33.86-2.13a3.04 3.04 0 00-.42-1.48zm-1.87 2.21c-.19.19-.44.3-.69.3H2.99c-.17 0-.34-.05-.49-.13a.992.992 0 01-.37-1.35L10.6 2.48c.08-.14.2-.25.34-.33a.992.992 0 011.37.33l8.46 14.13c.09.15.13.32.13.49 0 .26-.1.51-.29.7z"></path>
+                    <path d="M11.45 12.1c.55 0 1-.45 1-1v-4c0-.55-.45-1-1-1s-1 .45-1 1v4c0 .56.45 1 1 1zM11.46 14.1c-.56 0-1 .45-1 1s.45 1 1 1 1-.45 1-1-.45-1-1-1z"></path>
+                </g></g>
+            </svg>
+        </div>
+        <div class="pr-5 ml-3 w-full">
+            <h5>Discord Store Purchases</h5>
+<p>If you purchased Premium through the Discord Store, you must manage and cancel your subscription directly through Discord. Subscriptions purchased through Discord cannot be canceled through the Realm Bot dashboard.</p>
+        </div>
+    </div>
+</div>
+<p>To cancel your subscription:</p>
+<ol>
+<li>Open Discord and navigate to <strong>User Settings &gt; Subscriptions</strong>.</li>
+<li>Select <strong>Manage</strong> under your Premium Membership.</li>
+<li>Locate your Realm Bot subscription and select <strong>Cancel my Membership</strong>.</li>
+<li>Follow the prompts to confirm cancellation.</li>
+</ol>
+<p>Your Premium benefits remain active until the end of your current billing period.</p>
+<p>For more information, refer to the following Discord Help Center articles:</p>
+<ul>
+<li><a href="https://support.discord.com/hc/en-us/articles/26729692307351" class="outbound" target="_blank"><span>How to Cancel your Premium App Subscription</span><svg xmlns="http://www.w3.org/2000/svg" class="retype-outbound-trigger docs-icon ml-1" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><g fill="currentColor"><path d="M15.5 2.25a.75.75 0 0 1 .75-.75h5.5a.75.75 0 0 1 .75.75v5.5a.75.75 0 0 1-1.5 0V4.06l-6.22 6.22a.75.75 0 1 1-1.06-1.06L19.94 3h-3.69a.75.75 0 0 1-.75-.75Z"/><path d="M2.5 4.25c0-.966.784-1.75 1.75-1.75h8.5a.75.75 0 0 1 0 1.5h-8.5a.25.25 0 0 0-.25.25v15.5c0 .138.112.25.25.25h15.5a.25.25 0 0 0 .25-.25v-8.5a.75.75 0 0 1 1.5 0v8.5a1.75 1.75 0 0 1-1.75 1.75H4.25a1.75 1.75 0 0 1-1.75-1.75V4.25Z"/></g></svg></a></li>
+<li><a href="https://support.discord.com/hc/en-us/articles/360017693772" class="outbound" target="_blank"><span>Managing Subscriptions and Billing FAQ</span><svg xmlns="http://www.w3.org/2000/svg" class="retype-outbound-trigger docs-icon ml-1" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><g fill="currentColor"><path d="M15.5 2.25a.75.75 0 0 1 .75-.75h5.5a.75.75 0 0 1 .75.75v5.5a.75.75 0 0 1-1.5 0V4.06l-6.22 6.22a.75.75 0 1 1-1.06-1.06L19.94 3h-3.69a.75.75 0 0 1-.75-.75Z"/><path d="M2.5 4.25c0-.966.784-1.75 1.75-1.75h8.5a.75.75 0 0 1 0 1.5h-8.5a.25.25 0 0 0-.25.25v15.5c0 .138.112.25.25.25h15.5a.25.25 0 0 0 .25-.25v-8.5a.75.75 0 0 1 1.5 0v8.5a1.75 1.75 0 0 1-1.75 1.75H4.25a1.75 1.75 0 0 1-1.75-1.75V4.25Z"/></g></svg></a></li>
+</ul>
+<p>If you cannot access or manage your Discord subscription, contact <a href="https://dis.gd/billing" class="outbound" target="_blank"><span>Discord Billing Support</span><svg xmlns="http://www.w3.org/2000/svg" class="retype-outbound-trigger docs-icon ml-1" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><g fill="currentColor"><path d="M15.5 2.25a.75.75 0 0 1 .75-.75h5.5a.75.75 0 0 1 .75.75v5.5a.75.75 0 0 1-1.5 0V4.06l-6.22 6.22a.75.75 0 1 1-1.06-1.06L19.94 3h-3.69a.75.75 0 0 1-.75-.75Z"/><path d="M2.5 4.25c0-.966.784-1.75 1.75-1.75h8.5a.75.75 0 0 1 0 1.5h-8.5a.25.25 0 0 0-.25.25v15.5c0 .138.112.25.25.25h15.5a.25.25 0 0 0 .25-.25v-8.5a.75.75 0 0 1 1.5 0v8.5a1.75 1.75 0 0 1-1.75 1.75H4.25a1.75 1.75 0 0 1-1.75-1.75V4.25Z"/></g></svg></a>.</p>
 <h2 id="if-a-control-is-missing">If a Control Is Missing</h2>
-<p>Payment updates require a linked Stripe customer. Billing-period changes, cancellation and reactivation require a Stripe subscription. If you paid through a different provider, check the provider on your receipt and use its subscription controls. If you cannot identify a charge, <a href="../../troubleshooting/support/">contact support</a> with the receipt reference, not your card details.</p>
+<p>Payment updates require a linked Stripe customer. Billing-period changes, cancellation and reactivation require a Stripe subscription.</p>
+<p>If you purchased through the Discord Store, manage your subscription directly through Discord as described <doc-anchor-trigger to="#manage-a-discord-store-subscription">above</doc-anchor-trigger>. If you cannot identify a charge, <a href="../../troubleshooting/support/">contact support</a> with the receipt reference, not your card details.</p>
 <p><a href="../../commands/utility/premium/#claim-a-premium-gift">Gifted Premium</a> and <a href="../referrals/">referral rewards</a> grant time without starting a recurring subscription. If you also pay for Premium, check that subscription separately.</p>
 <div id="retype-backlinks">
     <h2>See also</h2>

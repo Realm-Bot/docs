@@ -2,7 +2,7 @@
 
 Use **Server Setup** to configure moderation and member verification for your Discord server.
 
-![Server Setup Page](/images/server-setup.png)
+![Server Setup Page](/images/server-dashboard/server-setup/showcase.png)
 
 ---
 
@@ -34,11 +34,14 @@ If two channels receive posts after a move, the new subscription may have succee
 ## Troubleshooting
 
 ### A step shows as incomplete after configuration
+
 - Open the incomplete step and check its required settings.
 - Ensure Realm Bot has the required Discord permissions for the feature (especially for logging).
 
 ### Review buttons work, but modules still fail
+
 Server Setup covers foundational configuration. Some Realm modules additionally require:
+
 - Realm-specific configuration (inside the Realm dashboard)
 - A Relay Account to be in-game (for certain modules)
 - Gametest Pack dependencies (for advanced Realm features)

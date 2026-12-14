@@ -7,6 +7,7 @@ Link your Microsoft account, connect its Realms to your Discord server, then cho
 ## Before You Begin
 
 ### 1) Invite Realm Bot to Your Discord Server
+
 Realm Bot must be present in your Discord server before you can run the connection command.
 
 - Use the `/invite` command **or** invite via: https://realmbot.dev/invite
@@ -15,7 +16,9 @@ Realm Bot must be present in your Discord server before you can run the connecti
 > **Important:** If Realm Bot cannot post messages or cannot read channels where you plan to use features (logs, chat relay, leaderboards), setup may succeed but modules will not operate correctly.
 
 ### 2) Ensure You Have the Correct Access
+
 You should be:
+
 - The Realm Owner, or a trusted administrator with access to manage the Realm
 - The Discord server owner or an **Administrator** to select the server in the dashboard. **Manage Server** alone is not sufficient.
 
@@ -29,7 +32,7 @@ Link the Microsoft/Xbox account that manages the Realms you want to connect.
 2. Sign in with Discord.
 3. Select **Connect Microsoft Account** to link your Microsoft/Xbox account.
 
-![Connect Microsoft Account](/images/getting-started-step-1.png)
+![Connect Microsoft Account](/images/server-dashboard/getting-started/step-1.png)
 
 > **Security Note:** Only link an account you trust to administrate the Realm. Treat account linking as privileged access.
 
@@ -69,17 +72,20 @@ For command help in Discord, run `/help`.
 ## Common Issues
 
 ### “I can’t see my Realms in the dashboard.”
+
 - If only one Realm is missing, [check whether it is hidden](#hide-or-restore-a-realm) before disconnecting anything.
 - Confirm you linked the correct Microsoft/Xbox account.
 - Ensure the account actually owns (or has access to) the Realms you expect.
 - Re-open the dashboard and refresh after linking.
 
 ### `/connect` does nothing or fails.
+
 - Realm Bot is invited to the server and is online.
 - You are running `/connect` in a server channel where the bot has permission to respond.
 - Your role has sufficient permissions to run management commands (server admin recommended).
 
 ### Xbox/Microsoft privacy blocks linking or access.
+
 Check whether the linked Xbox account's privacy settings allow access to the required profile and Realm information, then retry.
 
 ---

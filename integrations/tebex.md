@@ -32,20 +32,14 @@ Delivery is periodic rather than instant. Disconnections, invalid commands, miss
 
 ## Set Up Tebex
 
-1. Create a Tebex account and a **Game Server**.
-   ![Tebex Game Server Setup](/images/tebex/1.png)
-2. Select **Minecraft**.
-   ![Tebex Select Minecraft](/images/tebex/2.png)
-3. Choose **Minecraft: Bedrock Edition**.
-   ![Tebex Select Minecraft](/images/tebex/3.png)
-4. Copy the **Secret Key / Secret Code**.
-   ![Tebex Secret Key](/images/tebex/4.png)
-5. Open **Tebex** in the Realm Bot Dashboard.
-   ![Dashboard Tebex Module](/images/tebex/dash-5.png)
+1. Create a Tebex account and a **Game Server**. ![Tebex Game Server Setup](/images/integrations/tebex/step-1.png)
+2. Select **Minecraft**. ![Tebex Select Minecraft](/images/integrations/tebex/step-2.png)
+3. Choose **Minecraft: Bedrock Edition**. ![Tebex Select Minecraft](/images/integrations/tebex/step-3.png)
+4. Copy the **Secret Key / Secret Code**. ![Tebex Secret Key](/images/integrations/tebex/step-4.png)
+5. Open **Tebex** in the Realm Bot Dashboard. ![Dashboard Tebex Module](/images/integrations/tebex/dash-step.png)
 6. Enable the module, enter the Secret Key, and save.
 7. Select a delivery-log channel.
-8. Confirm the integration reports **Connected**.
-   ![Connected Status Tebex](/images/tebex/7.png)
+8. Confirm the integration reports **Connected**. ![Connected Status Tebex](/images/integrations/tebex/step-5.png)
 
 ## Product Commands
 
