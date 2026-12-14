@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.848772229369">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.850527434060">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -23,6 +23,10 @@
     <meta property="og:url" content="https://help.realmbot.dev/realm-modules/relay-account-and-gametest/">
     <meta property="og:title" content="Relay Account and GameTest Dependencies | Realm Bot Docs">
     <meta property="og:description" content="Check Relay Account access, install the GameTest bridge, and diagnose connection-dependent Realm Bot features.">
+    <meta property="og:image" content="https://help.realmbot.dev/images/modules/rb_banner_dependencies.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Relay Account and GameTest Dependencies | Realm Bot Docs">
     <meta property="og:site_name" content="Realm Bot">
     <meta property="og:locale" content="en_US">
 
@@ -31,6 +35,8 @@
     <meta name="twitter:url" content="https://help.realmbot.dev/realm-modules/relay-account-and-gametest/">
     <meta name="twitter:title" content="Relay Account and GameTest Dependencies | Realm Bot Docs">
     <meta name="twitter:description" content="Check Relay Account access, install the GameTest bridge, and diagnose connection-dependent Realm Bot features.">
+    <meta name="twitter:image" content="https://help.realmbot.dev/images/modules/rb_banner_dependencies.png">
+    <meta name="twitter:image:alt" content="Relay Account and GameTest Dependencies | Realm Bot Docs">
 
     <!-- Alternate Markdown -->
     <link rel="alternate" type="text/markdown" href="https://help.realmbot.dev/realm-modules/relay-account-and-gametest.md">
@@ -38,11 +44,11 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="../../favicon.ico" />
-    <link href="../../resources/css/retype.css?v=4.6.0.848772229369" rel="stylesheet">
+    <link href="../../resources/css/retype.css?v=4.6.0.850527434060" rel="stylesheet">
 
-    <script data-cfasync="false" src="../../resources/js/config.js?v=4.6.0.848772229369" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../../resources/js/config.js?v=4.6.0.850527434060" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../../resources/js/lunr.js?v=4.6.0.848772229369" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../../resources/js/lunr.js?v=4.6.0.850527434060" data-turbo-eval="false" defer></script>
 </head>
 <body>
     <div id="retype-app" class="relative text-base antialiased text-base-text bg-base-bg font-body">
@@ -159,24 +165,27 @@
 <li>An alternative account can be selected when that account has access to the Realm.</li>
 <li>The account must remain connected for live modules to operate.</li>
 <li>Commands that require elevated in-game access need sufficient operator permissions and, where applicable, cheats enabled.</li>
-<li>An active Realm Bot Premium subscription is required for the connected Relay Account workflow.</li>
+<li>The standard connection requires Realm Bot Premium. Eligible free accounts can use a <a href="../live-map/">Live Map</a> connection for mapping, but not for in-game commands.</li>
 </ul>
 <p>Realm maintenance, session disconnects or expired Microsoft/Xbox authentication can temporarily stop connection-dependent features.</p>
 <p><strong>Compatibility note:</strong> Realm Bot&#x27;s world-joining support was updated for Minecraft 26.60 in version 5.3.0.</p>
 <h2 id="gametest-pack">GameTest Pack</h2>
 <p>The <strong>Realm Bot GameTest Pack</strong> provides an in-game bridge for features such as scoreboard retrieval and emote events. The v3 bridge version check starts at <strong>3.0.0</strong>. An installed pack is not proof that the bridge is responding; check the installed version and the Realm connection separately.</p>
 <h2 id="feature-dependency-matrix">Feature Dependency Matrix</h2>
-<retype-table copy-text="| Feature                                    | GameTest required | Connected Relay Account required            |
-| ------------------------------------------ | ----------------- | ------------------------------------------- |
-| Chat Relay player chat                     | No                | Yes                                         |
-| Chat Relay emotes                          | No                | Yes                                         |
-| Scoreboard Leaderboards                    | Yes               | Yes                                         |
-| Player Lookup enriched live data           | Conditional       | Yes for live data                           |
-| Tebex empty-slot conditions                | Conditional       | Yes                                         |
-| Live Playerlist, Leveling System           | No                | Yes                                         |
-| Bot Detection, Member Gate, Skin Filtering | No                | Yes                                         |
-| Realm Console                              | No                | Yes                                         |
-| Realm Stories                              | No                | No; linked account access is still required |">
+<retype-table copy-text="| Feature                                    | GameTest required | Connected Relay Account required                                                     |
+| ------------------------------------------ | ----------------- | ------------------------------------------------------------------------------------ |
+| Chat Relay player chat                     | No                | Yes                                                                                  |
+| Chat Relay emotes                          | No                | Yes                                                                                  |
+| Scoreboard Leaderboards                    | Yes               | Yes                                                                                  |
+| Player Lookup enriched live data           | Conditional       | Yes for live data                                                                    |
+| Tebex empty-slot conditions                | Conditional       | Yes                                                                                  |
+| [Live Playerlist](live-playerlist.md)      | No                | For live events; Microsoft's roster or a saved snapshot can be used during an outage |
+| Leveling System                            | No                | Yes                                                                                  |
+| Live Map terrain updates                   | No                | Yes; a map-only connection is sufficient                                             |
+| Live Map player coordinates                | Yes               | Yes; a map-only connection is sufficient                                             |
+| Bot Detection, Member Gate, Skin Filtering | No                | Yes                                                                                  |
+| Realm Console                              | No                | Yes                                                                                  |
+| Realm Stories                              | No                | No; linked account access is still required                                          |">
 <div class="table-wrapper scrollbar overflow-hidden">
 <table class="comfortable">
 <thead>
@@ -213,9 +222,24 @@
 <td>Yes</td>
 </tr>
 <tr>
-<td>Live Playerlist, Leveling System</td>
+<td><a href="../live-playerlist/">Live Playerlist</a></td>
+<td>No</td>
+<td>For live events; Microsoft&#x27;s roster or a saved snapshot can be used during an outage</td>
+</tr>
+<tr>
+<td>Leveling System</td>
 <td>No</td>
 <td>Yes</td>
+</tr>
+<tr>
+<td>Live Map terrain updates</td>
+<td>No</td>
+<td>Yes; a map-only connection is sufficient</td>
+</tr>
+<tr>
+<td>Live Map player coordinates</td>
+<td>Yes</td>
+<td>Yes; a map-only connection is sufficient</td>
 </tr>
 <tr>
 <td>Bot Detection, Member Gate, Skin Filtering</td>
@@ -262,7 +286,7 @@
 <li>Confirm the correct Realm and active slot are selected.</li>
 <li>Verify the owner or alternative account still has Realm access.</li>
 <li>Reconnect the Microsoft/Xbox account if authentication has expired.</li>
-<li>Confirm an active Premium subscription is available.</li>
+<li>Check the Premium subscription for a standard connection, or the linked Realm owner&#x27;s beta access for a free Live Map connection.</li>
 </ul>
 <h3 id="gametest-requests-fail-or-data-is-unavailable">GameTest requests fail or data is unavailable</h3>
 <ul>
@@ -293,11 +317,11 @@
             
                 <nav id="retype-nextprev" class="print:hidden flex mt-14">
                     <div class="w-1/2">
-                        <a class="px-5 py-4 h-full flex items-center break-normal font-medium text-body-link border border-base-border hover:border-base-border-hover rounded-l-lg transition-colors duration-150 relative hover:z-5" href="../../realm-modules/live-playerlist/">
+                        <a class="px-5 py-4 h-full flex items-center break-normal font-medium text-body-link border border-base-border hover:border-base-border-hover rounded-l-lg transition-colors duration-150 relative hover:z-5" href="../../realm-modules/live-map/">
                             <svg xmlns="http://www.w3.org/2000/svg" class="mr-3" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" overflow="visible"><path d="M19 11H7.41l5.29-5.29a.996.996 0 10-1.41-1.41l-7 7a1 1 0 000 1.42l7 7a1.024 1.024 0 001.42-.01.996.996 0 000-1.41L7.41 13H19c.55 0 1-.45 1-1s-.45-1-1-1z" /><path fill="none" d="M0 0h24v24H0z" /></svg>
                             <span>
                                 <span class="block text-xs font-normal text-base-text-muted">Previous</span>
-                                <span class="block mt-1">Live Playerlist</span>
+                                <span class="block mt-1">Live Map</span>
                             </span>
                         </a>
                     </div>

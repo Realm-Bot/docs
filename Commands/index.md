@@ -39,7 +39,7 @@ Discord displays command arguments as named fields. Examples such as `realm:<sel
 
 - [Allowlist](Allowlist/index.md) - manage Realm Bot's server-level automation exemptions.
 - [Banlist](Banlist/index.md) - inspect official Realm blocklists and submit Global Ban reports.
-- [Player](Player/index.md) - retrieve live or stored player information.
+- [Lookup](Lookup/index.md) - retrieve saved Realm player information or Xbox profile details.
 - [Realm](Realm/index.md) - manage membership, moderation, settings, activity, and backups.
 - [Invites](Invites/index.md) - create and manage Realm Bot web invite links.
 - [Stats](Stats/index.md) - open the web leaderboard or generate a Leveling rank card.

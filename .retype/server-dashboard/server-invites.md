@@ -4,7 +4,7 @@ Invite Links allow you to generate **short, shareable URLs** (for example, `real
 
 > **Platform Note:** Invite Links are intended for **Minecraft Bedrock Realms**.
 
-![Realm Invites Management](/images/realm-invites-management.png)
+![Realm Invites Management](/images/server-dashboard/invites/showcase.png)
 
 ---
 
@@ -23,7 +23,7 @@ Invite Links help Realm Owners:
 
 When a user opens an Invite Link in their browser, they are brought to a dedicated invite page for the Realm.
 
-![Invite Acceptance Page](/images/realm-invite-accept.png)
+![Invite Acceptance Page](/images/server-dashboard/invites/accept_showcase.png)
 
 To accept the invite, the user will be asked to securely sign in with their **Microsoft account**. After acceptance:
 
@@ -54,7 +54,7 @@ This is recommended for:
 
 Use the **Create Link** button to generate a new invite link.
 
-![Create Link Modal](/images/realm-invites-create-link.png)
+![Create Link Modal](/images/server-dashboard/invites/create_showcase.png)
 
 ### Link Details
 
@@ -81,7 +81,7 @@ Operational recommendations:
 
 Once created, links appear in the Invite Links table.
 
-![Invite Links Table](/images/realm-invites-table.png)
+![Invite Links Table](/images/server-dashboard/invites/table_showcase.png)
 
 Each entry typically shows:
 
@@ -113,6 +113,11 @@ Disabled links, expired links, and links that have reached their maximum use cou
 ---
 
 ## Troubleshooting
+
+### Microsoft sign-in blocks invite verification
+
+- **No Xbox profile:** Sign in to Minecraft once with the same Microsoft account, then open the invite link and try again.
+- **Microsoft family setup required:** Ask the family organiser to add the account to a Microsoft family group, then retry the invite. Relinking Realm Bot does not complete family setup.
 
 ### The link opens, but the player cannot accept the invite
 

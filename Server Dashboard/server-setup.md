@@ -2,6 +2,7 @@
 label: Server Setup
 description: Complete the recommended setup checklist for your Discord server, including logging, permissions, warn presets, and account linking.
 order: 99
+image: /images/server-dashboard/rb_banner_server-setup.png
 authors:
   - name: Frazer
     avatar: https://avatars.githubusercontent.com/u/136254012?s=96&v=4
@@ -11,7 +12,7 @@ authors:
 
 Use **Server Setup** to configure moderation and member verification for your Discord server.
 
-![Server Setup Page](/images/server-setup.png)
+![Server Setup Page](/images/server-dashboard/server-setup/showcase.png)
 
 ---
 
@@ -43,11 +44,14 @@ If two channels receive posts after a move, the new subscription may have succee
 ## Troubleshooting
 
 ### A step shows as incomplete after configuration
+
 - Open the incomplete step and check its required settings.
 - Ensure Realm Bot has the required Discord permissions for the feature (especially for logging).
 
 ### Review buttons work, but modules still fail
+
 Server Setup covers foundational configuration. Some Realm modules additionally require:
+
 - Realm-specific configuration (inside the Realm dashboard)
 - A Relay Account to be in-game (for certain modules)
 - Gametest Pack dependencies (for advanced Realm features)

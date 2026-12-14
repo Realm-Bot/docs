@@ -1,8 +1,8 @@
 # World Commands
 
-World commands operate through the live Relay Account. All require a connected server, Realm Bot Premium, and their named Realm Bot command permission.
+World commands operate through the live Relay Account. All require a connected server and their named Realm Bot command permission. Join and leave do not check for Premium at the command level. Eligible free [Live Map](<../../Realm Modules/live-map.md>) connections are map-only; they cannot run in-game commands.
 
-Broadcast and execute require an active Relay connection. Their Minecraft operations run with the Relay Account's in-game authority, so operator permission and cheats may also be required.
+Broadcast and execute require Premium and an active command-capable Relay connection. Their Minecraft operations run with the Relay Account's in-game authority, so operator permission and cheats may also be required.
 
 ## Commands
 

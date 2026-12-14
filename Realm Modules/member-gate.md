@@ -4,7 +4,7 @@ description: Evaluate joining players against device, gamerscore, and social-pro
 order: 60
 nav:
   badge: Premium|warning
-image: /images/custom/membergate.png
+image: /images/modules/rb_banner_member-gate.png
 authors:
   - name: Frazer
     avatar: https://avatars.githubusercontent.com/u/136254012?s=96&v=4
@@ -57,7 +57,7 @@ The GameTest Pack is not required for Member Gate.
 
 ## How to Set Up
 
-1. Open **Member Gate** in the Realm Bot Dashboard. ![Member Gate Configuration](/images/member-gate.png)
+1. Open **Member Gate** in the Realm Bot Dashboard. ![Member Gate Configuration](/images/modules/member-gate/showcase.png)
 2. Enable the module and select an Automod destination.
 3. Configure whether private title history should be checked.
 4. Create a clearly named rule and add only the conditions required for that policy.

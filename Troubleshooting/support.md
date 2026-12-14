@@ -2,6 +2,7 @@
 label: "Support and Suggestions"
 description: "Open a dashboard support ticket, follow up on a reply or submit a feature suggestion."
 order: 84
+image: /images/rb_banner_support.png
 authors:
   - name: Frazer
     avatar: https://avatars.githubusercontent.com/u/136254012?s=96&v=4

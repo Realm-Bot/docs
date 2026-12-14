@@ -4,6 +4,7 @@ description: Review the rules governing acceptable use of Realm Bot and its serv
 order: 2
 icon: alert
 visibility: hidden
+image: /images/rb_banner_tos.png
 authors:
   - name: SeaLeopard35302
     avatar: https://avatars.githubusercontent.com/u/78130400?s=96&v=4

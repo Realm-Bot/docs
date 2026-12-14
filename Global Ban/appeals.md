@@ -2,6 +2,7 @@
 label: Appeals
 description: Appeal an eligible Realm Hub Global Ban record through the Microsoft/Xbox account that owns it.
 order: 96
+image: /images/global-ban/rb_banner_global-ban-appeals.png
 authors:
   - name: Frazer
     avatar: https://avatars.githubusercontent.com/u/136254012?s=96&v=4
@@ -44,12 +45,12 @@ Appeal explanations must be between **10 and 4,000 characters**.
 
 Evidence is optional, but any attached files use the same limits as report evidence:
 
-| Requirement | Limit |
-|---|---|
-| Supported formats | PNG, JPG, JPEG, WebP, and GIF |
-| Maximum size per file | 10 MB |
-| Maximum combined attachment size | 20 MB |
-| Maximum attachments | 3 |
+| Requirement                      | Limit                         |
+| -------------------------------- | ----------------------------- |
+| Supported formats                | PNG, JPG, JPEG, WebP, and GIF |
+| Maximum size per file            | 10 MB                         |
+| Maximum combined attachment size | 20 MB                         |
+| Maximum attachments              | 3                             |
 
 Provide material that directly supports the reason for reconsideration. Do not include unrelated personal information, credentials, or evidence you are not entitled to share.
 

@@ -49,7 +49,7 @@ Example:
 
 To use the Leveling System:
 
-- An active Realm Bot Premium subscription is required.
+- An active Realm Bot [!badge Premium|warning] subscription is required.
 - The module must be enabled for the correct Realm.
 - The Relay Account must be connected and receiving live Realm events.
 - Players must be online for online-activity awards or send an eligible in-game message for chat awards.
@@ -58,7 +58,7 @@ The GameTest Pack is not required for Leveling progression.
 
 ## How to Set Up
 
-1. Open the **Leveling System** module inside the Realm Bot Dashboard. ![Leveling System Configuration](/images/leveling-system.png)
+1. Open the **Leveling System** module inside the Realm Bot Dashboard. ![Leveling System Configuration](/images/modules/leveling-system/showcase.png)
 2. Enable the **Leveling System** toggle.
 3. Optionally select a **Discord Destination** for level-up announcements.
 4. Choose whether to **Send In-Game Messages** for level-ups.

@@ -4,6 +4,7 @@ description: Share new Minecraft Realm Story Feed posts, screenshots, and suppor
 order: 99
 nav:
   badge: Beta + Premium|warning
+image: /images/tools/rb_banner_realm-stories.png
 authors:
   - name: Frazer
     avatar: https://avatars.githubusercontent.com/u/136254012?s=96&v=4
@@ -23,12 +24,12 @@ Player posts can include the author's name and avatar, a short text preview, a s
 
 Supported Realm events use descriptive notifications and relevant artwork. The available event templates cover:
 
-| Category | Supported events |
-|---|---|
-| Progression | First diamond, Nether portal, End portal, powered beacon, Netherite, and enchantment |
-| Exploration | Discoveries of Mushroom Fields, Badlands, mountain peaks, abandoned mineshafts, Ancient Cities, Woodland Mansions, Pillager Outposts, and Nether Fortresses |
-| Combat | First and subsequent Ender Dragon or Wither defeats, and Pillager Captain defeats |
-| Realm and player moments | Realm creation, new members, and naming a mob |
+| Category                 | Supported events                                                                                                                                            |
+| ------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Progression              | First diamond, Nether portal, End portal, powered beacon, Netherite, and enchantment                                                                        |
+| Exploration              | Discoveries of Mushroom Fields, Badlands, mountain peaks, abandoned mineshafts, Ancient Cities, Woodland Mansions, Pillager Outposts, and Nether Fortresses |
+| Combat                   | First and subsequent Ender Dragon or Wither defeats, and Pillager Captain defeats                                                                           |
+| Realm and player moments | Realm creation, new members, and naming a mob                                                                                                               |
 
 Notifications identify the players involved when that information is available. Major events can include a large image; other events use a thumbnail.
 
@@ -53,7 +54,7 @@ Realm Stories does **not** require the Relay Account to be connected in-game, th
 ## How to Set Up
 
 1. Select your Discord server in the Realm Bot Dashboard.
-2. Expand the intended Realm and open **Tools > Realm Stories**.
+2. Expand the intended Realm and open **Tools > Realm Stories**. ![Realm Stories Configuration](../images/modules/realm-stories/showcase.png)
 3. Enable **Live Feed**.
 4. Select the **Discord Destination** channel.
 

@@ -2,6 +2,7 @@
 label: Command Troubleshooting
 description: Resolve common Realm Bot slash-command permission, connection, Premium, Relay Account, GameTest, and input errors.
 order: 0
+image: /images/rb_banner_troubleshooting.png
 authors:
   - name: Frazer
     avatar: https://avatars.githubusercontent.com/u/136254012?s=96&v=4

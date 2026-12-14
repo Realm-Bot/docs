@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.848772229369">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.850527434060">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -12,7 +12,7 @@
     <!-- Primary Meta Tags -->
     <title>Command Settings | Realm Bot Docs</title>
     <meta name="title" content="Command Settings | Realm Bot Docs">
-    <meta name="description" content="Control how Realm Bot displays player information in commands, including a compact view or a more detailed output for moderation and auditing.">
+    <meta name="description" content="Enable or disable commands for a Discord server and choose how much player information to display.">
 
     <!-- Canonical -->
     <link rel="canonical" href="https://help.realmbot.dev/server-dashboard/server-command-settings/">
@@ -22,8 +22,8 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://help.realmbot.dev/server-dashboard/server-command-settings/">
     <meta property="og:title" content="Command Settings | Realm Bot Docs">
-    <meta property="og:description" content="Control how Realm Bot displays player information in commands, including a compact view or a more detailed output for moderation and auditing.">
-    <meta property="og:image" content="https://help.realmbot.dev/images/server-command-settings.png">
+    <meta property="og:description" content="Enable or disable commands for a Discord server and choose how much player information to display.">
+    <meta property="og:image" content="https://help.realmbot.dev/images/server-dashboard/rb_banner_command-settings.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="Command Settings | Realm Bot Docs">
@@ -34,8 +34,8 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:url" content="https://help.realmbot.dev/server-dashboard/server-command-settings/">
     <meta name="twitter:title" content="Command Settings | Realm Bot Docs">
-    <meta name="twitter:description" content="Control how Realm Bot displays player information in commands, including a compact view or a more detailed output for moderation and auditing.">
-    <meta name="twitter:image" content="https://help.realmbot.dev/images/server-command-settings.png">
+    <meta name="twitter:description" content="Enable or disable commands for a Discord server and choose how much player information to display.">
+    <meta name="twitter:image" content="https://help.realmbot.dev/images/server-dashboard/rb_banner_command-settings.png">
     <meta name="twitter:image:alt" content="Command Settings | Realm Bot Docs">
 
     <!-- Alternate Markdown -->
@@ -44,11 +44,11 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="../../favicon.ico" />
-    <link href="../../resources/css/retype.css?v=4.6.0.848772229369" rel="stylesheet">
+    <link href="../../resources/css/retype.css?v=4.6.0.850527434060" rel="stylesheet">
 
-    <script data-cfasync="false" src="../../resources/js/config.js?v=4.6.0.848772229369" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../../resources/js/config.js?v=4.6.0.850527434060" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../../resources/js/lunr.js?v=4.6.0.848772229369" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../../resources/js/lunr.js?v=4.6.0.850527434060" data-turbo-eval="false" defer></script>
 </head>
 <body>
     <div id="retype-app" class="relative text-base antialiased text-base-text bg-base-bg font-body">
@@ -153,21 +153,29 @@
           </div>
           <div class="ml-1 whitespace-nowrap text-gray-500 dark:text-dark-350">Frazer</div>
         </div>
+        <div>,</div>
+        <div class="ml-2 flex items-center">
+          <div class="shrink-0 w-8 h-8 overflow-hidden rounded-full">
+            <img class="object-cover" src="https://avatars.githubusercontent.com/u/295983043?s=96&amp;v=4">
+          </div>
+          <div class="ml-1 whitespace-nowrap text-gray-500 dark:text-dark-350">SerialxxV</div>
+        </div>
     </div>
 </div>
 
-<div id="retype-page-description" class="description-display text-description font-description leading-description mb-description-margin-bottom mt-description-margin-top tracking-description text-transform-description">Control how Realm Bot displays player information in commands, including a compact view or a more detailed output for moderation and auditing.</div>
-<p>Choose how much player information Realm Bot shows in Discord commands such as <a href="../../commands/realm/players/"><code translate="no" v-pre>/realm players</code></a>.</p>
+<div id="retype-page-description" class="description-display text-description font-description leading-description mb-description-margin-bottom mt-description-margin-top tracking-description text-transform-description">Enable or disable commands for a Discord server and choose how much player information to display.</div>
+<p>Open <strong>Command Settings</strong> for the selected Discord server to manage command availability and player information display.</p>
 <figure class="content-center">
-    <img src="../../images/server-command-settings.png" alt="Command Settings" class="max-w-full h-auto rounded-image-rounded border-image-border border-image-border-width" width="1249" height="483" />
+    <img src="../../images/server-dashboard/command-settings/showcase.png" alt="Command Settings" class="max-w-full h-auto rounded-image-rounded border-image-border border-image-border-width" width="1242" height="482" />
     <figcaption class="caption">Command Settings</figcaption>
 </figure>
 <hr>
 <h2 id="player-information-display">Player Information Display</h2>
-<retype-table copy-text="| Mode | Information shown when available |
-|---|---|
-| **Compact Display** | Player name and device type |
-| **Detailed Display** | Player name, device type and the player's Minecraft Realm permission |">
+<p>Choose how <a href="../../commands/realm/players/"><code translate="no" v-pre>/realm players</code></a> displays online players:</p>
+<retype-table copy-text="| Mode         | Information shown when available                                      |
+| ------------ | --------------------------------------------------------------------- |
+| **Compact**  | Player name and device type                                           |
+| **Detailed** | Player name, device type, and the player's Minecraft Realm permission |">
 <div class="table-wrapper scrollbar overflow-hidden">
 <table class="comfortable">
 <thead>
@@ -178,18 +186,57 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Compact Display</strong></td>
+<td><strong>Compact</strong></td>
 <td>Player name and device type</td>
 </tr>
 <tr>
-<td><strong>Detailed Display</strong></td>
-<td>Player name, device type and the player&#x27;s Minecraft Realm permission</td>
+<td><strong>Detailed</strong></td>
+<td>Player name, device type, and the player&#x27;s Minecraft Realm permission</td>
 </tr>
 </tbody>
 </table>
 </div>
 </retype-table>
-<p>Use <strong>Compact Display</strong> if staff do not need the extra profile details. Changing the display does not grant command permissions.</p>
+<p><strong>Compact</strong> is the default. Changing the display does not grant command permissions.</p>
+<h2 id="player-avatars">Player Avatars</h2>
+<p>Choose the picture used for players in supported command responses:</p>
+<retype-table copy-text="| Option          | Picture shown                                        |
+| --------------- | ---------------------------------------------------- |
+| **Xbox Avatar** | The player's Xbox gamerpic                           |
+| **Skin Render** | A portrait rendered from the player's Minecraft skin |">
+<div class="table-wrapper scrollbar overflow-hidden">
+<table class="comfortable">
+<thead>
+<tr>
+<th>Option</th>
+<th>Picture shown</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Xbox Avatar</strong></td>
+<td>The player&#x27;s Xbox gamerpic</td>
+</tr>
+<tr>
+<td><strong>Skin Render</strong></td>
+<td>A portrait rendered from the player&#x27;s Minecraft skin</td>
+</tr>
+</tbody>
+</table>
+</div>
+</retype-table>
+<p><strong>Xbox Avatar</strong> is the default. If a saved skin is unavailable, Realm Bot falls back to the player&#x27;s Xbox gamerpic.</p>
+<h2 id="enabled-commands">Enabled Commands</h2>
+<figure class="content-center">
+    <img src="../../images/server-dashboard/command-settings/enabled-commands_showcase.png" alt="Enabled Settings" class="max-w-full h-auto rounded-image-rounded border-image-border border-image-border-width" width="983" height="795" />
+    <figcaption class="caption">Enabled Settings</figcaption>
+</figure>
+<ol>
+<li>Open <strong>Command Settings &gt; Enabled Commands</strong>.</li>
+<li>Use <strong>Search commands</strong> to find a command, then switch it off. To disable a whole category, use the switch beside its name.</li>
+<li>To restore access, switch the command or category back on.</li>
+</ol>
+<p>Disabled commands <strong>still appear in Discord</strong>, but Realm Bot refuses to run them in that server. Disabling a command does not switch off the Realm module. For commands that check role permissions, leave the command enabled and configure <a href="../server-permissions/">Server Permissions</a>. For <a href="../../commands/lookup/player/">Lookup Player</a>, use Discord&#x27;s application-command permissions instead.</p>
 <hr>
 
                 
@@ -200,20 +247,20 @@
             
                 <nav id="retype-nextprev" class="print:hidden flex mt-14">
                     <div class="w-1/2">
-                        <a class="px-5 py-4 h-full flex items-center break-normal font-medium text-body-link border border-base-border hover:border-base-border-hover rounded-l-lg transition-colors duration-150 relative hover:z-5" href="../../server-dashboard/server-warnings/">
+                        <a class="px-5 py-4 h-full flex items-center break-normal font-medium text-body-link border border-base-border hover:border-base-border-hover rounded-l-lg transition-colors duration-150 relative hover:z-5" href="../../server-dashboard/ban-appeals/">
                             <svg xmlns="http://www.w3.org/2000/svg" class="mr-3" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" overflow="visible"><path d="M19 11H7.41l5.29-5.29a.996.996 0 10-1.41-1.41l-7 7a1 1 0 000 1.42l7 7a1.024 1.024 0 001.42-.01.996.996 0 000-1.41L7.41 13H19c.55 0 1-.45 1-1s-.45-1-1-1z" /><path fill="none" d="M0 0h24v24H0z" /></svg>
                             <span>
                                 <span class="block text-xs font-normal text-base-text-muted">Previous</span>
-                                <span class="block mt-1">Warn Settings</span>
+                                <span class="block mt-1">Ban Appeals</span>
                             </span>
                         </a>
                     </div>
             
                     <div class="w-1/2">
-                        <a class="px-5 py-4 -mx-px h-full flex items-center justify-end break-normal font-medium text-body-link border border-base-border hover:border-base-border-hover rounded-r-lg transition-colors duration-150 relative hover:z-5" href="../../server-dashboard/server-permissions/">
+                        <a class="px-5 py-4 -mx-px h-full flex items-center justify-end break-normal font-medium text-body-link border border-base-border hover:border-base-border-hover rounded-r-lg transition-colors duration-150 relative hover:z-5" href="../../server-dashboard/server-allowlist/">
                             <span>
                                 <span class="block text-xs font-normal text-right text-base-text-muted">Next</span>
-                                <span class="block mt-1">Permissions</span>
+                                <span class="block mt-1">Allowlist</span>
                             </span>
                             <svg xmlns="http://www.w3.org/2000/svg" class="ml-3" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" overflow="visible"><path d="M19.92 12.38a1 1 0 00-.22-1.09l-7-7a.996.996 0 10-1.41 1.41l5.3 5.3H5c-.55 0-1 .45-1 1s.45 1 1 1h11.59l-5.29 5.29a.996.996 0 000 1.41c.19.2.44.3.7.3s.51-.1.71-.29l7-7c.09-.09.16-.21.21-.33z" /><path fill="none" d="M0 0h24v24H0z" /></svg>
                         </a>

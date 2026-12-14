@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.848772229369">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.850527434060">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -23,7 +23,7 @@
     <meta property="og:url" content="https://help.realmbot.dev/integrations/tebex/">
     <meta property="og:title" content="Tebex | Realm Bot Docs">
     <meta property="og:description" content="Connect Tebex to deliver purchased ranks, perks, and other in-game rewards through a Realm Bot Relay Account.">
-    <meta property="og:image" content="https://help.realmbot.dev/images/tebex/1.png">
+    <meta property="og:image" content="https://help.realmbot.dev/images/integrations/rb_banner_tebex.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="Tebex | Realm Bot Docs">
@@ -35,7 +35,7 @@
     <meta name="twitter:url" content="https://help.realmbot.dev/integrations/tebex/">
     <meta name="twitter:title" content="Tebex | Realm Bot Docs">
     <meta name="twitter:description" content="Connect Tebex to deliver purchased ranks, perks, and other in-game rewards through a Realm Bot Relay Account.">
-    <meta name="twitter:image" content="https://help.realmbot.dev/images/tebex/1.png">
+    <meta name="twitter:image" content="https://help.realmbot.dev/images/integrations/rb_banner_tebex.png">
     <meta name="twitter:image:alt" content="Tebex | Realm Bot Docs">
 
     <!-- Alternate Markdown -->
@@ -44,11 +44,11 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="../../favicon.ico" />
-    <link href="../../resources/css/retype.css?v=4.6.0.848772229369" rel="stylesheet">
+    <link href="../../resources/css/retype.css?v=4.6.0.850527434060" rel="stylesheet">
 
-    <script data-cfasync="false" src="../../resources/js/config.js?v=4.6.0.848772229369" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../../resources/js/config.js?v=4.6.0.850527434060" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../../resources/js/lunr.js?v=4.6.0.848772229369" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../../resources/js/lunr.js?v=4.6.0.850527434060" data-turbo-eval="false" defer></script>
 </head>
 <body>
     <div id="retype-app" class="relative text-base antialiased text-base-text bg-base-bg font-body">
@@ -170,7 +170,9 @@
 </blockquote>
 <h2 id="requirements">Requirements</h2>
 <ul>
-<li>An active Realm Bot Premium subscription</li>
+<li>An active Realm Bot <span class="no-link inline-flex align-middle items-center justify-center font-medium leading-none whitespace-nowrap text-badge-warning-text bg-badge-warning border border-badge-warning-border h-6 px-2 text-xs rounded-md">
+    <span>Premium</span>
+</span> subscription</li>
 <li>A Tebex store with a Minecraft Bedrock game server</li>
 <li>A valid Tebex <strong>Secret Key</strong></li>
 <li>The Tebex module enabled for the correct Realm</li>
@@ -194,36 +196,14 @@
 <p>Delivery is periodic rather than instant. Disconnections, invalid commands, missing permissions, or unmet delivery requirements can delay or prevent fulfilment.</p>
 <h2 id="set-up-tebex">Set Up Tebex</h2>
 <ol>
-<li>
-<p>Create a Tebex account and a <strong>Game Server</strong>.
-<img src="../../images/tebex/1.png" alt="Tebex Game Server Setup" class="max-w-full h-auto" width="1920" height="973" /></p>
-</li>
-<li>
-<p>Select <strong>Minecraft</strong>.
-<img src="../../images/tebex/2.png" alt="Tebex Select Minecraft" class="max-w-full h-auto" width="1920" height="973" /></p>
-</li>
-<li>
-<p>Choose <strong>Minecraft: Bedrock Edition</strong>.
-<img src="../../images/tebex/3.png" alt="Tebex Select Minecraft" class="max-w-full h-auto" width="1920" height="973" /></p>
-</li>
-<li>
-<p>Copy the <strong>Secret Key / Secret Code</strong>.
-<img src="../../images/tebex/4.png" alt="Tebex Secret Key" class="max-w-full h-auto" width="1920" height="973" /></p>
-</li>
-<li>
-<p>Open <strong>Tebex</strong> in the Realm Bot Dashboard.
-<img src="../../images/tebex/dash-5.png" alt="Dashboard Tebex Module" class="max-w-full h-auto" width="1920" height="951" /></p>
-</li>
-<li>
-<p>Enable the module, enter the Secret Key, and save.</p>
-</li>
-<li>
-<p>Select a delivery-log channel.</p>
-</li>
-<li>
-<p>Confirm the integration reports <strong>Connected</strong>.
-<img src="../../images/tebex/7.png" alt="Connected Status Tebex" class="max-w-full h-auto" width="1920" height="973" /></p>
-</li>
+<li>Create a Tebex account and a <strong>Game Server</strong>. <img src="../../images/integrations/tebex/step-1.png" alt="Tebex Game Server Setup" class="max-w-full h-auto" width="1920" height="973" /></li>
+<li>Select <strong>Minecraft</strong>. <img src="../../images/integrations/tebex/step-2.png" alt="Tebex Select Minecraft" class="max-w-full h-auto" width="1920" height="973" /></li>
+<li>Choose <strong>Minecraft: Bedrock Edition</strong>. <img src="../../images/integrations/tebex/step-3.png" alt="Tebex Select Minecraft" class="max-w-full h-auto" width="1920" height="973" /></li>
+<li>Copy the <strong>Secret Key / Secret Code</strong>. <img src="../../images/integrations/tebex/step-4.png" alt="Tebex Secret Key" class="max-w-full h-auto" width="1920" height="973" /></li>
+<li>Open <strong>Tebex</strong> in the Realm Bot Dashboard. <img src="../../images/integrations/tebex/dash-step.png" alt="Dashboard Tebex Module" class="max-w-full h-auto" width="1910" height="909" /></li>
+<li>Enable the module, enter the Secret Key, and save.</li>
+<li>Select a delivery-log channel.</li>
+<li>Confirm the integration reports <strong>Connected</strong>. <img src="../../images/integrations/tebex/step-5.png" alt="Connected Status Tebex" class="max-w-full h-auto" width="1920" height="973" /></li>
 </ol>
 <h2 id="product-commands">Product Commands</h2>
 <p>Tebex commands can use the following player placeholders:</p>
@@ -276,11 +256,11 @@
             
                 <nav id="retype-nextprev" class="print:hidden flex mt-14">
                     <div class="w-1/2">
-                        <a class="px-5 py-4 h-full flex items-center break-normal font-medium text-body-link border border-base-border hover:border-base-border-hover rounded-l-lg transition-colors duration-150 relative hover:z-5" href="../../tools/referrals/">
+                        <a class="px-5 py-4 h-full flex items-center break-normal font-medium text-body-link border border-base-border hover:border-base-border-hover rounded-l-lg transition-colors duration-150 relative hover:z-5" href="../../tools/subscriptions/">
                             <svg xmlns="http://www.w3.org/2000/svg" class="mr-3" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" overflow="visible"><path d="M19 11H7.41l5.29-5.29a.996.996 0 10-1.41-1.41l-7 7a1 1 0 000 1.42l7 7a1.024 1.024 0 001.42-.01.996.996 0 000-1.41L7.41 13H19c.55 0 1-.45 1-1s-.45-1-1-1z" /><path fill="none" d="M0 0h24v24H0z" /></svg>
                             <span>
                                 <span class="block text-xs font-normal text-base-text-muted">Previous</span>
-                                <span class="block mt-1">Referrals</span>
+                                <span class="block mt-1">Subscription Management</span>
                             </span>
                         </a>
                     </div>

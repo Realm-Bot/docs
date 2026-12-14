@@ -1,37 +1,53 @@
 ---
 label: Command Settings
 description: Enable or disable commands for a Discord server and choose how much player information to display.
-order: 94
+order: 93
+image: /images/server-dashboard/rb_banner_command-settings.png
 authors:
   - name: Frazer
     avatar: https://avatars.githubusercontent.com/u/136254012?s=96&v=4
+  - name: SerialxxV
+    avatar: https://avatars.githubusercontent.com/u/295983043?s=96&v=4
 ---
 
 # Command Settings
 
 Open **Command Settings** for the selected Discord server to manage command availability and player information display.
 
-![Command Settings](/images/server-command-settings.png)
+![Command Settings](/images/server-dashboard/command-settings/showcase.png)
 
 ---
 
 ## Player Information Display
 
-For commands such as [`/realm players`](../Commands/Realm/players.md), choose one of the following:
+Choose how [`/realm players`](../Commands/Realm/players.md) displays online players:
 
-| Mode | Information shown when available |
-|---|---|
-| **Compact Display** | Player name and device type |
-| **Detailed Display** | Player name, device type and the player's Minecraft Realm permission |
+| Mode         | Information shown when available                                      |
+| ------------ | --------------------------------------------------------------------- |
+| **Compact**  | Player name and device type                                           |
+| **Detailed** | Player name, device type, and the player's Minecraft Realm permission |
 
-Use **Compact Display** if staff do not need the extra profile details. Changing the display does not grant command permissions.
+**Compact** is the default. Changing the display does not grant command permissions.
+
+## Player Avatars
+
+Choose the picture used for players in supported command responses:
+
+| Option          | Picture shown                                        |
+| --------------- | ---------------------------------------------------- |
+| **Xbox Avatar** | The player's Xbox gamerpic                           |
+| **Skin Render** | A portrait rendered from the player's Minecraft skin |
+
+**Xbox Avatar** is the default. If a saved skin is unavailable, Realm Bot falls back to the player's Xbox gamerpic.
 
 ## Enabled Commands
 
-1. Open **Command Settings > Enabled Commands**.
-2. Use **Search commands** to find an individual command and switch it off. To disable a whole category, use **Disable all** beside its name.
-3. To restore access, switch the command back on or use the category's **Enable all** control.
+![Enabled Settings](../images/server-dashboard/command-settings/enabled-commands_showcase.png)
 
-Disabled commands **still appear in Discord**, but Realm Bot refuses to run them anywhere in that server. Disabling a command does not switch off the Realm module. For commands that check role permissions, leave the command enabled and configure [Server Permissions](server-permissions.md). For [Player Lookup](../Commands/Player/lookup.md), use Discord's application-command permissions instead.
+1. Open **Command Settings > Enabled Commands**.
+2. Use **Search commands** to find a command, then switch it off. To disable a whole category, use the switch beside its name.
+3. To restore access, switch the command or category back on.
+
+Disabled commands **still appear in Discord**, but Realm Bot refuses to run them in that server. Disabling a command does not switch off the Realm module. For commands that check role permissions, leave the command enabled and configure [Server Permissions](server-permissions.md). For [Lookup Player](../Commands/Lookup/player.md), use Discord's application-command permissions instead.
 
 ---

@@ -4,6 +4,7 @@ description: Execute Minecraft commands directly from a secured Discord channel,
 order: 80
 nav:
   badge: Premium|warning
+image: /images/modules/rb_banner_console.png
 authors:
   - name: Frazer
     avatar: https://avatars.githubusercontent.com/u/136254012?s=96&v=4
@@ -13,7 +14,7 @@ authors:
 
 Messages posted in the **Realm Console** Discord channel run as Minecraft Bedrock commands through the in-game **Relay Account**. Its permissions and position determine what those commands can do.
 
-![Realm Console](/images/realm-console.png)
+![Realm Console](/images/modules/console/showcase.png)
 
 ## Command Example
 
@@ -40,6 +41,7 @@ Anyone who can post in the console channel can attempt to run commands with the 
 - Never configure the Realm Console in a publicly writable channel.
 
 Failure to secure this channel may result in:
+
 - Abuse of commands
 - Griefing actions
 - Unauthorised administrative changes
@@ -57,6 +59,7 @@ Minecraft treats every console message as a command. Keep conversation in anothe
 - Prefer targeted commands (`@a`, tags, usernames) over ambiguous or executor-dependent commands.
 
 If you require assistance configuring the Realm Console for your Realm, open a support ticket and include:
+
 - The Realm name
 - The console channel name
 - Confirmation that the Relay Account is in-game

@@ -14,7 +14,7 @@ Sign in with the linked Xbox account that owns the Realm or has been made a **Re
 
 Under **Settings > Server preferences**, use the minimum, maximum and default displayed for your Realm. Player counts and distances use whole numbers. Changing these settings requires game-settings permission.
 
-![Server Preferences Configuration](../images/server-preferences.png)
+![Server Preferences Configuration](../images/realm-page/realms-hub/settings/server-preferences_showcase.png)
 
 | Setting                   | What to check                                                                                                                                                      |
 | ------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -35,7 +35,7 @@ To restart the Realm on specific days, see [Scheduled Restart](scheduled-restart
 Under \*\*Settings > Realm Stories\*\*, control how players share their adventures and how Realm activity appears in Stories. Changing these settings requires the appropriate Realm management
 permissions.
 
-![Realm Stories Configuration](../images/realms-hub-realm-stories.png)
+![Realm Stories Configuration](../images/realm-page/realms-hub/settings/realm-stories_showcase.png)
 
 | Setting                | What to check                                                                                 |
 | ---------------------- | --------------------------------------------------------------------------------------------- |
@@ -57,7 +57,7 @@ These settings control Realm Stories for the Realm, not [Realm Stories](../Tools
 
 **Visitor**, **Member** and **Operator** govern in-game permissions. **Player** and **Admin** govern Realm management. Only the owner can change Realm roles. A delegated Admin cannot change the owner or manage another Admin as an ordinary player.
 
-![Members List](../images/realms-hub-members.png)
+![Members List](../images/realm-page/realms-hub/members_showcase.png)
 
 ---
 
@@ -67,6 +67,6 @@ Open **Admin Logs** to see the actor, action and time, newest first. Search by p
 
 Manual refresh has a five-minute cooldown. If a refresh fails, the previous results can remain visible; wait for the cooldown and refresh again before treating them as current.
 
-![Members List](../images/realms-hub-admin-logs.png)
+![Admin Logs](../images/realm-page/realms-hub/admin-logs_showcase.png)
 
 ---

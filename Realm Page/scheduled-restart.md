@@ -2,6 +2,7 @@
 label: Scheduled Restart
 description: Schedule Realm restarts by local time and weekday and configure reminders for players.
 order: 96
+image: /images/realm-page/rb_banner_scheduled-restarts.png
 authors:
   - name: Frazer
     avatar: https://avatars.githubusercontent.com/u/136254012?s=96&v=4
@@ -15,7 +16,7 @@ Scheduled Restart closes an open Realm and reopens it so players can rejoin. Rea
 
 ## Set a Schedule
 
-1. In the **Realm manager**, open **Realms Hub > Settings > Scheduled Restart**. ![Scheduled Restarts Configuration](../images/scheduled_restarts.png)
+1. In the **Realm manager**, open **Realms Hub > Settings > Scheduled Restart**. ![Scheduled Restarts Configuration](../images/realm-page/realms-hub/settings/scheduled-restarts_showcase.png)
 2. Enable the schedule. Select a local time, a named time zone and at least one weekday.
 3. Choose any reminders you want players to receive.
 4. Select **Save schedule**.

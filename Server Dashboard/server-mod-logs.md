@@ -2,6 +2,7 @@
 label: Moderation Logs
 description: Review and audit moderation actions taken across your connected realms, with filtering and per-user history views.
 order: 91
+image: /images/server-dashboard/rb_banner_moderation-logs.png
 authors:
   - name: Frazer
     avatar: https://avatars.githubusercontent.com/u/136254012?s=96&v=4
@@ -11,7 +12,7 @@ authors:
 
 Use **Moderation Logs** to review bans, kicks, warnings and reversals across your connected Realms.
 
-![Moderation Logs](/images/server-mod-logs.png)
+![Moderation Logs](/images/server-dashboard/moderation-logs/showcase.png)
 
 ---
 
@@ -37,9 +38,11 @@ By default, Moderation Logs use a **timeline view** that groups actions by user.
 ## Search & Filtering
 
 ### Search
+
 Search for a player to review their previous actions and reasons.
 
 ### Action Filter
+
 Select a type in **All Actions** to show only bans, kicks, warnings or reversals.
 
 ---

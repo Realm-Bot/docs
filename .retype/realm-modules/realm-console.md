@@ -2,7 +2,7 @@
 
 Messages posted in the **Realm Console** Discord channel run as Minecraft Bedrock commands through the in-game **Relay Account**. Its permissions and position determine what those commands can do.
 
-![Realm Console](/images/realm-console.png)
+![Realm Console](/images/modules/console/showcase.png)
 
 ## Command Example
 
@@ -17,7 +17,7 @@ For example, sending `gamemode c @a` in the console channel attempts to put **ev
 ## Requirements
 
 - A configured **Relay Account** connected in-game.
-- An active Realm Bot Premium subscription.
+- An active Realm Bot [!badge Premium|warning] subscription.
 - Sufficient in-game operator and command privileges for the intended commands.
 - A designated Discord channel selected as the Realm Console.
 
@@ -29,6 +29,7 @@ Anyone who can post in the console channel can attempt to run commands with the 
 - Never configure the Realm Console in a publicly writable channel.
 
 Failure to secure this channel may result in:
+
 - Abuse of commands
 - Griefing actions
 - Unauthorised administrative changes
@@ -46,6 +47,7 @@ Minecraft treats every console message as a command. Keep conversation in anothe
 - Prefer targeted commands (`@a`, tags, usernames) over ambiguous or executor-dependent commands.
 
 If you require assistance configuring the Realm Console for your Realm, open a support ticket and include:
+
 - The Realm name
 - The console channel name
 - Confirmation that the Relay Account is in-game

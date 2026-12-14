@@ -11,7 +11,7 @@ The optional `realm` argument selects one Realm. If omitted, every Realm associa
 ## Requirements
 
 - The Discord server must be connected to a Microsoft/Xbox account.
-- Realm Bot Premium must be active.
+- The command itself does not require Premium. A standard Relay connection requires Premium; eligible free [Live Map](<../../Realm Modules/live-map.md>) accounts can connect for mapping only. A join request does not guarantee access.
 - The member must have `command.world.join`, or be a Discord Administrator.
 - The Realm owner or configured alternative Relay Account must have valid Microsoft/Xbox authentication and Realm access.
 - Alternative Relay Accounts may require an active official Realm code.

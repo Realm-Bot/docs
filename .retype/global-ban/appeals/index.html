@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.848772229369">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.850527434060">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -23,6 +23,10 @@
     <meta property="og:url" content="https://help.realmbot.dev/global-ban/appeals/">
     <meta property="og:title" content="Appeals | Realm Bot Docs">
     <meta property="og:description" content="Appeal an eligible Realm Hub Global Ban record through the Microsoft/Xbox account that owns it.">
+    <meta property="og:image" content="https://help.realmbot.dev/images/global-ban/rb_banner_global-ban-appeals.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Appeals | Realm Bot Docs">
     <meta property="og:site_name" content="Realm Bot">
     <meta property="og:locale" content="en_US">
 
@@ -31,6 +35,8 @@
     <meta name="twitter:url" content="https://help.realmbot.dev/global-ban/appeals/">
     <meta name="twitter:title" content="Appeals | Realm Bot Docs">
     <meta name="twitter:description" content="Appeal an eligible Realm Hub Global Ban record through the Microsoft/Xbox account that owns it.">
+    <meta name="twitter:image" content="https://help.realmbot.dev/images/global-ban/rb_banner_global-ban-appeals.png">
+    <meta name="twitter:image:alt" content="Appeals | Realm Bot Docs">
 
     <!-- Alternate Markdown -->
     <link rel="alternate" type="text/markdown" href="https://help.realmbot.dev/global-ban/appeals.md">
@@ -38,11 +44,11 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="../../favicon.ico" />
-    <link href="../../resources/css/retype.css?v=4.6.0.848772229369" rel="stylesheet">
+    <link href="../../resources/css/retype.css?v=4.6.0.850527434060" rel="stylesheet">
 
-    <script data-cfasync="false" src="../../resources/js/config.js?v=4.6.0.848772229369" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../../resources/js/config.js?v=4.6.0.850527434060" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../../resources/js/lunr.js?v=4.6.0.848772229369" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../../resources/js/lunr.js?v=4.6.0.850527434060" data-turbo-eval="false" defer></script>
 </head>
 <body>
     <div id="retype-app" class="relative text-base antialiased text-base-text bg-base-bg font-body">
@@ -160,6 +166,7 @@
 <li>You are signed in to Realm Bot with Discord.</li>
 <li>The affected Microsoft/Xbox account is linked to your Realm Bot account.</li>
 <li>No other active appeal exists for the same case.</li>
+<li>At least <strong>four hours</strong> have passed since this Xbox account last submitted an appeal, even for a different case. If a cooldown is shown, wait for it to end; relinking will not shorten it.</li>
 </ul>
 <p>External records, including saved GitHub list entries, cannot be appealed through Realm Hub.</p>
 <p>Open your dashboard account menu and select <strong>My Appeals</strong> to go to <code translate="no" v-pre>/appeal</code> and check your appeals.</p>
@@ -178,12 +185,12 @@
 <p>Appeal explanations must be between <strong>10 and 4,000 characters</strong>.</p>
 <h2 id="appeal-evidence">Appeal Evidence</h2>
 <p>Evidence is optional, but any attached files use the same limits as report evidence:</p>
-<retype-table copy-text="| Requirement | Limit |
-|---|---|
-| Supported formats | PNG, JPG, JPEG, WebP, and GIF |
-| Maximum size per file | 10 MB |
-| Maximum combined attachment size | 20 MB |
-| Maximum attachments | 3 |">
+<retype-table copy-text="| Requirement                      | Limit                         |
+| -------------------------------- | ----------------------------- |
+| Supported formats                | PNG, JPG, JPEG, WebP, and GIF |
+| Maximum size per file            | 10 MB                         |
+| Maximum combined attachment size | 20 MB                         |
+| Maximum attachments              | 3                             |">
 <div class="table-wrapper scrollbar overflow-hidden">
 <table class="comfortable">
 <thead>
@@ -248,7 +255,7 @@
 <h3 id="an-accepted-appeal-has-not-removed-a-realm-ban">An accepted appeal has not removed a Realm ban</h3>
 <ul>
 <li>Allow time for asynchronous reconciliation.</li>
-<li>Ask the Realm owner to use <strong>Check Global Ban Database</strong> and <strong>Check Realm</strong>.</li>
+<li>Ask the Realm owner to open <strong>Realm &gt; Tools &gt; Ban List</strong>, select <strong>Refresh</strong>, and check the source settings. Refreshing does not force an unban.</li>
 <li>Verify the record is shown as revoked.</li>
 <li>Confirm the Realm&#x27;s native banlist separately.</li>
 </ul>

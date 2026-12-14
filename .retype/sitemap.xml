@@ -2,31 +2,27 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://help.realmbot.dev/</loc>
-    <lastmod>2026-11-23T02:08:28Z</lastmod>
+    <lastmod>2026-12-06T02:04:43Z</lastmod>
   </url>
   <url>
     <loc>https://help.realmbot.dev/commands/</loc>
-    <lastmod>2026-11-23T02:08:28Z</lastmod>
+    <lastmod>2026-12-06T01:36:46Z</lastmod>
   </url>
   <url>
     <loc>https://help.realmbot.dev/setup/</loc>
-    <lastmod>2026-11-23T02:08:28Z</lastmod>
+    <lastmod>2026-12-06T01:36:46Z</lastmod>
   </url>
   <url>
     <loc>https://help.realmbot.dev/commands/troubleshooting/</loc>
-    <lastmod>2026-11-23T02:08:28Z</lastmod>
+    <lastmod>2026-12-06T01:36:46Z</lastmod>
   </url>
   <url>
     <loc>https://help.realmbot.dev/server-dashboard/overview/</loc>
-    <lastmod>2026-11-23T02:08:28Z</lastmod>
+    <lastmod>2026-12-06T02:04:43Z</lastmod>
   </url>
   <url>
     <loc>https://help.realmbot.dev/server-dashboard/server-permissions/</loc>
-    <lastmod>2026-11-23T02:08:28Z</lastmod>
-  </url>
-  <url>
-    <loc>https://help.realmbot.dev/commands/realm/</loc>
-    <lastmod>2026-11-23T02:08:28Z</lastmod>
+    <lastmod>2026-12-06T02:04:43Z</lastmod>
   </url>
   <url>
     <loc>https://help.realmbot.dev/server-dashboard/server-setup/</loc>
@@ -37,32 +33,35 @@
     <lastmod>2026-11-23T02:08:28Z</lastmod>
   </url>
   <url>
-    <loc>https://help.realmbot.dev/server-dashboard/server-warnings/</loc>
-    <lastmod>2026-11-23T02:08:28Z</lastmod>
-  </url>
-  <url>
-    <loc>https://help.realmbot.dev/server-dashboard/server-invites/</loc>
-    <lastmod>2026-11-23T02:08:28Z</lastmod>
+    <loc>https://help.realmbot.dev/server-dashboard/server-command-settings/</loc>
+    <lastmod>2026-12-06T02:04:43Z</lastmod>
   </url>
   <url>
     <loc>https://help.realmbot.dev/realm-modules/overview/</loc>
-    <lastmod>2026-11-23T02:08:28Z</lastmod>
+    <lastmod>2026-12-06T01:36:46Z</lastmod>
+  </url>
+  <url>
+    <loc>https://help.realmbot.dev/commands/realm/</loc>
+    <lastmod>2026-12-06T02:04:43Z</lastmod>
   </url>
   <url>
     <loc>https://help.realmbot.dev/server-dashboard/server-logs/</loc>
     <lastmod>2026-11-23T02:08:28Z</lastmod>
   </url>
   <url>
-    <loc>https://help.realmbot.dev/server-dashboard/server-command-settings/</loc>
+    <loc>https://help.realmbot.dev/server-dashboard/server-warnings/</loc>
     <lastmod>2026-11-23T02:08:28Z</lastmod>
   </url>
   <url>
-    <loc>https://help.realmbot.dev/realm-modules/relay-account-and-gametest/</loc>
-    <lastmod>2026-11-23T02:08:28Z</lastmod>
+    <loc>https://help.realmbot.dev/server-dashboard/server-invites/</loc>
+    <lastmod>2026-12-06T01:36:46Z</lastmod>
   </url>
   <url>
     <loc>https://help.realmbot.dev/server-dashboard/server-message-actions/</loc>
-    <lastmod>2026-11-23T02:08:28Z</lastmod>
+    <lastmod>2026-12-06T02:04:43Z</lastmod>
+  </url>
+  <url>
+    <loc>https://help.realmbot.dev/server-dashboard/ban-appeals/</loc>
   </url>
   <url>
     <loc>https://help.realmbot.dev/server-dashboard/server-allowlist/</loc>
@@ -74,43 +73,59 @@
   </url>
   <url>
     <loc>https://help.realmbot.dev/server-dashboard/bot-server-profile/</loc>
-    <lastmod>2026-11-23T02:08:28Z</lastmod>
+    <lastmod>2026-12-06T02:22:33Z</lastmod>
+  </url>
+  <url>
+    <loc>https://help.realmbot.dev/server-dashboard/insights-players/</loc>
+    <lastmod>2026-12-06T02:04:43Z</lastmod>
+  </url>
+  <url>
+    <loc>https://help.realmbot.dev/server-dashboard/insights-statistics/</loc>
+    <lastmod>2026-12-06T02:04:43Z</lastmod>
   </url>
   <url>
     <loc>https://help.realmbot.dev/realm-modules/chat-relay/</loc>
-    <lastmod>2026-11-23T02:08:28Z</lastmod>
+    <lastmod>2026-12-06T02:22:33Z</lastmod>
   </url>
   <url>
     <loc>https://help.realmbot.dev/realm-modules/realm-security/</loc>
-    <lastmod>2026-11-23T02:08:28Z</lastmod>
+    <lastmod>2026-12-06T02:22:33Z</lastmod>
+  </url>
+  <url>
+    <loc>https://help.realmbot.dev/realm-modules/relay-account-and-gametest/</loc>
+    <lastmod>2026-12-06T01:36:46Z</lastmod>
   </url>
   <url>
     <loc>https://help.realmbot.dev/realm-modules/member-gate/</loc>
-    <lastmod>2026-11-23T02:08:28Z</lastmod>
+    <lastmod>2026-12-06T02:22:33Z</lastmod>
+  </url>
+  <url>
+    <loc>https://help.realmbot.dev/realm-modules/live-map/</loc>
+    <lastmod>2026-12-06T02:22:33Z</lastmod>
   </url>
   <url>
     <loc>https://help.realmbot.dev/realm-modules/realm-console/</loc>
-    <lastmod>2026-11-23T02:08:28Z</lastmod>
+    <lastmod>2026-12-06T02:22:33Z</lastmod>
   </url>
   <url>
     <loc>https://help.realmbot.dev/realm-modules/bot-detection/</loc>
-    <lastmod>2026-07-27T04:32:23Z</lastmod>
+    <lastmod>2026-12-06T02:22:33Z</lastmod>
   </url>
   <url>
     <loc>https://help.realmbot.dev/realm-modules/scoreboard-leaderboards/</loc>
-    <lastmod>2026-11-23T02:08:28Z</lastmod>
+    <lastmod>2026-12-06T02:22:33Z</lastmod>
   </url>
   <url>
     <loc>https://help.realmbot.dev/realm-modules/leveling-system/</loc>
-    <lastmod>2026-07-27T04:32:23Z</lastmod>
+    <lastmod>2026-12-06T02:22:33Z</lastmod>
   </url>
   <url>
     <loc>https://help.realmbot.dev/realm-page/realm-overview/</loc>
-    <lastmod>2026-11-23T02:08:28Z</lastmod>
+    <lastmod>2026-12-06T01:17:28Z</lastmod>
   </url>
   <url>
-    <loc>https://help.realmbot.dev/commands/allowlist/</loc>
-    <lastmod>2026-07-27T04:32:23Z</lastmod>
+    <loc>https://help.realmbot.dev/realm-page/realm-activity/</loc>
+    <lastmod>2026-12-06T01:36:46Z</lastmod>
   </url>
   <url>
     <loc>https://help.realmbot.dev/global-ban/</loc>
@@ -122,51 +137,50 @@
   </url>
   <url>
     <loc>https://help.realmbot.dev/realm-modules/skin-filtering/</loc>
-    <lastmod>2026-11-23T02:08:28Z</lastmod>
+    <lastmod>2026-12-06T02:22:33Z</lastmod>
   </url>
   <url>
     <loc>https://help.realmbot.dev/realm-modules/live-playerlist/</loc>
-    <lastmod>2026-11-23T02:08:28Z</lastmod>
+    <lastmod>2026-12-06T02:22:33Z</lastmod>
   </url>
   <url>
     <loc>https://help.realmbot.dev/realm-page/realms-hub/</loc>
-    <lastmod>2026-11-23T02:08:28Z</lastmod>
+    <lastmod>2026-11-23T18:18:47Z</lastmod>
+  </url>
+  <url>
+    <loc>https://help.realmbot.dev/commands/allowlist/</loc>
+    <lastmod>2026-12-06T02:22:33Z</lastmod>
   </url>
   <url>
     <loc>https://help.realmbot.dev/commands/banlist/</loc>
-    <lastmod>2026-10-24T13:00:05Z</lastmod>
+    <lastmod>2026-12-06T02:04:43Z</lastmod>
   </url>
   <url>
     <loc>https://help.realmbot.dev/realm-page/server-performance/</loc>
-    <lastmod>2026-11-23T02:08:28Z</lastmod>
-  </url>
-  <url>
-    <loc>https://help.realmbot.dev/realm-page/realm-activity/</loc>
-    <lastmod>2026-11-23T02:08:28Z</lastmod>
+    <lastmod>2026-11-23T18:18:47Z</lastmod>
   </url>
   <url>
     <loc>https://help.realmbot.dev/realm-page/scheduled-restart/</loc>
-    <lastmod>2026-11-23T02:08:28Z</lastmod>
+    <lastmod>2026-11-23T18:18:47Z</lastmod>
   </url>
   <url>
     <loc>https://help.realmbot.dev/realm-page/realm-world/</loc>
-    <lastmod>2026-11-23T02:08:28Z</lastmod>
+    <lastmod>2026-12-06T02:04:43Z</lastmod>
   </url>
   <url>
-    <loc>https://help.realmbot.dev/commands/player/</loc>
-    <lastmod>2026-07-27T04:32:23Z</lastmod>
+    <loc>https://help.realmbot.dev/commands/lookup/</loc>
+  </url>
+  <url>
+    <loc>https://help.realmbot.dev/commands/utility/</loc>
+    <lastmod>2026-12-06T02:04:43Z</lastmod>
   </url>
   <url>
     <loc>https://help.realmbot.dev/commands/invites/</loc>
     <lastmod>2026-07-27T04:32:23Z</lastmod>
   </url>
   <url>
-    <loc>https://help.realmbot.dev/commands/utility/</loc>
-    <lastmod>2026-07-27T04:32:23Z</lastmod>
-  </url>
-  <url>
     <loc>https://help.realmbot.dev/commands/stats/</loc>
-    <lastmod>2026-07-27T04:32:23Z</lastmod>
+    <lastmod>2026-12-06T02:04:43Z</lastmod>
   </url>
   <url>
     <loc>https://help.realmbot.dev/commands/warn/</loc>
@@ -174,11 +188,7 @@
   </url>
   <url>
     <loc>https://help.realmbot.dev/commands/world/</loc>
-    <lastmod>2026-07-27T04:32:23Z</lastmod>
-  </url>
-  <url>
-    <loc>https://help.realmbot.dev/commands/realm/ban/</loc>
-    <lastmod>2026-07-27T04:32:23Z</lastmod>
+    <lastmod>2026-12-06T02:04:43Z</lastmod>
   </url>
   <url>
     <loc>https://help.realmbot.dev/commands/verify/</loc>
@@ -186,39 +196,19 @@
   </url>
   <url>
     <loc>https://help.realmbot.dev/global-ban/realm-protection/</loc>
-    <lastmod>2026-11-23T02:08:28Z</lastmod>
+    <lastmod>2026-12-06T02:04:43Z</lastmod>
   </url>
   <url>
     <loc>https://help.realmbot.dev/commands/allowlist/add/</loc>
-    <lastmod>2026-07-27T04:32:23Z</lastmod>
+    <lastmod>2026-12-06T02:22:33Z</lastmod>
   </url>
   <url>
     <loc>https://help.realmbot.dev/commands/allowlist/check/</loc>
-    <lastmod>2026-07-27T04:32:23Z</lastmod>
-  </url>
-  <url>
-    <loc>https://help.realmbot.dev/commands/allowlist/list/</loc>
-    <lastmod>2026-07-27T04:32:23Z</lastmod>
+    <lastmod>2026-12-06T02:22:33Z</lastmod>
   </url>
   <url>
     <loc>https://help.realmbot.dev/commands/allowlist/remove/</loc>
-    <lastmod>2026-07-27T04:32:23Z</lastmod>
-  </url>
-  <url>
-    <loc>https://help.realmbot.dev/commands/banlist/report/</loc>
-    <lastmod>2026-10-24T13:00:05Z</lastmod>
-  </url>
-  <url>
-    <loc>https://help.realmbot.dev/commands/realm/unban/</loc>
-    <lastmod>2026-07-27T04:32:23Z</lastmod>
-  </url>
-  <url>
-    <loc>https://help.realmbot.dev/global-ban/overview/</loc>
-    <lastmod>2026-11-23T02:08:28Z</lastmod>
-  </url>
-  <url>
-    <loc>https://help.realmbot.dev/global-ban/ban-list-explorer/</loc>
-    <lastmod>2026-11-23T02:08:28Z</lastmod>
+    <lastmod>2026-12-06T02:22:33Z</lastmod>
   </url>
   <url>
     <loc>https://help.realmbot.dev/commands/banlist/all/</loc>
@@ -226,15 +216,54 @@
   </url>
   <url>
     <loc>https://help.realmbot.dev/commands/banlist/lookup/</loc>
-    <lastmod>2026-07-27T04:32:23Z</lastmod>
+    <lastmod>2026-12-06T02:04:43Z</lastmod>
+  </url>
+  <url>
+    <loc>https://help.realmbot.dev/commands/graph/</loc>
+    <lastmod>2026-12-06T01:36:46Z</lastmod>
+  </url>
+  <url>
+    <loc>https://help.realmbot.dev/global-ban/overview/</loc>
+    <lastmod>2026-12-06T02:04:43Z</lastmod>
+  </url>
+  <url>
+    <loc>https://help.realmbot.dev/global-ban/ban-list-explorer/</loc>
+    <lastmod>2026-11-23T02:08:28Z</lastmod>
   </url>
   <url>
     <loc>https://help.realmbot.dev/global-ban/reporting-players/</loc>
-    <lastmod>2026-11-23T02:08:28Z</lastmod>
+    <lastmod>2026-12-06T02:04:43Z</lastmod>
+  </url>
+  <url>
+    <loc>https://help.realmbot.dev/commands/allowlist/list/</loc>
+    <lastmod>2026-12-06T02:22:33Z</lastmod>
+  </url>
+  <url>
+    <loc>https://help.realmbot.dev/commands/banlist/report/</loc>
+    <lastmod>2026-12-06T02:04:43Z</lastmod>
+  </url>
+  <url>
+    <loc>https://help.realmbot.dev/commands/banlist/db-lookup/</loc>
+    <lastmod>2026-12-06T02:04:43Z</lastmod>
+  </url>
+  <url>
+    <loc>https://help.realmbot.dev/commands/banlist/db-stats/</loc>
+    <lastmod>2026-12-06T02:04:43Z</lastmod>
+  </url>
+  <url>
+    <loc>https://help.realmbot.dev/commands/lookup/player/</loc>
+  </url>
+  <url>
+    <loc>https://help.realmbot.dev/commands/realm/ban/</loc>
+    <lastmod>2026-07-27T04:32:23Z</lastmod>
+  </url>
+  <url>
+    <loc>https://help.realmbot.dev/commands/realm/unban/</loc>
+    <lastmod>2026-07-27T04:32:23Z</lastmod>
   </url>
   <url>
     <loc>https://help.realmbot.dev/global-ban/appeals/</loc>
-    <lastmod>2026-11-23T02:08:28Z</lastmod>
+    <lastmod>2026-12-06T02:04:43Z</lastmod>
   </url>
   <url>
     <loc>https://help.realmbot.dev/global-ban/custom-ban-list-format/</loc>
@@ -242,11 +271,14 @@
   </url>
   <url>
     <loc>https://help.realmbot.dev/tools/realm-stories/</loc>
-    <lastmod>2026-11-23T02:08:28Z</lastmod>
+    <lastmod>2026-12-06T02:22:33Z</lastmod>
   </url>
   <url>
-    <loc>https://help.realmbot.dev/commands/player/lookup/</loc>
-    <lastmod>2026-07-27T04:32:23Z</lastmod>
+    <loc>https://help.realmbot.dev/tools/referrals/</loc>
+    <lastmod>2026-12-06T01:29:18Z</lastmod>
+  </url>
+  <url>
+    <loc>https://help.realmbot.dev/commands/lookup/xbox/</loc>
   </url>
   <url>
     <loc>https://help.realmbot.dev/commands/realm/kick/</loc>
@@ -265,28 +297,32 @@
     <lastmod>2026-07-27T04:32:23Z</lastmod>
   </url>
   <url>
-    <loc>https://help.realmbot.dev/tools/referrals/</loc>
+    <loc>https://help.realmbot.dev/commands/realm/players/</loc>
+    <lastmod>2026-11-23T02:08:28Z</lastmod>
+  </url>
+  <url>
+    <loc>https://help.realmbot.dev/commands/realm/playtime/</loc>
+    <lastmod>2026-12-06T01:36:46Z</lastmod>
+  </url>
+  <url>
+    <loc>https://help.realmbot.dev/tools/embed-panel/</loc>
+    <lastmod>2026-12-06T02:22:33Z</lastmod>
+  </url>
+  <url>
+    <loc>https://help.realmbot.dev/tools/subscriptions/</loc>
+    <lastmod>2026-12-06T02:04:43Z</lastmod>
+  </url>
+  <url>
+    <loc>https://help.realmbot.dev/integrations/tebex/</loc>
+    <lastmod>2026-12-06T02:22:33Z</lastmod>
+  </url>
+  <url>
+    <loc>https://help.realmbot.dev/troubleshooting/private-title-history/</loc>
     <lastmod>2026-11-23T02:08:28Z</lastmod>
   </url>
   <url>
     <loc>https://help.realmbot.dev/commands/realm/open/</loc>
     <lastmod>2026-07-27T04:32:23Z</lastmod>
-  </url>
-  <url>
-    <loc>https://help.realmbot.dev/commands/realm/slot/</loc>
-    <lastmod>2026-07-27T04:32:23Z</lastmod>
-  </url>
-  <url>
-    <loc>https://help.realmbot.dev/commands/realm/players/</loc>
-    <lastmod>2026-11-23T02:08:28Z</lastmod>
-  </url>
-  <url>
-    <loc>https://help.realmbot.dev/tools/embed-panel/</loc>
-    <lastmod>2026-11-23T02:08:28Z</lastmod>
-  </url>
-  <url>
-    <loc>https://help.realmbot.dev/integrations/tebex/</loc>
-    <lastmod>2026-11-23T02:08:28Z</lastmod>
   </url>
   <url>
     <loc>https://help.realmbot.dev/commands/realm/close/</loc>
@@ -301,15 +337,11 @@
     <lastmod>2026-07-27T04:32:23Z</lastmod>
   </url>
   <url>
+    <loc>https://help.realmbot.dev/commands/realm/slot/</loc>
+    <lastmod>2026-07-27T04:32:23Z</lastmod>
+  </url>
+  <url>
     <loc>https://help.realmbot.dev/commands/realm/members/</loc>
-    <lastmod>2026-07-27T04:32:23Z</lastmod>
-  </url>
-  <url>
-    <loc>https://help.realmbot.dev/commands/realm/recents/</loc>
-    <lastmod>2026-07-27T04:32:23Z</lastmod>
-  </url>
-  <url>
-    <loc>https://help.realmbot.dev/commands/realm/playtime/</loc>
     <lastmod>2026-07-27T04:32:23Z</lastmod>
   </url>
   <url>
@@ -317,12 +349,12 @@
     <lastmod>2026-07-27T04:32:23Z</lastmod>
   </url>
   <url>
-    <loc>https://help.realmbot.dev/commands/invites/create/</loc>
-    <lastmod>2026-07-27T04:32:23Z</lastmod>
+    <loc>https://help.realmbot.dev/troubleshooting/support/</loc>
+    <lastmod>2026-12-06T02:04:43Z</lastmod>
   </url>
   <url>
-    <loc>https://help.realmbot.dev/troubleshooting/private-title-history/</loc>
-    <lastmod>2026-11-23T02:08:28Z</lastmod>
+    <loc>https://help.realmbot.dev/commands/realm/recents/</loc>
+    <lastmod>2026-07-27T04:32:23Z</lastmod>
   </url>
   <url>
     <loc>https://help.realmbot.dev/commands/realm/lastseen/</loc>
@@ -334,6 +366,10 @@
   </url>
   <url>
     <loc>https://help.realmbot.dev/commands/realm/backup-list/</loc>
+    <lastmod>2026-07-27T04:32:23Z</lastmod>
+  </url>
+  <url>
+    <loc>https://help.realmbot.dev/commands/invites/create/</loc>
     <lastmod>2026-07-27T04:32:23Z</lastmod>
   </url>
   <url>
@@ -354,7 +390,7 @@
   </url>
   <url>
     <loc>https://help.realmbot.dev/commands/stats/leaderboard/</loc>
-    <lastmod>2026-11-23T02:08:28Z</lastmod>
+    <lastmod>2026-12-06T02:04:43Z</lastmod>
   </url>
   <url>
     <loc>https://help.realmbot.dev/commands/utility/dashboard/</loc>
@@ -366,15 +402,15 @@
   </url>
   <url>
     <loc>https://help.realmbot.dev/commands/utility/connect/</loc>
-    <lastmod>2026-11-23T02:08:28Z</lastmod>
+    <lastmod>2026-12-06T02:04:43Z</lastmod>
   </url>
   <url>
     <loc>https://help.realmbot.dev/commands/utility/premium/</loc>
-    <lastmod>2026-11-23T02:08:28Z</lastmod>
+    <lastmod>2026-12-06T02:04:43Z</lastmod>
   </url>
   <url>
     <loc>https://help.realmbot.dev/commands/utility/botinfo/</loc>
-    <lastmod>2026-07-27T04:32:23Z</lastmod>
+    <lastmod>2026-12-06T02:04:43Z</lastmod>
   </url>
   <url>
     <loc>https://help.realmbot.dev/commands/utility/disconnect/</loc>
@@ -387,6 +423,14 @@
   <url>
     <loc>https://help.realmbot.dev/commands/utility/invite/</loc>
     <lastmod>2026-07-27T04:32:23Z</lastmod>
+  </url>
+  <url>
+    <loc>https://help.realmbot.dev/commands/utility/language/</loc>
+    <lastmod>2026-12-06T02:04:43Z</lastmod>
+  </url>
+  <url>
+    <loc>https://help.realmbot.dev/commands/utility/config/</loc>
+    <lastmod>2026-12-06T02:04:43Z</lastmod>
   </url>
   <url>
     <loc>https://help.realmbot.dev/commands/verify/embed/</loc>
@@ -402,7 +446,7 @@
   </url>
   <url>
     <loc>https://help.realmbot.dev/commands/world/join/</loc>
-    <lastmod>2026-07-27T04:32:23Z</lastmod>
+    <lastmod>2026-12-06T02:04:43Z</lastmod>
   </url>
   <url>
     <loc>https://help.realmbot.dev/commands/warn/lookup/</loc>
@@ -410,14 +454,22 @@
   </url>
   <url>
     <loc>https://help.realmbot.dev/commands/world/leave/</loc>
-    <lastmod>2026-07-27T04:32:23Z</lastmod>
+    <lastmod>2026-12-06T02:04:43Z</lastmod>
   </url>
   <url>
     <loc>https://help.realmbot.dev/commands/world/broadcast/</loc>
-    <lastmod>2026-07-27T04:32:23Z</lastmod>
+    <lastmod>2026-12-06T02:22:33Z</lastmod>
   </url>
   <url>
     <loc>https://help.realmbot.dev/commands/world/execute/</loc>
-    <lastmod>2026-07-27T04:32:23Z</lastmod>
+    <lastmod>2026-12-06T02:22:33Z</lastmod>
+  </url>
+  <url>
+    <loc>https://help.realmbot.dev/commands/graph/realm/</loc>
+    <lastmod>2026-12-06T02:22:33Z</lastmod>
+  </url>
+  <url>
+    <loc>https://help.realmbot.dev/commands/graph/realm-summary/</loc>
+    <lastmod>2026-12-06T02:22:33Z</lastmod>
   </url>
 </urlset>

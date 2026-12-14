@@ -1,6 +1,6 @@
 # Bot Detection
 
-Bot Detection is a **Beta** moderation module for Realms affected by automated joins or disruptive bot activity. It evaluates live connection activity and may remove an account when its behaviour is consistent with automation.
+Bot Detection is a [!badge Beta|info] moderation module for Realms affected by automated joins or disruptive bot activity. It evaluates live connection activity and may remove an account when its behaviour is consistent with automation.
 
 > **Important:** Automated detection reduces common disruption but cannot guarantee complete prevention. False positives remain possible, particularly when experimental checks are enabled.
 
@@ -18,7 +18,7 @@ The dashboard's master enable control is currently limited. Treat the available 
 
 Bot Detection requires:
 
-- An active Realm Bot Premium subscription
+- An active Realm Bot [!badge Premium|warning] subscription
 - A Relay Account connected to and present in the correct Realm
 - A healthy Realm event connection
 - A configured Automod logging channel for staff visibility
@@ -27,7 +27,7 @@ The GameTest Pack is not required for Bot Detection.
 
 ## Configuration
 
-![Bot Detection Configuration](/images/bot-detection.png)
+![Bot Detection Configuration](/images/modules/bot-detection/showcase.png)
 
 ### Experimental Detection
 
@@ -45,6 +45,10 @@ When enabled, detected accounts may be banned in addition to being removed. Begi
 - Use controlled Invite Links and other access measures alongside detection.
 
 ## Troubleshooting
+
+### Spam was blocked but no player was removed
+
+Realm Bot can stop suspected spam from reaching [Chat Relay](chat-relay.md) even when it cannot identify the sender. A suppressed message is not a kick or ban. Check the Automod log before concluding that a player was removed.
 
 ### Suspected bots are not removed
 

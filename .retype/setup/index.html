@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.848772229369">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.850527434060">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -23,7 +23,7 @@
     <meta property="og:url" content="https://help.realmbot.dev/setup/">
     <meta property="og:title" content="Getting Started | Realm Bot Docs">
     <meta property="og:description" content="Link your Microsoft account, connect your Bedrock Realms to a Discord server from the dashboard or Discord, and configure Realm Bot.">
-    <meta property="og:image" content="https://help.realmbot.dev/images/getting-started-step-1.png">
+    <meta property="og:image" content="https://help.realmbot.dev/images/rb_banner_getting-started.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="Getting Started | Realm Bot Docs">
@@ -35,7 +35,7 @@
     <meta name="twitter:url" content="https://help.realmbot.dev/setup/">
     <meta name="twitter:title" content="Getting Started | Realm Bot Docs">
     <meta name="twitter:description" content="Link your Microsoft account, connect your Bedrock Realms to a Discord server from the dashboard or Discord, and configure Realm Bot.">
-    <meta name="twitter:image" content="https://help.realmbot.dev/images/getting-started-step-1.png">
+    <meta name="twitter:image" content="https://help.realmbot.dev/images/rb_banner_getting-started.png">
     <meta name="twitter:image:alt" content="Getting Started | Realm Bot Docs">
 
     <!-- Alternate Markdown -->
@@ -44,11 +44,11 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="../favicon.ico" />
-    <link href="../resources/css/retype.css?v=4.6.0.848772229369" rel="stylesheet">
+    <link href="../resources/css/retype.css?v=4.6.0.850527434060" rel="stylesheet">
 
-    <script data-cfasync="false" src="../resources/js/config.js?v=4.6.0.848772229369" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../resources/js/config.js?v=4.6.0.850527434060" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../resources/js/lunr.js?v=4.6.0.848772229369" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../resources/js/lunr.js?v=4.6.0.850527434060" data-turbo-eval="false" defer></script>
 </head>
 <body>
     <div id="retype-app" class="relative text-base antialiased text-base-text bg-base-bg font-body">
@@ -191,7 +191,7 @@
 <li>Select <strong>Connect Microsoft Account</strong> to link your Microsoft/Xbox account.</li>
 </ol>
 <figure class="content-center">
-    <img src="../images/getting-started-step-1.png" alt="Connect Microsoft Account" class="max-w-full h-auto rounded-image-rounded border-image-border border-image-border-width" width="710" height="639" />
+    <img src="../images/server-dashboard/getting-started/step-1.png" alt="Connect Microsoft Account" class="max-w-full h-auto rounded-image-rounded border-image-border border-image-border-width" width="710" height="639" />
     <figcaption class="caption">Connect Microsoft Account</figcaption>
 </figure>
 <blockquote>
@@ -208,6 +208,12 @@
 <li><strong>Discord:</strong> In the intended server, run <a href="../commands/utility/connect/"><code translate="no" v-pre>/connect</code></a> in a channel where Realm Bot can respond. If someone referred you, you can enter their code in the optional <code translate="no" v-pre>referral_code</code> field. See <a href="../tools/referrals/">Referrals</a> for eligibility.</li>
 </ul>
 <p>Confirm that the expected Realms appear in the server dashboard before configuring modules.</p>
+<h3 id="hide-or-restore-a-realm">Hide or Restore a Realm</h3>
+<p>If you manage several Realms, you can hide one from Realm Bot without deleting its module settings or disconnecting your account.</p>
+<ul>
+<li><strong>Hide:</strong> In the owner&#x27;s dashboard, open <strong>Account settings &gt; Realms &gt; Your Realms</strong> and turn off the switch for that Realm. Run <a href="../commands/utility/connect/"><code translate="no" v-pre>/connect</code></a> in the intended Discord server to apply the change.</li>
+<li><strong>Restore:</strong> Turn the Realm&#x27;s switch back on, run <code translate="no" v-pre>/connect</code> in the same server, then have the bot <a href="../commands/world/join/">rejoin that Realm</a>.</li>
+</ul>
 <hr>
 <h2 id="step-3---configure-your-realm-settings">Step 3 - Configure Your Realm Settings</h2>
 <ol>
@@ -221,6 +227,7 @@
 <h2 id="common-issues">Common Issues</h2>
 <h3 id="i-cant-see-my-realms-in-the-dashboard">“I can’t see my Realms in the dashboard.”</h3>
 <ul>
+<li>If only one Realm is missing, <doc-anchor-trigger to="#hide-or-restore-a-realm">check whether it is hidden</doc-anchor-trigger> before disconnecting anything.</li>
 <li>Confirm you linked the correct Microsoft/Xbox account.</li>
 <li>Ensure the account actually owns (or has access to) the Realms you expect.</li>
 <li>Re-open the dashboard and refresh after linking.</li>

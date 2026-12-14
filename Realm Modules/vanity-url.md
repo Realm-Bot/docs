@@ -2,6 +2,7 @@
 label: Vanity URL
 description: Create a stable, memorable realmbot.link address that uses Realm Bot's managed Microsoft-authenticated invite flow.
 order: 40
+image: /images/modules/rb_banner_vanity-url.png
 authors:
   - name: Kaii
     avatar: https://avatars.githubusercontent.com/u/72093371?s=96&v=4
@@ -15,7 +16,7 @@ A **Vanity URL** gives players a stable address for your Realm's invite page, fo
 
 `realmbot.link/misty-spruce`
 
-![Vanity URL Configuration](/images/realms-vanity-link.png)
+![Vanity URL Configuration](/images/modules/vanity-url/showcase.png)
 
 ---
 
@@ -28,7 +29,7 @@ To complete the join process, the user will be asked to sign in to their **Micro
 - the Realm is added to their **Minecraft Bedrock Realms list**
 - they can join normally through Minecraft
 
-![Invite Acceptance Page](/images/realm-invite-accept.png)
+![Invite Acceptance Page](/images/server-dashboard/invites/accept_showcase.png)
 
 > **Platform Note:** Vanity URLs are designed for **Minecraft Bedrock Realms**.
 
@@ -66,6 +67,7 @@ For a clean, recognisable vanity link:
 - Avoid frequent changes - consistency improves trust and reduces broken adverts
 
 Common placement locations:
+
 - Discord server invite channels and info panels
 - Partner adverts and cross-promotions
 - Social media bios and pinned posts

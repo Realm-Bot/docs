@@ -2,6 +2,7 @@
 label: Realm Overview
 description: View essential Realm status, slots, settings, and recent activity from a single dashboard page, with quick access to official Realm management.
 order: 100
+image: /images/realm-page/rb_banner_realm-overview.png
 authors:
   - name: Frazer
     avatar: https://avatars.githubusercontent.com/u/136254012?s=96&v=4
@@ -11,7 +12,7 @@ authors:
 
 Open **Realm Overview** to check whether your Realm is open, which world slot is active and who has played recently.
 
-![Realm Overview Page](/images/realm-overview.png)
+![Realm Overview Page](/images/realm-page/overview/showcase.png)
 
 ---
 
@@ -25,6 +26,7 @@ Use the Realm name and identifier to confirm which Realm you are managing. The c
 - **Creation date** (Realm creation timestamp)
 
 ### Manage on Minecraft
+
 Select **Manage on Minecraft.Net** for subscription management and settings available only through Minecraft.
 
 ---
@@ -38,12 +40,14 @@ Check whether the Realm is open, its total membership, the number of world slots
 ## Active World Information
 
 ### World Settings
+
 - **World Name**
 - **Game Mode** (for example, Survival or Creative)
 - **Difficulty** (for example, Easy / Normal / Hard)
 - **PvP** status (Enabled/Disabled)
 
 ### Server Settings
+
 - **Cheats** status (Allowed/Disallowed)
 - **Texture pack required** (Forced/Not forced), if configured
 
@@ -60,15 +64,18 @@ Recent Activity shows account names, session duration when available, and how re
 ## Troubleshooting and Notes
 
 ### The page is missing data or looks incomplete
+
 - Confirm the Realm is correctly connected and selected in the dashboard.
 - Refresh the page and verify the account linking is still valid.
 - Some values are dependent on what the platform exposes at the time of retrieval.
 
 ### The Realm status looks wrong
+
 - Realm status can lag slightly behind real-time changes.
 - Verify status using official tools if you are troubleshooting an active outage.
 
 ### Values do not match what is expected in-game
+
 - Ensure you are viewing the **active world slot** you intend to check.
 - If you recently changed settings, allow time for changes to propagate and refresh the page.
 

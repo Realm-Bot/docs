@@ -31,6 +31,6 @@ If a player is missing, confirm they are currently online and wait for official 
 
 ## Related Commands
 
-- [`/player lookup`](../Player/lookup.md)
+- [`/lookup player`](../Lookup/player.md)
 - [`/realm members`](members.md)
 - [Command Troubleshooting](../troubleshooting.md)

@@ -23,6 +23,8 @@ Realm commands use the connected Microsoft/Xbox account to manage official Minec
 - [`/realm slot`](slot.md)
 - [`/realm code-manage`](code-manage.md)
 
+For `/realm lockdown`, `/realm unlock` and the `/watchlist` commands, see [Realm Security](<../../Realm Modules/realm-security.md>).
+
 ## Players and Activity
 
 - [`/realm players`](players.md)

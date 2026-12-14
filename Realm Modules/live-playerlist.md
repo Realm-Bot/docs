@@ -4,7 +4,7 @@ description: Show online Realm players and recent sessions in one Discord messag
 order: 10
 nav:
   badge: Premium|warning
-image: /images/custom/liveplayerlist.png
+image: /images/modules/rb_banner_live-playerlist.png
 authors:
   - name: Frazer
     avatar: https://avatars.githubusercontent.com/u/136254012?s=96&v=4
@@ -20,7 +20,7 @@ An active Realm Bot [!badge Premium|warning] subscription is required. The conne
 
 ## Example Output
 
-![Live Playerlist Example](/images/live-playerlist-example.png)
+![Live Playerlist Example](/images/modules/live-playerlist/example.png)
 
 Each online entry shows a gamertag. Use **Display Settings** to choose which details appear beside it.
 
@@ -28,11 +28,12 @@ Each online entry shows a gamertag. Use **Display Settings** to choose which det
 
 ## Configuration
 
-![Live Playerlist Configuration](/images/live-playerlist.png)
+![Live Playerlist Configuration](/images/modules/live-playerlist/showcase.png)
 
 In **Realm Modules**, enable **Live Playerlist** for the selected Realm. Under **Discord Destination**, select a channel such as `#players-online`.
 
 Ensure the bot has:
+
 - **View Channel**
 - **Send Messages**
 - **Embed Links**

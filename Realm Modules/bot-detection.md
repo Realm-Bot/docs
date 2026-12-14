@@ -4,7 +4,7 @@ description: Detect and remove suspected automated accounts from connected publi
 order: 70
 nav:
   badge: Beta + Premium|warning
-image: /images/custom/botdetection.png
+image: /images/modules/rb_banner_bot-detection.png
 authors:
   - name: Frazer
     avatar: https://avatars.githubusercontent.com/u/136254012?s=96&v=4
@@ -39,7 +39,7 @@ The GameTest Pack is not required for Bot Detection.
 
 ## Configuration
 
-![Bot Detection Configuration](/images/bot-detection.png)
+![Bot Detection Configuration](/images/modules/bot-detection/showcase.png)
 
 ### Experimental Detection
 

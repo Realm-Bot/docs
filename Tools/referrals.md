@@ -2,6 +2,7 @@
 label: Referrals
 description: Invite a Bedrock Realm owner, claim a friend's referral, and track the Realm Bot Premium time you earn.
 order: 98
+image: /images/tools/rb_banner_referrals.png
 authors:
   - name: Frazer
     avatar: https://avatars.githubusercontent.com/u/136254012?s=96&v=4
@@ -13,10 +14,10 @@ Invite another Minecraft Bedrock Realm owner to Realm Bot and you can both earn 
 
 ## Eligibility and Rewards
 
-| Who | Realm Bot Premium reward |
-| --- | --- |
+| Who              | Realm Bot Premium reward                                                                                                                                |
+| ---------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | You, the inviter | **30 days** per qualifying friend. The default limit is **five rewarded referrals** (**150 days**). Check **Reward Progress** for your account's limit. |
-| Your friend | **14 days** for their first qualifying connection, even if you have reached your limit. |
+| Your friend      | **14 days** for their first qualifying connection, even if you have reached your limit.                                                                 |
 
 Rewards are per **owner**, not per Realm or Discord member. A friend who connects three eligible Realms earns one welcome bonus and counts as one referral.
 
@@ -44,12 +45,12 @@ To qualify, your friend must meet these requirements:
 
 On the Referrals dashboard, **Reward Progress** shows your rewarded referrals, account limit, and total days earned as an inviter. **Total earned** is not your remaining Premium balance. Use **Referral History** to check an individual invite:
 
-| Status | Meaning |
-| --- | --- |
-| **Pending Connect** | The code is saved. Your friend still needs to connect an eligible Realm before the expiry date. |
-| **Completed** | Your friend qualified and received 14 days. **+30 days** is your inviter reward; **0 days (cap reached)** means you had already reached your limit. |
-| **Expired** | The 30-day window ended or the connection did not meet the eligibility requirements. |
-| **Revoked** | Staff reversed a completed referral. Awarded time may be removed; the same account cannot claim again. |
+| Status              | Meaning                                                                                                                                             |
+| ------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Pending Connect** | The code is saved. Your friend still needs to connect an eligible Realm before the expiry date.                                                     |
+| **Completed**       | Your friend qualified and received 14 days. **+30 days** is your inviter reward; **0 days (cap reached)** means you had already reached your limit. |
+| **Expired**         | The 30-day window ended or the connection did not meet the eligibility requirements.                                                                |
+| **Revoked**         | Staff reversed a completed referral. Awarded time may be removed; the same account cannot claim again.                                              |
 
 If you have no Premium time remaining, the reward starts when the referral completes. Otherwise, the days extend your existing end date. Check [Subscriptions](https://dashboard.realmbot.dev/subscriptions) for your current status. For complimentary access, look for **Free Premium** and **Expires on**. Claiming a referral does not start a paid subscription.
 

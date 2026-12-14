@@ -1,7 +1,8 @@
 ---
 label: Permissions
 description: Control which Discord roles can use specific Realm Bot commands by assigning granular permissions per role.
-order: 93
+order: 92
+image: /images/server-dashboard/rb_banner_permissions.png
 authors:
   - name: Frazer
     avatar: https://avatars.githubusercontent.com/u/136254012?s=96&v=4
@@ -11,7 +12,7 @@ authors:
 
 Assign Realm Bot commands to Discord roles under **Permissions**.
 
-![Role Permissions Overview](/images/server-permissions-roles.png)
+![Role Permissions Overview](/images/server-dashboard/permissions/showcase.png)
 
 ---
 
@@ -21,7 +22,7 @@ Grant individual actions or command groups. Changes apply immediately to every m
 
 Discord members with the **Administrator** permission bypass Realm Bot's custom role map. Other Discord permissions, such as Manage Server, do not automatically grant every Realm Bot command.
 
-> **Important:** Only commands that participate in Realm Bot's permission framework are governed by these role settings. In particular, [Player Lookup](../Commands/Player/lookup.md) does not enforce the role editor's Player Lookup setting. Use Discord's application-command permissions or disable the command for the server.
+> **Important:** Only commands that participate in Realm Bot's permission framework are governed by these role settings. In particular, [Lookup Player](../Commands/Lookup/player.md) does not enforce the role editor's Lookup Player setting. Use Discord's application-command permissions or disable the command for the server.
 
 Channel-based systems are separate:
 
@@ -62,7 +63,7 @@ Permissions are grouped by feature area. When editing a role, you will see categ
 
 Each category includes a **Select All** option to quickly grant everything within that section—use this cautiously.
 
-![Role Permission Editor](/images/server-permissions-settings.png)
+![Role Permission Editor](/images/server-dashboard/permissions/settings_showcase.png)
 
 ### Security Commands
 

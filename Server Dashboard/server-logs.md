@@ -2,6 +2,7 @@
 label: Log Channels
 description: Configure which Discord channels receive Realm Bot moderation logs, including bans, unbans, kicks, and warnings.
 order: 98
+image: /images/server-dashboard/rb_banner_log-channels.png
 authors:
   - name: Frazer
     avatar: https://avatars.githubusercontent.com/u/136254012?s=96&v=4
@@ -11,7 +12,7 @@ authors:
 
 Choose where Realm Bot posts bans, unbans, kicks and warnings in Discord.
 
-![Log Channels Configuration](/images/server-logs.png)
+![Log Channels Configuration](/images/server-dashboard/log-channels/showcase.png)
 
 ---
 
@@ -44,14 +45,17 @@ Choose where Realm Bot posts bans, unbans, kicks and warnings in Discord.
 ## Recommended Channel Structure
 
 ### Option A - Single Consolidated Log Channel (Simple)
+
 Route all log types to one channel, such as `#mod-logs`.  
 This is appropriate for smaller teams and lower activity.
 
 ### Option B - Split by Severity (Recommended for Staff Teams)
-- `#warnings-and-kicks` → Warn Logs + Kick Logs  
-- `#ban-and-unban` → Ban Logs + Unban Logs  
+
+- `#warnings-and-kicks` → Warn Logs + Kick Logs
+- `#ban-and-unban` → Ban Logs + Unban Logs
 
 ### Option C - Full Separation (High Activity)
+
 Use separate channels for each log type.  
 This is most suitable for large servers with frequent moderation activity.
 

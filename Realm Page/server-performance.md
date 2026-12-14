@@ -2,6 +2,7 @@
 label: Server Performance
 description: Read live Minecraft Realms Pro metrics, compare recent history, and download performance data.
 order: 99
+image: /images/realm-page/rb_banner_server-performance.png
 authors:
   - name: Frazer
     avatar: https://avatars.githubusercontent.com/u/136254012?s=96&v=4
@@ -13,7 +14,7 @@ Use **Realm manager > Overview > Server Performance** to check how the Realm is 
 
 You need a linked Xbox account with game-settings permission on a **Minecraft Realms Pro** Realm.
 
-![Server Performance Dashboard](../images/server-performance.png)
+![Server Performance Dashboard](../images/realm-page/server-performance/showcase.png)
 
 ---
 

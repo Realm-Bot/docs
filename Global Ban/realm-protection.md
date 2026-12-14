@@ -2,6 +2,7 @@
 label: Realm Protection
 description: Configure which active Realm Hub Global Ban categories Realm Bot applies to a connected Realm.
 order: 99
+image: /images/global-ban/rb_banner_global-ban-protection.png
 authors:
   - name: Frazer
     avatar: https://avatars.githubusercontent.com/u/136254012?s=96&v=4
@@ -31,16 +32,16 @@ The Banlist page is not a Premium-only feature.
 
 Each category can be enabled or disabled independently.
 
-| Category | Typical coverage |
-|---|---|
-| Nuking | Deliberate large-scale destruction of a Realm |
-| Crashing | Deliberately disrupting or crashing a Realm |
-| Cheating | Unfair gameplay modifications or prohibited advantages |
-| Exploiting | Abuse of vulnerabilities, commands, packets, or game behaviour |
-| Harassment | Targeted or repeated harmful behaviour |
-| Threats | Credible threats against players, communities, or services |
-| Ban Evasion | Returning through another account to avoid an existing ban |
-| Other | Serious conduct that does not fit another category |
+| Category    | Typical coverage                                               |
+| ----------- | -------------------------------------------------------------- |
+| Nuking      | Deliberate large-scale destruction of a Realm                  |
+| Crashing    | Deliberately disrupting or crashing a Realm                    |
+| Cheating    | Unfair gameplay modifications or prohibited advantages         |
+| Exploiting  | Abuse of vulnerabilities, commands, packets, or game behaviour |
+| Harassment  | Targeted or repeated harmful behaviour                         |
+| Threats     | Credible threats against players, communities, or services     |
+| Ban Evasion | Returning through another account to avoid an existing ban     |
+| Other       | Serious conduct that does not fit another category             |
 
 Use **Enable All** to select every category or **Disable All** to clear every category.
 
@@ -90,5 +91,5 @@ Disabling protection stops new bans; it does not remove existing ones. Review th
 
 - [Global Ban Overview](overview.md)
 - [Ban List Explorer](ban-list-explorer.md)
-- [`/realm ban`](<../Commands/Realm/ban.md>)
-- [`/realm unban`](<../Commands/Realm/unban.md>)
+- [`/realm ban`](../Commands/Realm/ban.md)
+- [`/realm unban`](../Commands/Realm/unban.md)

@@ -9,7 +9,7 @@ Displays operational information about Realm Bot and the cluster currently handl
 ## Requirements
 
 - The command must be used in a Discord server.
-- The member must have `command.botinfo`, or be a Discord Administrator.
+- No custom Realm Bot command permission is required.
 - The server does not need to be connected to a Microsoft/Xbox account.
 - Premium is not required.
 

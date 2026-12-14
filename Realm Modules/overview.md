@@ -2,6 +2,7 @@
 label: Overview
 description: A central hub for managing your Realm connection, bot join behaviour, GameTest Pack dependencies, and all available Realm Modules.
 order: 100
+image: /images/modules/rb_banner_overview.png
 authors:
   - name: Frazer
     avatar: https://avatars.githubusercontent.com/u/136254012?s=96&v=4
@@ -17,7 +18,7 @@ Use the selected Realm's dashboard to configure bot joining, install the GameTes
 
 Check the name on the Realm card, then select **Manage**.
 
-![Realm Card (Manage Realm)](/images/overview-realm.png)
+![Realm Card (Manage Realm)](/images/modules/overview/realm_showcase.png)
 
 ---
 
@@ -25,7 +26,7 @@ Check the name on the Realm card, then select **Manage**.
 
 Choose how the Relay Account joins this Realm.
 
-![Bot Join Settings](/images/overview-bot.png)
+![Bot Join Settings](/images/modules/overview/bot-settings_showcase.png)
 
 - **Enable Bot to Join Game**  
   Allows Realm Bot (via the Relay Account) to join your Realm when required by features that depend on an in-game executor.
@@ -46,7 +47,7 @@ An active Realm Bot Premium subscription is required for the standard Relay Acco
 
 Install the GameTest Pack for features that need in-game scripting, such as scoreboard retrieval.
 
-![GameTest Pack Management](/images/overview-gametest.png)
+![GameTest Pack Management](/images/modules/overview/gametest_showcase.png)
 
 - **Auto Update GameTest Pack**
   Installs an available update when Realm Bot next joins the Realm. This is not a continuous background update.
@@ -68,7 +69,7 @@ See [Relay Account and GameTest Dependencies](relay-account-and-gametest.md) for
 
 Select **Configure** beside the module you want to change.
 
-![Realm Modules](/images/overview-realm-modules.png)
+![Realm Modules](/images/modules/overview/realm-modules_showcase.png)
 
 - **Bot Detection** - mitigation for malicious bot accounts, including an Experimental mode for stricter detection
 - **Chat Relay** - a two-way chat bridge with category-specific channels, custom messages, Fun Mode, and Anti-Spam

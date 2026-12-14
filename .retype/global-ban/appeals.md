@@ -11,6 +11,7 @@ To appeal, all of the following must be true:
 - You are signed in to Realm Bot with Discord.
 - The affected Microsoft/Xbox account is linked to your Realm Bot account.
 - No other active appeal exists for the same case.
+- At least **four hours** have passed since this Xbox account last submitted an appeal, even for a different case. If a cooldown is shown, wait for it to end; relinking will not shorten it.
 
 External records, including saved GitHub list entries, cannot be appealed through Realm Hub.
 
@@ -34,12 +35,12 @@ Appeal explanations must be between **10 and 4,000 characters**.
 
 Evidence is optional, but any attached files use the same limits as report evidence:
 
-| Requirement | Limit |
-|---|---|
-| Supported formats | PNG, JPG, JPEG, WebP, and GIF |
-| Maximum size per file | 10 MB |
-| Maximum combined attachment size | 20 MB |
-| Maximum attachments | 3 |
+| Requirement                      | Limit                         |
+| -------------------------------- | ----------------------------- |
+| Supported formats                | PNG, JPG, JPEG, WebP, and GIF |
+| Maximum size per file            | 10 MB                         |
+| Maximum combined attachment size | 20 MB                         |
+| Maximum attachments              | 3                             |
 
 Provide material that directly supports the reason for reconsideration. Do not include unrelated personal information, credentials, or evidence you are not entitled to share.
 
@@ -90,7 +91,7 @@ Refresh the page, complete a new security check, and submit again.
 ### An accepted appeal has not removed a Realm ban
 
 - Allow time for asynchronous reconciliation.
-- Ask the Realm owner to use **Check Global Ban Database** and **Check Realm**.
+- Ask the Realm owner to open **Realm > Tools > Ban List**, select **Refresh**, and check the source settings. Refreshing does not force an unban.
 - Verify the record is shown as revoked.
 - Confirm the Realm's native banlist separately.
 

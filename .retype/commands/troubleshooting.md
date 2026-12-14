@@ -20,6 +20,8 @@ If the wrong account is connected, use the documented disconnect process careful
 
 ## Missing Realm Bot Command Permission
 
+If Realm Bot says the command is **disabled for this server**, ask an administrator to check [Command Settings > Enabled Commands](<../Server Dashboard/server-command-settings.md#enabled-commands>). A disabled command still appears in Discord. Granting role permissions will not override the server-wide block.
+
 Permission-controlled commands require the exact permission listed on their command page. Assign it to an appropriate Discord role under [Server Permissions](<../Server Dashboard/server-permissions.md>).
 
 Discord members with **Administrator** bypass the custom Realm Bot role map. Other Discord permissions, including Manage Server, do not automatically bypass it. Administrator bypass does not replace Premium or external account requirements.
@@ -32,6 +34,7 @@ Premium commands require an active Realm Bot Premium subscription for the server
 
 - Re-open the command and select the Realm from autocomplete rather than typing an old value.
 - Confirm the connected Microsoft/Xbox account still owns or can access the Realm.
+- If only one Realm is missing, check whether the owner has [hidden it in account settings](../setup.md#hide-or-restore-a-realm) before reconnecting.
 - Run `/connect` again only when you intend to refresh the server's Realm association.
 - Check that the Realm was not moved to another Discord server configuration.
 

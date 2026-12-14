@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.848772229369">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.850527434060">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -23,7 +23,7 @@
     <meta property="og:url" content="https://help.realmbot.dev/realm-modules/scoreboard-leaderboards/">
     <meta property="og:title" content="Scoreboard Leaderboards | Realm Bot Docs">
     <meta property="og:description" content="Publish live in-game scoreboard rankings to Discord, allowing players to track progress and compete through automated leaderboard embeds.">
-    <meta property="og:image" content="https://help.realmbot.dev/images/scoreboard.png">
+    <meta property="og:image" content="https://help.realmbot.dev/images/modules/rb_banner_scoreboard-leaderboards.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="Scoreboard Leaderboards | Realm Bot Docs">
@@ -35,7 +35,7 @@
     <meta name="twitter:url" content="https://help.realmbot.dev/realm-modules/scoreboard-leaderboards/">
     <meta name="twitter:title" content="Scoreboard Leaderboards | Realm Bot Docs">
     <meta name="twitter:description" content="Publish live in-game scoreboard rankings to Discord, allowing players to track progress and compete through automated leaderboard embeds.">
-    <meta name="twitter:image" content="https://help.realmbot.dev/images/scoreboard.png">
+    <meta name="twitter:image" content="https://help.realmbot.dev/images/modules/rb_banner_scoreboard-leaderboards.png">
     <meta name="twitter:image:alt" content="Scoreboard Leaderboards | Realm Bot Docs">
 
     <!-- Alternate Markdown -->
@@ -44,11 +44,11 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="../../favicon.ico" />
-    <link href="../../resources/css/retype.css?v=4.6.0.848772229369" rel="stylesheet">
+    <link href="../../resources/css/retype.css?v=4.6.0.850527434060" rel="stylesheet">
 
-    <script data-cfasync="false" src="../../resources/js/config.js?v=4.6.0.848772229369" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../../resources/js/config.js?v=4.6.0.850527434060" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../../resources/js/lunr.js?v=4.6.0.848772229369" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../../resources/js/lunr.js?v=4.6.0.850527434060" data-turbo-eval="false" defer></script>
 </head>
 <body>
     <div id="retype-app" class="relative text-base antialiased text-base-text bg-base-bg font-body">
@@ -171,16 +171,16 @@
 <ul>
 <li>The <strong>Relay Account</strong> to be actively <strong>in-game</strong>.</li>
 <li>The <strong>Realm Bot GameTest Pack</strong> installed and current.</li>
-<li>An active Realm Bot Premium subscription.</li>
+<li>An active Realm Bot <span class="no-link inline-flex align-middle items-center justify-center font-medium leading-none whitespace-nowrap text-badge-warning-text bg-badge-warning border border-badge-warning-border h-6 px-2 text-xs rounded-md">
+    <span>Premium</span>
+</span> subscription.</li>
 <li>At least one valid in-game <strong>scoreboard objective</strong> to display.</li>
 </ul>
 <h2 id="how-to-set-up">How to Set Up</h2>
 <ol>
-<li>Open the <strong>Scoreboard Leaderboards</strong> module in the Realm Bot Dashboard and enable it.
-<img src="../../images/scoreboard.png" alt="Scoreboard Leaderboards Main Page" class="max-w-full h-auto" width="1258" height="453" /></li>
+<li>Open the <strong>Scoreboard Leaderboards</strong> module in the Realm Bot Dashboard and enable it. <img src="../../images/modules/scoreboard-leaderboards/showcase.png" alt="Scoreboard Leaderboards Main Page" class="max-w-full h-auto" width="1258" height="453" /></li>
 <li>Select <strong>Create Leaderboard</strong>.</li>
-<li>Configure the leaderboard using the creation menu.
-<img src="../../images/scoreboard-definitions.png" alt="Create Scoreboard Leaderboard Menu" class="max-w-full h-auto" width="798" height="591" /></li>
+<li>Configure the leaderboard using the creation menu. <img src="../../images/modules/scoreboard-leaderboards/create_showcase.png" alt="Create Scoreboard Leaderboard Menu" class="max-w-full h-auto" width="798" height="591" /></li>
 <li>Set the following:
 <ul>
 <li><strong>Select channel</strong> - the Discord channel where the leaderboard should be displayed.</li>
@@ -196,6 +196,15 @@
 <li>Save the leaderboard configuration.</li>
 </ol>
 <p>Realm Bot requires <strong>View Channel</strong>, <strong>Send Messages</strong>, <strong>Embed Links</strong>, and <strong>Read Message History</strong> in each destination channel.</p>
+<h2 id="manage-recorded-data">Manage Recorded Data</h2>
+<p>To stop publishing a leaderboard in Discord, remove its configuration. To erase stored scores instead, open <strong>Manage Recorded Data</strong> for the selected Realm:</p>
+<ul>
+<li><strong>Delete Selected</strong> clears the selected recorded scoreboard and its history.</li>
+<li><strong>Delete All Data</strong> clears <strong>every recorded scoreboard and its history</strong> for this Realm.</li>
+</ul>
+<blockquote>
+<p><strong>Warning:</strong> Check the Realm and scoreboard before confirming. Recorded-data deletion cannot be undone. Neither action deletes scoreboard objectives inside Minecraft.</p>
+</blockquote>
 <h2 id="recommended-usage">Recommended Usage</h2>
 <p>Scoreboard Leaderboards are ideal for:</p>
 <ul>

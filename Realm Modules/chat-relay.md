@@ -4,7 +4,7 @@ description: Connect your Realm and Discord with a two-way chat bridge, includin
 order: 86
 nav:
   badge: Premium|warning
-image: /images/custom/chat-relay.png
+image: /images/modules/rb_banner_chat-relay.png
 authors:
   - name: Frazer
     avatar: https://avatars.githubusercontent.com/u/136254012?s=96&v=4
@@ -75,7 +75,7 @@ Chat Relay may temporarily stop during Realm disconnections or Microsoft/Xbox au
 
 ## How to Set Up
 
-1. Open the **Chat Relay** module inside the Realm Bot Dashboard. ![Chat Relay Configuration](/images/chat-relay.png)
+1. Open the **Chat Relay** module inside the Realm Bot Dashboard. ![Chat Relay Configuration](/images/modules/chat-relay/showcase.png)
 2. Enable **Chat Relay** using the main toggle.
 3. Under the **Relay** tab, configure which messages are sent to Discord.
 4. Under **Message routing**, select a Discord channel for each message type. Use **Set all channels** to assign the same channel to every message type.
@@ -93,7 +93,7 @@ Chat Relay may temporarily stop during Realm disconnections or Microsoft/Xbox au
 
 ## Anti-Spam Configuration
 
-![Anti-Spam Configuration](../images/anti-spam.png)
+![Anti-Spam Configuration](../images/modules/chat-relay/anti-spam_showcase.png)
 
 Set two values to limit repeated player chat:
 
@@ -116,7 +116,7 @@ Operational guidance:
 
 ## Relay Customizations
 
-![Relay Customizations](../images/relay-customizations.png)
+![Relay Customizations](../images/modules/chat-relay/customizations_showcase.png)
 
 Use **Chat Relay > Customizations > Relay Customizations** for the selected Realm to control how messages are displayed and handled between Discord and Minecraft. Each setting can be enabled independently.
 
@@ -132,7 +132,7 @@ These options do not enable or disable individual message categories. Use **Chat
 
 ## Tellraw Translations
 
-![Tellraw Translations](../images/tellraw-translations.png)
+![Tellraw Translations](../images/modules/chat-relay/tellraw-translations_showcase.png)
 
 Use **Chat Relay > Customizations > Tellraw Message Customizations** for the selected Realm to change how Tellraw translation keys appear **in Discord**. This does not translate ordinary chat or change a player's game language. Chat Relay must be operational, with **Tellraw Messages** enabled and a Discord destination selected.
 

@@ -8,7 +8,7 @@ Use the selected Realm's dashboard to configure bot joining, install the GameTes
 
 Check the name on the Realm card, then select **Manage**.
 
-![Realm Card (Manage Realm)](/images/overview-realm.png)
+![Realm Card (Manage Realm)](/images/modules/overview/realm_showcase.png)
 
 ---
 
@@ -16,7 +16,7 @@ Check the name on the Realm card, then select **Manage**.
 
 Choose how the Relay Account joins this Realm.
 
-![Bot Join Settings](/images/overview-bot.png)
+![Bot Join Settings](/images/modules/overview/bot-settings_showcase.png)
 
 - **Enable Bot to Join Game**  
   Allows Realm Bot (via the Relay Account) to join your Realm when required by features that depend on an in-game executor.
@@ -29,7 +29,7 @@ Choose how the Relay Account joins this Realm.
 
 > **Important:** Many modules (for example, Chat Relay, Realm Console, Bot Detection, Member Gate, Skin Filtering, and Realm Security) require an in-game Relay Account to perform actions or receive live events. If the bot is not in-game, these modules may not function.
 
-An active Realm Bot Premium subscription is required for the connected Relay Account workflow. Connection-dependent features may pause during Realm disconnections or Microsoft/Xbox authentication failures.
+An active Realm Bot Premium subscription is required for the standard Relay Account connection. Eligible free accounts can use a map-only connection for [Live Map](live-map.md). Connection-dependent features may pause during Realm disconnections or Microsoft/Xbox authentication failures.
 
 ---
 
@@ -37,7 +37,7 @@ An active Realm Bot Premium subscription is required for the connected Relay Acc
 
 Install the GameTest Pack for features that need in-game scripting, such as scoreboard retrieval.
 
-![GameTest Pack Management](/images/overview-gametest.png)
+![GameTest Pack Management](/images/modules/overview/gametest_showcase.png)
 
 - **Auto Update GameTest Pack**
   Installs an available update when Realm Bot next joins the Realm. This is not a continuous background update.
@@ -59,12 +59,13 @@ See [Relay Account and GameTest Dependencies](relay-account-and-gametest.md) for
 
 Select **Configure** beside the module you want to change.
 
-![Realm Modules](/images/overview-realm-modules.png)
+![Realm Modules](/images/modules/overview/realm-modules_showcase.png)
 
 - **Bot Detection** - mitigation for malicious bot accounts, including an Experimental mode for stricter detection
 - **Chat Relay** - a two-way chat bridge with category-specific channels, custom messages, Fun Mode, and Anti-Spam
 - **Leveling System** - chat and online-activity XP with persistent rankings and configurable announcements
-- **Live Playerlist** - automatically publish and refresh a Discord view of which players are online
+- [Live Map](live-map.md) - share mapped terrain in all three dimensions, with optional player locations and landmarks
+- [Live Playerlist](live-playerlist.md) - show online players and optional recent session history in one Discord message
 - **Member Gate** - rule-based entry moderation using device, gamerscore, social metrics, and private-title-history checks
 - **Realm Console** - run Minecraft commands through a secured Discord console channel
 - [Realm Security](realm-security.md) - configure Lockdown access restrictions and Watchlist join alerts under **Automod > Security**

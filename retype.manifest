@@ -1,6 +1,6 @@
 {
   "version": "4.6.0",
-  "created": "2026-11-23T18:03:53Z",
+  "created": "2026-12-14T01:37:18Z",
   "files": [
     {
       "path": ".nojekyll"
@@ -48,6 +48,18 @@
       "path": "commands/banlist/all/index.html"
     },
     {
+      "path": "commands/banlist/db-lookup.md"
+    },
+    {
+      "path": "commands/banlist/db-lookup/index.html"
+    },
+    {
+      "path": "commands/banlist/db-stats.md"
+    },
+    {
+      "path": "commands/banlist/db-stats/index.html"
+    },
+    {
       "path": "commands/banlist/index.html"
     },
     {
@@ -64,6 +76,24 @@
     },
     {
       "path": "commands/banlist/report/index.html"
+    },
+    {
+      "path": "commands/graph/index.html"
+    },
+    {
+      "path": "commands/graph/index.md"
+    },
+    {
+      "path": "commands/graph/realm-summary.md"
+    },
+    {
+      "path": "commands/graph/realm-summary/index.html"
+    },
+    {
+      "path": "commands/graph/realm.md"
+    },
+    {
+      "path": "commands/graph/realm/index.html"
     },
     {
       "path": "commands/index.html"
@@ -102,16 +132,38 @@
       "path": "commands/invites/temp/index.html"
     },
     {
-      "path": "commands/player/index.html"
+      "path": "commands/lookup/index.html"
     },
     {
-      "path": "commands/player/index.md"
+      "path": "commands/lookup/index.md"
     },
     {
-      "path": "commands/player/lookup.md"
+      "path": "commands/lookup/player.md"
     },
     {
-      "path": "commands/player/lookup/index.html"
+      "path": "commands/lookup/player/index.html"
+    },
+    {
+      "path": "commands/lookup/xbox.md"
+    },
+    {
+      "path": "commands/lookup/xbox/index.html"
+    },
+    {
+      "path": "commands/player/index.html",
+      "old": true
+    },
+    {
+      "path": "commands/player/index.md",
+      "old": true
+    },
+    {
+      "path": "commands/player/lookup.md",
+      "old": true
+    },
+    {
+      "path": "commands/player/lookup/index.html",
+      "old": true
     },
     {
       "path": "commands/realm/backup-create.md"
@@ -270,6 +322,12 @@
       "path": "commands/utility/botinfo/index.html"
     },
     {
+      "path": "commands/utility/config.md"
+    },
+    {
+      "path": "commands/utility/config/index.html"
+    },
+    {
       "path": "commands/utility/connect.md"
     },
     {
@@ -304,6 +362,12 @@
     },
     {
       "path": "commands/utility/invite/index.html"
+    },
+    {
+      "path": "commands/utility/language.md"
+    },
+    {
+      "path": "commands/utility/language/index.html"
     },
     {
       "path": "commands/utility/premium.md"
@@ -981,19 +1045,39 @@
       "old": true
     },
     {
-      "path": "images/activity-search.png"
+      "path": "images/account/rb_banner_your_inventory.png"
     },
     {
-      "path": "images/anti-spam.png"
+      "path": "images/account/rb_banner_your-account.png"
     },
     {
-      "path": "images/behaviour-pack-tracker.png"
+      "path": "images/account/rb_banner_your-profile.png"
     },
     {
-      "path": "images/bot-detection.png"
+      "path": "images/account/rb_banner_your-realms.png"
     },
     {
-      "path": "images/bot-server-profile.png"
+      "path": "images/account/rb_banner_your-subscription.png"
+    },
+    {
+      "path": "images/activity-search.png",
+      "old": true
+    },
+    {
+      "path": "images/anti-spam.png",
+      "old": true
+    },
+    {
+      "path": "images/behaviour-pack-tracker.png",
+      "old": true
+    },
+    {
+      "path": "images/bot-detection.png",
+      "old": true
+    },
+    {
+      "path": "images/bot-server-profile.png",
+      "old": true
     },
     {
       "path": "images/brand/banner.png"
@@ -1002,196 +1086,620 @@
       "path": "images/brand/icon.png"
     },
     {
-      "path": "images/chat-relay.png"
+      "path": "images/brand/old_banner.png"
     },
     {
-      "path": "images/custom/botdetection.png"
+      "path": "images/chat-relay.png",
+      "old": true
     },
     {
-      "path": "images/custom/chat-relay.png"
+      "path": "images/custom/botdetection.png",
+      "old": true
     },
     {
-      "path": "images/custom/liveplayerlist.png"
+      "path": "images/custom/chat-relay.png",
+      "old": true
     },
     {
-      "path": "images/custom/membergate.png"
+      "path": "images/custom/liveplayerlist.png",
+      "old": true
     },
     {
-      "path": "images/custom/skinfiltering.png"
+      "path": "images/custom/membergate.png",
+      "old": true
     },
     {
-      "path": "images/daily-activity.png"
+      "path": "images/custom/skinfiltering.png",
+      "old": true
     },
     {
-      "path": "images/getting-started-step-1.png"
+      "path": "images/daily-activity.png",
+      "old": true
     },
     {
-      "path": "images/getting-started-step-2.png"
+      "path": "images/getting-started-step-1.png",
+      "old": true
     },
     {
-      "path": "images/leveling-system.png"
+      "path": "images/getting-started-step-2.png",
+      "old": true
     },
     {
-      "path": "images/live-playerlist-example.png"
+      "path": "images/global-ban/rb_banner_ban-list-explorer.png"
     },
     {
-      "path": "images/live-playerlist.png"
+      "path": "images/global-ban/rb_banner_custom-ban-list-format.png"
     },
     {
-      "path": "images/lockdown.png"
+      "path": "images/global-ban/rb_banner_global-ban-appeals.png"
     },
     {
-      "path": "images/member-gate.png"
+      "path": "images/global-ban/rb_banner_global-ban-overview.png"
     },
     {
-      "path": "images/overview-bot.png"
+      "path": "images/global-ban/rb_banner_global-ban-protection.png"
     },
     {
-      "path": "images/overview-gametest.png"
+      "path": "images/global-ban/rb_banner_global-ban.png"
     },
     {
-      "path": "images/overview-realm-modules.png"
+      "path": "images/global-ban/rb_banner_reporting-players.png"
     },
     {
-      "path": "images/overview-realm.png"
+      "path": "images/integrations/rb_banner_tebex.png"
     },
     {
-      "path": "images/peak-hours.png"
+      "path": "images/integrations/tebex/dash-step.png"
     },
     {
-      "path": "images/realm-console.png"
+      "path": "images/integrations/tebex/step-1.png"
     },
     {
-      "path": "images/realm-invite-accept.png"
+      "path": "images/integrations/tebex/step-2.png"
     },
     {
-      "path": "images/realm-invites-create-link.png"
+      "path": "images/integrations/tebex/step-3.png"
     },
     {
-      "path": "images/realm-invites-management.png"
+      "path": "images/integrations/tebex/step-4.png"
     },
     {
-      "path": "images/realm-invites-table.png"
+      "path": "images/integrations/tebex/step-5.png"
     },
     {
-      "path": "images/realm-overview.png"
+      "path": "images/leveling-system.png",
+      "old": true
     },
     {
-      "path": "images/realms-hub-admin-logs.png"
+      "path": "images/live-playerlist-example.png",
+      "old": true
     },
     {
-      "path": "images/realms-hub-members.png"
+      "path": "images/live-playerlist.png",
+      "old": true
     },
     {
-      "path": "images/realms-hub-realm-stories.png"
+      "path": "images/lockdown.png",
+      "old": true
     },
     {
-      "path": "images/realms-vanity-link.png"
+      "path": "images/member-gate.png",
+      "old": true
     },
     {
-      "path": "images/recent-sessions.png"
+      "path": "images/modules/bot-detection/showcase.png"
     },
     {
-      "path": "images/relay-customizations.png"
+      "path": "images/modules/chat-relay/anti-spam_showcase.png"
     },
     {
-      "path": "images/resource-pack-tracker.png"
+      "path": "images/modules/chat-relay/customizations_showcase.png"
     },
     {
-      "path": "images/scheduled_restarts.png"
+      "path": "images/modules/chat-relay/showcase.png"
     },
     {
-      "path": "images/scoreboard-definitions.png"
+      "path": "images/modules/chat-relay/tellraw-translations_showcase.png"
     },
     {
-      "path": "images/scoreboard.png"
+      "path": "images/modules/console/showcase.png"
     },
     {
-      "path": "images/server-account-linking.png"
+      "path": "images/modules/embed-panel/showcase.png"
     },
     {
-      "path": "images/server-allowlist.png"
+      "path": "images/modules/leveling-system/showcase.png"
     },
     {
-      "path": "images/server-command-settings.png"
+      "path": "images/modules/live-playerlist/example.png"
     },
     {
-      "path": "images/server-dashboard-list.png"
+      "path": "images/modules/live-playerlist/showcase.png"
     },
     {
-      "path": "images/server-dashboard-overview.png"
+      "path": "images/modules/member-gate/showcase.png"
     },
     {
-      "path": "images/server-logs.png"
+      "path": "images/modules/overview/bot-settings_showcase.png"
     },
     {
-      "path": "images/server-message-actions-explanation.png"
+      "path": "images/modules/overview/gametest_showcase.png"
     },
     {
-      "path": "images/server-message-actions-messages.png"
+      "path": "images/modules/overview/realm_showcase.png"
     },
     {
-      "path": "images/server-mod-logs.png"
+      "path": "images/modules/overview/realm-modules_showcase.png"
     },
     {
-      "path": "images/server-performance.png"
+      "path": "images/modules/rb_banner_bot-detection.png"
     },
     {
-      "path": "images/server-permissions-roles.png"
+      "path": "images/modules/rb_banner_chat-relay.png"
     },
     {
-      "path": "images/server-permissions-settings.png"
+      "path": "images/modules/rb_banner_console.png"
     },
     {
-      "path": "images/server-preferences.png"
+      "path": "images/modules/rb_banner_dependencies.png"
     },
     {
-      "path": "images/server-setup.png"
+      "path": "images/modules/rb_banner_leveling-system.png"
     },
     {
-      "path": "images/server-warnings.png"
+      "path": "images/modules/rb_banner_live-map.png"
     },
     {
-      "path": "images/skin-filtering-example-context.png"
+      "path": "images/modules/rb_banner_live-playerlist.png"
     },
     {
-      "path": "images/skin-filtering-example.png"
+      "path": "images/modules/rb_banner_member-gate.png"
     },
     {
-      "path": "images/skin-filtering.png"
+      "path": "images/modules/rb_banner_overview.png"
     },
     {
-      "path": "images/tebex/1.png"
+      "path": "images/modules/rb_banner_scoreboard-leaderboards.png"
     },
     {
-      "path": "images/tebex/2.png"
+      "path": "images/modules/rb_banner_security.png"
     },
     {
-      "path": "images/tebex/3.png"
+      "path": "images/modules/rb_banner_skin-filtering.png"
     },
     {
-      "path": "images/tebex/4.png"
+      "path": "images/modules/rb_banner_vanity-url.png"
     },
     {
-      "path": "images/tebex/7.png"
+      "path": "images/modules/realm-stories/showcase.png"
     },
     {
-      "path": "images/tebex/dash-5.png"
+      "path": "images/modules/scoreboard-leaderboards/create_showcase.png"
     },
     {
-      "path": "images/tellraw-translations.png"
+      "path": "images/modules/scoreboard-leaderboards/showcase.png"
     },
     {
-      "path": "images/watchlist.png"
+      "path": "images/modules/security/lockdown_showcase.png"
     },
     {
-      "path": "images/world-management.png"
+      "path": "images/modules/security/watchlist_showcase.png"
     },
     {
-      "path": "images/world-page.png"
+      "path": "images/modules/skin-filtering/example-context.png"
     },
     {
-      "path": "images/world-slot.png"
+      "path": "images/modules/skin-filtering/example.png"
+    },
+    {
+      "path": "images/modules/skin-filtering/showcase.png"
+    },
+    {
+      "path": "images/modules/vanity-url/showcase.png"
+    },
+    {
+      "path": "images/overview-bot.png",
+      "old": true
+    },
+    {
+      "path": "images/overview-gametest.png",
+      "old": true
+    },
+    {
+      "path": "images/overview-realm-modules.png",
+      "old": true
+    },
+    {
+      "path": "images/overview-realm.png",
+      "old": true
+    },
+    {
+      "path": "images/peak-hours.png",
+      "old": true
+    },
+    {
+      "path": "images/rb_banner_commands.png"
+    },
+    {
+      "path": "images/rb_banner_getting-started.png"
+    },
+    {
+      "path": "images/rb_banner_privacy-policy.png"
+    },
+    {
+      "path": "images/rb_banner_support.png"
+    },
+    {
+      "path": "images/rb_banner_tos.png"
+    },
+    {
+      "path": "images/rb_banner_troubleshooting.png"
+    },
+    {
+      "path": "images/realm-console.png",
+      "old": true
+    },
+    {
+      "path": "images/realm-invite-accept.png",
+      "old": true
+    },
+    {
+      "path": "images/realm-invites-create-link.png",
+      "old": true
+    },
+    {
+      "path": "images/realm-invites-management.png",
+      "old": true
+    },
+    {
+      "path": "images/realm-invites-table.png",
+      "old": true
+    },
+    {
+      "path": "images/realm-overview.png",
+      "old": true
+    },
+    {
+      "path": "images/realm-page/activity/daily_showcase.png"
+    },
+    {
+      "path": "images/realm-page/activity/peak-hours_showcase.png"
+    },
+    {
+      "path": "images/realm-page/activity/recent-sessions_showcase.png"
+    },
+    {
+      "path": "images/realm-page/activity/search_showcase.png"
+    },
+    {
+      "path": "images/realm-page/overview/showcase.png"
+    },
+    {
+      "path": "images/realm-page/rb_banner_realm-activity.png"
+    },
+    {
+      "path": "images/realm-page/rb_banner_realm-overview.png"
+    },
+    {
+      "path": "images/realm-page/rb_banner_realms-hub.png"
+    },
+    {
+      "path": "images/realm-page/rb_banner_scheduled-restarts.png"
+    },
+    {
+      "path": "images/realm-page/rb_banner_server-performance.png"
+    },
+    {
+      "path": "images/realm-page/rb_banner_world-management.png"
+    },
+    {
+      "path": "images/realm-page/realms-hub/admin-logs_showcase.png"
+    },
+    {
+      "path": "images/realm-page/realms-hub/members_showcase.png"
+    },
+    {
+      "path": "images/realm-page/realms-hub/settings/realm-stories_showcase.png"
+    },
+    {
+      "path": "images/realm-page/realms-hub/settings/scheduled-restarts_showcase.png"
+    },
+    {
+      "path": "images/realm-page/realms-hub/settings/server-preferences_showcase.png"
+    },
+    {
+      "path": "images/realm-page/server-performance/showcase.png"
+    },
+    {
+      "path": "images/realm-page/world-management/behavior-pack_showcase.png"
+    },
+    {
+      "path": "images/realm-page/world-management/resource-pack_showcase.png"
+    },
+    {
+      "path": "images/realm-page/world-management/showcase.png"
+    },
+    {
+      "path": "images/realm-page/world-management/world_showcase.png"
+    },
+    {
+      "path": "images/realm-page/world-management/world-slot_showcase.png"
+    },
+    {
+      "path": "images/realms-hub-admin-logs.png",
+      "old": true
+    },
+    {
+      "path": "images/realms-hub-members.png",
+      "old": true
+    },
+    {
+      "path": "images/realms-hub-realm-stories.png",
+      "old": true
+    },
+    {
+      "path": "images/realms-vanity-link.png",
+      "old": true
+    },
+    {
+      "path": "images/recent-sessions.png",
+      "old": true
+    },
+    {
+      "path": "images/relay-customizations.png",
+      "old": true
+    },
+    {
+      "path": "images/resource-pack-tracker.png",
+      "old": true
+    },
+    {
+      "path": "images/scheduled_restarts.png",
+      "old": true
+    },
+    {
+      "path": "images/scoreboard-definitions.png",
+      "old": true
+    },
+    {
+      "path": "images/scoreboard.png",
+      "old": true
+    },
+    {
+      "path": "images/server-account-linking.png",
+      "old": true
+    },
+    {
+      "path": "images/server-allowlist.png",
+      "old": true
+    },
+    {
+      "path": "images/server-command-settings.png",
+      "old": true
+    },
+    {
+      "path": "images/server-dashboard-list.png",
+      "old": true
+    },
+    {
+      "path": "images/server-dashboard-overview.png",
+      "old": true
+    },
+    {
+      "path": "images/server-dashboard/account-linking/showcase.png"
+    },
+    {
+      "path": "images/server-dashboard/allowlist/showcase.png"
+    },
+    {
+      "path": "images/server-dashboard/bot-server-profile/showcase.png"
+    },
+    {
+      "path": "images/server-dashboard/command-settings/enabled-commands_showcase.png"
+    },
+    {
+      "path": "images/server-dashboard/command-settings/showcase.png"
+    },
+    {
+      "path": "images/server-dashboard/getting-started/step-1.png"
+    },
+    {
+      "path": "images/server-dashboard/getting-started/step-2.png"
+    },
+    {
+      "path": "images/server-dashboard/invites/accept_showcase.png"
+    },
+    {
+      "path": "images/server-dashboard/invites/create_showcase.png"
+    },
+    {
+      "path": "images/server-dashboard/invites/showcase.png"
+    },
+    {
+      "path": "images/server-dashboard/invites/table_showcase.png"
+    },
+    {
+      "path": "images/server-dashboard/log-channels/showcase.png"
+    },
+    {
+      "path": "images/server-dashboard/message-actions/messages_showcase.png"
+    },
+    {
+      "path": "images/server-dashboard/message-actions/showcase.png"
+    },
+    {
+      "path": "images/server-dashboard/moderation-logs/showcase.png"
+    },
+    {
+      "path": "images/server-dashboard/overview/list_showcase.png"
+    },
+    {
+      "path": "images/server-dashboard/overview/showcase.png"
+    },
+    {
+      "path": "images/server-dashboard/permissions/settings_showcase.png"
+    },
+    {
+      "path": "images/server-dashboard/permissions/showcase.png"
+    },
+    {
+      "path": "images/server-dashboard/rb_banner_account-linking.png"
+    },
+    {
+      "path": "images/server-dashboard/rb_banner_allowlist.png"
+    },
+    {
+      "path": "images/server-dashboard/rb_banner_ban-appeals.png"
+    },
+    {
+      "path": "images/server-dashboard/rb_banner_bot-server-profile.png"
+    },
+    {
+      "path": "images/server-dashboard/rb_banner_command-settings.png"
+    },
+    {
+      "path": "images/server-dashboard/rb_banner_insights-players.png"
+    },
+    {
+      "path": "images/server-dashboard/rb_banner_insights-statistics.png"
+    },
+    {
+      "path": "images/server-dashboard/rb_banner_invite-links.png"
+    },
+    {
+      "path": "images/server-dashboard/rb_banner_log-channels.png"
+    },
+    {
+      "path": "images/server-dashboard/rb_banner_message-actions.png"
+    },
+    {
+      "path": "images/server-dashboard/rb_banner_moderation-logs.png"
+    },
+    {
+      "path": "images/server-dashboard/rb_banner_permissions.png"
+    },
+    {
+      "path": "images/server-dashboard/rb_banner_server-dashboard.png"
+    },
+    {
+      "path": "images/server-dashboard/rb_banner_server-setup.png"
+    },
+    {
+      "path": "images/server-dashboard/rb_banner_warn-settings.png"
+    },
+    {
+      "path": "images/server-dashboard/server-setup/showcase.png"
+    },
+    {
+      "path": "images/server-dashboard/warn-settings/showcase.png"
+    },
+    {
+      "path": "images/server-logs.png",
+      "old": true
+    },
+    {
+      "path": "images/server-message-actions-explanation.png",
+      "old": true
+    },
+    {
+      "path": "images/server-message-actions-messages.png",
+      "old": true
+    },
+    {
+      "path": "images/server-mod-logs.png",
+      "old": true
+    },
+    {
+      "path": "images/server-performance.png",
+      "old": true
+    },
+    {
+      "path": "images/server-permissions-roles.png",
+      "old": true
+    },
+    {
+      "path": "images/server-permissions-settings.png",
+      "old": true
+    },
+    {
+      "path": "images/server-preferences.png",
+      "old": true
+    },
+    {
+      "path": "images/server-setup.png",
+      "old": true
+    },
+    {
+      "path": "images/server-warnings.png",
+      "old": true
+    },
+    {
+      "path": "images/skin-filtering-example-context.png",
+      "old": true
+    },
+    {
+      "path": "images/skin-filtering-example.png",
+      "old": true
+    },
+    {
+      "path": "images/skin-filtering.png",
+      "old": true
+    },
+    {
+      "path": "images/tebex/1.png",
+      "old": true
+    },
+    {
+      "path": "images/tebex/2.png",
+      "old": true
+    },
+    {
+      "path": "images/tebex/3.png",
+      "old": true
+    },
+    {
+      "path": "images/tebex/4.png",
+      "old": true
+    },
+    {
+      "path": "images/tebex/7.png",
+      "old": true
+    },
+    {
+      "path": "images/tebex/dash-5.png",
+      "old": true
+    },
+    {
+      "path": "images/tellraw-translations.png",
+      "old": true
+    },
+    {
+      "path": "images/tools/rb_banner_embed-panel.png"
+    },
+    {
+      "path": "images/tools/rb_banner_realm-stories.png"
+    },
+    {
+      "path": "images/tools/rb_banner_referrals.png"
+    },
+    {
+      "path": "images/tools/rb_banner_subscription-management.png"
+    },
+    {
+      "path": "images/watchlist.png",
+      "old": true
+    },
+    {
+      "path": "images/world-management.png",
+      "old": true
+    },
+    {
+      "path": "images/world-page.png",
+      "old": true
+    },
+    {
+      "path": "images/world-slot.png",
+      "old": true
     },
     {
       "path": "images\\acc_link1.png",
@@ -1625,6 +2133,12 @@
       "path": "realm-modules/leveling-system/index.html"
     },
     {
+      "path": "realm-modules/live-map.md"
+    },
+    {
+      "path": "realm-modules/live-map/index.html"
+    },
+    {
       "path": "realm-modules/live-playerlist.md"
     },
     {
@@ -1960,10 +2474,28 @@
       "path": "robots.txt"
     },
     {
+      "path": "server-dashboard/ban-appeals.md"
+    },
+    {
+      "path": "server-dashboard/ban-appeals/index.html"
+    },
+    {
       "path": "server-dashboard/bot-server-profile.md"
     },
     {
       "path": "server-dashboard/bot-server-profile/index.html"
+    },
+    {
+      "path": "server-dashboard/insights-players.md"
+    },
+    {
+      "path": "server-dashboard/insights-players/index.html"
+    },
+    {
+      "path": "server-dashboard/insights-statistics.md"
+    },
+    {
+      "path": "server-dashboard/insights-statistics/index.html"
     },
     {
       "path": "server-dashboard/overview.md"
@@ -2006,6 +2538,9 @@
     },
     {
       "path": "server-dashboard/server-message-actions/index.html"
+    },
+    {
+      "path": "server-dashboard/server-mod-logs.md"
     },
     {
       "path": "server-dashboard/server-mod-logs/index.html"
@@ -2156,6 +2691,12 @@
       "path": "tools/referrals/index.html"
     },
     {
+      "path": "tools/subscriptions.md"
+    },
+    {
+      "path": "tools/subscriptions/index.html"
+    },
+    {
       "path": "tools\\embed-panel.md",
       "old": true
     },
@@ -2194,6 +2735,12 @@
     },
     {
       "path": "troubleshooting/private-title-history/index.html"
+    },
+    {
+      "path": "troubleshooting/support.md"
+    },
+    {
+      "path": "troubleshooting/support/index.html"
     },
     {
       "path": "troubleshooting\\private-title-history.md",

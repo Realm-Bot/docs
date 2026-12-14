@@ -2,7 +2,7 @@
 
 Use **Moderation Logs** to review bans, kicks, warnings and reversals across your connected Realms.
 
-![Moderation Logs](/images/server-mod-logs.png)
+![Moderation Logs](/images/server-dashboard/moderation-logs/showcase.png)
 
 ---
 
@@ -28,9 +28,11 @@ By default, Moderation Logs use a **timeline view** that groups actions by user.
 ## Search & Filtering
 
 ### Search
+
 Search for a player to review their previous actions and reasons.
 
 ### Action Filter
+
 Select a type in **All Actions** to show only bans, kicks, warnings or reversals.
 
 ---

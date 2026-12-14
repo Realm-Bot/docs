@@ -52,7 +52,7 @@ The Chat Relay output toggle does not independently govern Leveling XP. The **Le
 ## Requirements
 
 - A Realm connected to Realm Bot via the authorised account-linking flow
-- An active Realm Bot Premium subscription
+- An active Realm Bot [!badge Premium|warning] subscription
 - A Relay Account connected to and present in the Realm
 - A Discord destination channel for each enabled message category
 - A working Realm Bot GameTest Pack when relaying player emotes
@@ -63,7 +63,7 @@ Chat Relay may temporarily stop during Realm disconnections or Microsoft/Xbox au
 
 ## How to Set Up
 
-1. Open the **Chat Relay** module inside the Realm Bot Dashboard. ![Chat Relay Configuration](/images/chat-relay.png)
+1. Open the **Chat Relay** module inside the Realm Bot Dashboard. ![Chat Relay Configuration](/images/modules/chat-relay/showcase.png)
 2. Enable **Chat Relay** using the main toggle.
 3. Under the **Relay** tab, configure which messages are sent to Discord.
 4. Under **Message routing**, select a Discord channel for each message type. Use **Set all channels** to assign the same channel to every message type.
@@ -81,7 +81,7 @@ Chat Relay may temporarily stop during Realm disconnections or Microsoft/Xbox au
 
 ## Anti-Spam Configuration
 
-![Anti-Spam Configuration](../images/anti-spam.png)
+![Anti-Spam Configuration](../images/modules/chat-relay/anti-spam_showcase.png)
 
 Set two values to limit repeated player chat:
 
@@ -104,7 +104,7 @@ Operational guidance:
 
 ## Relay Customizations
 
-![Relay Customizations](../images/relay-customizations.png)
+![Relay Customizations](../images/modules/chat-relay/customizations_showcase.png)
 
 Use **Chat Relay > Customizations > Relay Customizations** for the selected Realm to control how messages are displayed and handled between Discord and Minecraft. Each setting can be enabled independently.
 
@@ -120,7 +120,7 @@ These options do not enable or disable individual message categories. Use **Chat
 
 ## Tellraw Translations
 
-![Tellraw Translations](../images/tellraw-translations.png)
+![Tellraw Translations](../images/modules/chat-relay/tellraw-translations_showcase.png)
 
 Use **Chat Relay > Customizations > Tellraw Message Customizations** for the selected Realm to change how Tellraw translation keys appear **in Discord**. This does not translate ordinary chat or change a player's game language. Chat Relay must be operational, with **Tellraw Messages** enabled and a Discord destination selected.
 
@@ -189,6 +189,7 @@ Check the following in order:
 - A destination channel is selected for the affected message category
 - Realm Bot has View Channel + Send Messages permission
 - The Relay Account is online and connected to the correct Realm
+- For messages sent from Discord to the Realm, **Cheats** are enabled in the Realm settings
 
 ### Relay is too noisy
 

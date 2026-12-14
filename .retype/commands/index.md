@@ -13,6 +13,8 @@ Realm Bot commands use several access models:
 
 Discord members with the **Administrator** permission bypass Realm Bot's custom command permission map. This does not bypass Premium, account-linking, Realm access, Relay Account, GameTest, or Minecraft permission requirements.
 
+Admins can also [disable a command for the entire server](<../Server Dashboard/server-command-settings.md#enabled-commands>). This takes precedence over role access.
+
 ## Separate Permission Systems
 
 These permissions are independent:
@@ -37,7 +39,7 @@ Discord displays command arguments as named fields. Examples such as `realm:<sel
 
 - [Allowlist](Allowlist/index.md) - manage Realm Bot's server-level automation exemptions.
 - [Banlist](Banlist/index.md) - inspect official Realm blocklists and submit Global Ban reports.
-- [Player](Player/index.md) - retrieve live or stored player information.
+- [Lookup](Lookup/index.md) - retrieve saved Realm player information or Xbox profile details.
 - [Realm](Realm/index.md) - manage membership, moderation, settings, activity, and backups.
 - [Invites](Invites/index.md) - create and manage Realm Bot web invite links.
 - [Stats](Stats/index.md) - open the web leaderboard or generate a Leveling rank card.
@@ -45,8 +47,11 @@ Discord displays command arguments as named fields. Examples such as `realm:<sel
 - [Verify](Verify/index.md) - publish the Microsoft/Xbox account-linking panel.
 - [Warn](Warn/index.md) - create and review player warning records.
 - [World](World/index.md) - connect the Relay Account and perform live in-game actions.
+- [Graph](Graph/index.md) - chart Realm-wide playtime by date, hour of day, or weekday.
 
 For the central review system and custom-list format, see [Global Ban](<../Global Ban/index.md>).
+
+Use `/map` in a connected server to open a Realm's [Live Map](<../Realm Modules/live-map.md>) or its dashboard settings.
 
 For `/realm lockdown`, `/realm unlock`, and the `/watchlist add`, `/watchlist list`, and `/watchlist remove` commands, see [Realm Security](<../Realm Modules/realm-security.md>). These commands require Premium and the relevant staff permissions.
 

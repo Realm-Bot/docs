@@ -2,6 +2,7 @@
 label: "Insights: Statistics"
 description: "Compare recorded joins, leaves, bans and Automod activity across your connected Realms."
 order: 87
+image: /images/server-dashboard/rb_banner_insights-statistics.png
 authors:
   - name: Frazer
     avatar: https://avatars.githubusercontent.com/u/136254012?s=96&v=4

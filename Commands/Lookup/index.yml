@@ -1,0 +1,7 @@
+label: Lookup
+description: Look up saved Realm player information or an Xbox profile.
+order: 98
+expanded: false
+authors:
+  - name: SerialxxV
+    avatar: https://avatars.githubusercontent.com/u/295983043?s=96&v=4

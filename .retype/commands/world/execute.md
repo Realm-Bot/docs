@@ -16,7 +16,7 @@ Executes a Minecraft Bedrock command through the active Relay Account.
 ## Requirements
 
 - The Discord server must be connected to a Microsoft/Xbox account.
-- Realm Bot Premium must be active.
+- Realm Bot [!badge Premium|warning] must be active.
 - The member must have `command.world.execute`, or be a Discord Administrator.
 - The Relay Account must be connected.
 - The Relay Account needs the Minecraft operator permission required by the command.

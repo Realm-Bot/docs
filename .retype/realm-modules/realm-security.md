@@ -1,6 +1,6 @@
 # Realm Security
 
-Realm Security provides two **Realm Bot Premium** features: **Lockdown**, which restricts who can remain in a Realm, and **Watchlist**, which alerts staff when selected players join.
+Realm Security provides two Realm Bot [!badge Premium|warning] features: **Lockdown**, which restricts who can remain in a Realm, and **Watchlist**, which alerts staff when selected players join.
 
 Open **Automod > Security** for the selected Realm in the dashboard. Lockdown and Watchlist have separate tabs and enable switches, and their settings apply only to that Realm.
 
@@ -28,7 +28,7 @@ Lockdown kicks do **not** create permanent bans or close the Realm.
 
 ### Configure Lockdown
 
-1. Open **Automod > Security** and select the **Lockdown** tab. ![Lockdown Configuration](/images/lockdown.png)
+1. Open **Automod > Security** and select the **Lockdown** tab. ![Lockdown Configuration](/images/modules/security/lockdown_showcase.png)
 2. Enable **Lockdown Configuration**.
 3. Choose whether to **Allow Operators**.
 4. Add any approved players to the **Lockdown Exempt List** using their gamertag or XUID.
@@ -82,7 +82,7 @@ Watchlist is an alerting feature. Adding a player does not ban or remove them, a
 
 ### Configure Watchlist
 
-1. Open **Automod > Security** and select the **Watchlist** tab. ![Watchlist Configuration](/images/watchlist.png)
+1. Open **Automod > Security** and select the **Watchlist** tab. ![Watchlist Configuration](/images/modules/security/watchlist_showcase.png)
 2. Enable **Watchlist Configuration**.
 3. Select the **Discord Destination** for alerts.
 4. Optionally select a **Ping Role**.

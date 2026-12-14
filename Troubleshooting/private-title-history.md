@@ -2,6 +2,7 @@
 label: Private Title History
 description: Fix kicks caused by private Xbox title history by setting “Others can see your game and app history” to Everybody.
 order: 85
+image: /images/rb_banner_troubleshooting.png
 authors:
   - name: Kaii
     avatar: https://avatars.githubusercontent.com/u/72093371?s=96&v=4
