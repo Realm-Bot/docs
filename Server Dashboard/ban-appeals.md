@@ -2,6 +2,7 @@
 label: Ban Appeals
 description: Configure a ban appeal portal, collect player responses and evidence, and review appeals on the dashboard or in Discord.
 order: 94
+image: /images/server-dashboard/rb_banner_ban-appeals.png
 authors:
   - name: SerialxxV
     avatar: https://avatars.githubusercontent.com/u/295983043?s=96&v=4
