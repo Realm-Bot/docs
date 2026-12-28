@@ -3,7 +3,7 @@ label: "/lookup xbox"
 description: Look up an Xbox profile and recently played games.
 order: 98
 authors:
-  - name: SerialxxV
+  - name: Serial-V
     avatar: https://avatars.githubusercontent.com/u/295983043?s=96&v=4
 ---
 

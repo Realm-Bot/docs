@@ -6,7 +6,7 @@ image: /images/tools/rb_banner_subscription-management.png
 authors:
   - name: Frazer
     avatar: https://avatars.githubusercontent.com/u/136254012?s=96&v=4
-  - name: SerialxxV
+  - name: Serial-V
     avatar: https://avatars.githubusercontent.com/u/295983043?s=96&v=4
 ---
 

@@ -10,7 +10,7 @@ authors:
     avatar: https://avatars.githubusercontent.com/u/78130400?s=96&v=4
   - name: Frazer
     avatar: https://avatars.githubusercontent.com/u/136254012?s=96&v=4
-  - name: SerialxxV
+  - name: Serial-V
     avatar: https://avatars.githubusercontent.com/u/295983043?s=96&v=4
 ---
 
@@ -41,7 +41,7 @@ Use [Chat Relay](<Realm Modules/chat-relay.md>) for two-way chat between Minecra
 
 ### Game Settings and Administration
 
-Open [World Management](<Realm Page/realm-world.md>) to edit gamerules, manage packs or replace a world.  
+Open [World Management](<Realm Page/realm-world.md>) to edit gamerules, manage packs or replace a world.
 Open [Realms Hub](<Realm Page/realms-hub.md>) to edit server preferences, stories, scheduled restarts, view & manage members and admin logs.
 
 ### Broadcasting and Messaging

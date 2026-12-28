@@ -5,7 +5,7 @@ order: 99
 nav:
   badge: Premium|warning
 authors:
-  - name: SerialxxV
+  - name: Serial-V
     avatar: https://avatars.githubusercontent.com/u/295983043?s=96&v=4
 ---
 
