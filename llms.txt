@@ -30,7 +30,7 @@
 - [Overview](https://help.realmbot.dev/realm-modules/overview.md): A central hub for managing your Realm connection, bot join behaviour, GameTest Pack dependencies, and all available Realm Modules.
 - [Chat Relay](https://help.realmbot.dev/realm-modules/chat-relay.md): Connect your Realm and Discord with a two-way chat bridge, including configurable message types, emote relaying, and built-in anti-spam controls.
 - [Realm Console](https://help.realmbot.dev/realm-modules/realm-console.md): Execute Minecraft commands directly from a secured Discord channel, using your in-game Relay Account as the command runner.
-- [Bot Detection](https://help.realmbot.dev/realm-modules/bot-detection.md): Detect and remove suspected automated accounts from connected public Realms, with optional experimental checks and automatic bans.
+- [Bot Detection](https://help.realmbot.dev/realm-modules/bot-detection.md): Detect and remove suspected automated accounts and raids from connected Realms, with configurable protection profiles, automatic raid defense, auto-ban, and freeze recovery.
 - [Member Gate](https://help.realmbot.dev/realm-modules/member-gate.md): Evaluate joining players against device, gamerscore, and social-profile rules, with private-title-history and automated entry checks.
 - [Realm Security](https://help.realmbot.dev/realm-modules/realm-security.md): Configure temporary Realm lockdowns and staff alerts for watched players using the Lockdown and Watchlist controls.
 - [Scoreboard Leaderboards](https://help.realmbot.dev/realm-modules/scoreboard-leaderboards.md): Publish live in-game scoreboard rankings to Discord, allowing players to track progress and compete through automated leaderboard embeds.

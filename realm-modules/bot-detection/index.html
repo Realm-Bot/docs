@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.850527908628">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.851751138247">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -12,7 +12,7 @@
     <!-- Primary Meta Tags -->
     <title>Bot Detection | Realm Bot Docs</title>
     <meta name="title" content="Bot Detection | Realm Bot Docs">
-    <meta name="description" content="Detect and remove suspected automated accounts from connected public Realms, with optional experimental checks and automatic bans.">
+    <meta name="description" content="Detect and remove suspected automated accounts and raids from connected Realms, with configurable protection profiles, automatic raid defense, auto-ban, and freeze recovery.">
 
     <!-- Canonical -->
     <link rel="canonical" href="https://help.realmbot.dev/realm-modules/bot-detection/">
@@ -22,7 +22,7 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://help.realmbot.dev/realm-modules/bot-detection/">
     <meta property="og:title" content="Bot Detection | Realm Bot Docs">
-    <meta property="og:description" content="Detect and remove suspected automated accounts from connected public Realms, with optional experimental checks and automatic bans.">
+    <meta property="og:description" content="Detect and remove suspected automated accounts and raids from connected Realms, with configurable protection profiles, automatic raid defense, auto-ban, and freeze recovery.">
     <meta property="og:image" content="https://help.realmbot.dev/images/modules/rb_banner_bot-detection.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
@@ -34,7 +34,7 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:url" content="https://help.realmbot.dev/realm-modules/bot-detection/">
     <meta name="twitter:title" content="Bot Detection | Realm Bot Docs">
-    <meta name="twitter:description" content="Detect and remove suspected automated accounts from connected public Realms, with optional experimental checks and automatic bans.">
+    <meta name="twitter:description" content="Detect and remove suspected automated accounts and raids from connected Realms, with configurable protection profiles, automatic raid defense, auto-ban, and freeze recovery.">
     <meta name="twitter:image" content="https://help.realmbot.dev/images/modules/rb_banner_bot-detection.png">
     <meta name="twitter:image:alt" content="Bot Detection | Realm Bot Docs">
 
@@ -44,11 +44,11 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="../../favicon.ico" />
-    <link href="../../resources/css/retype.css?v=4.6.0.850527908628" rel="stylesheet">
+    <link href="../../resources/css/retype.css?v=4.6.0.851751138247" rel="stylesheet">
 
-    <script data-cfasync="false" src="../../resources/js/config.js?v=4.6.0.850527908628" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../../resources/js/config.js?v=4.6.0.851751138247" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../../resources/js/lunr.js?v=4.6.0.850527908628" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../../resources/js/lunr.js?v=4.6.0.851751138247" data-turbo-eval="false" defer></script>
 </head>
 <body>
     <div id="retype-app" class="relative text-base antialiased text-base-text bg-base-bg font-body">
@@ -179,25 +179,32 @@
           </div>
           <div class="ml-1 whitespace-nowrap text-gray-500 dark:text-dark-350">Frazer</div>
         </div>
+        <div>,</div>
+        <div class="ml-2 flex items-center">
+          <div class="shrink-0 w-8 h-8 overflow-hidden rounded-full">
+            <img class="object-cover" src="https://avatars.githubusercontent.com/u/295983043?s=96&amp;v=4">
+          </div>
+          <div class="ml-1 whitespace-nowrap text-gray-500 dark:text-dark-350">Serial-V</div>
+        </div>
     </div>
 </div>
 
-<div id="retype-page-description" class="description-display text-description font-description leading-description mb-description-margin-bottom mt-description-margin-top tracking-description text-transform-description">Detect and remove suspected automated accounts from connected public Realms, with optional experimental checks and automatic bans.</div>
-<p>Bot Detection is a <span class="no-link inline-flex align-middle items-center justify-center font-medium leading-none whitespace-nowrap text-badge-info-text bg-badge-info border border-badge-info-border h-6 px-2 text-xs rounded-md">
-    <span>Beta</span>
-</span> moderation module for Realms affected by automated joins or disruptive bot activity. It evaluates live connection activity and may remove an account when its behaviour is consistent with automation.</p>
+<div id="retype-page-description" class="description-display text-description font-description leading-description mb-description-margin-bottom mt-description-margin-top tracking-description text-transform-description">Detect and remove suspected automated accounts and raids from connected Realms, with configurable protection profiles, automatic raid defense, auto-ban, and freeze recovery.</div>
+<p>Bot Detection is a moderation module for Realms affected by automated joins, spam, or coordinated raid activity. It evaluates live Realm activity and removes suspected automated accounts according to your chosen protection profile.</p>
 <blockquote>
-<p><strong>Important:</strong> Automated detection reduces common disruption but cannot guarantee complete prevention. False positives remain possible, particularly when experimental checks are enabled.</p>
+<p><strong>Important:</strong> Automated detection reduces common disruption but cannot guarantee complete prevention. False positives remain possible, particularly under stricter protection profiles.</p>
 </blockquote>
 <h2 id="current-behaviour">Current Behaviour</h2>
 <ul>
+<li>Choose from four <strong>Protection Profiles</strong> (<strong>Standard</strong>, <strong>Balanced</strong>, <strong>Strict</strong>, or <strong>Monitor</strong>) to control how aggressively Realm Bot responds.</li>
 <li>Suspected bot accounts are removed from the Realm with a kick by default.</li>
-<li><strong>Auto Ban</strong> can additionally ban accounts identified by the detector.</li>
-<li><strong>Experimental Detection</strong> adds more aggressive checks and may increase false positives.</li>
-<li>Users on the Realm Bot allowlist are exempt.</li>
-<li>Enforcement events are recorded in the configured Automod logging channel.</li>
+<li><strong>Raid Mode Auto-Defense</strong> can automatically lock down or close your Realm during sustained bot raids.</li>
+<li><strong>Auto-Ban Confirmed Bots</strong> can additionally ban accounts flagged by high-confidence detections.</li>
+<li><strong>Freeze Detection</strong> monitors your Realm and automatically restarts it if it stops responding.</li>
+<li>Users on the Realm Bot allowlist are exempt from enforcement.</li>
+<li>Enforcement actions, Raid Mode notices, and Monitor observations are recorded in the configured Automod logging channel.</li>
 </ul>
-<p>The dashboard&#x27;s master enable control is currently limited. Treat the available detection settings and connected Relay Account state as the practical controls, and contact support before relying on a master switch to suspend all detection.</p>
+<p>The dashboard&#x27;s master enable control is currently limited. Treat the available protection profile, response toggles, and connected Relay Account state as the practical controls, and contact support before relying on a master switch to suspend all detection.</p>
 <h2 id="requirements">Requirements</h2>
 <p>Bot Detection requires:</p>
 <ul>
@@ -211,25 +218,81 @@
 <p>The GameTest Pack is not required for Bot Detection.</p>
 <h2 id="configuration">Configuration</h2>
 <figure class="content-center">
-    <img src="../../images/modules/bot-detection/showcase.png" alt="Bot Detection Configuration" class="max-w-full h-auto rounded-image-rounded border-image-border border-image-border-width" width="1244" height="648" />
+    <img src="../../images/modules/bot-detection/showcase.png" alt="Bot Detection Configuration" class="max-w-full h-auto rounded-image-rounded border-image-border border-image-border-width" width="993" height="812" />
     <figcaption class="caption">Bot Detection Configuration</figcaption>
 </figure>
-<h3 id="experimental-detection">Experimental Detection</h3>
-<p>Enable this only when standard detection is not sufficient and staff can review appeals. It broadens the checks used against suspected automation but carries a higher false-positive risk.</p>
-<h3 id="auto-ban">Auto Ban</h3>
-<p>When enabled, detected accounts may be banned in addition to being removed. Begin with kick-only enforcement while evaluating behaviour in your community.</p>
+<h3 id="protection-profiles">Protection Profiles</h3>
+<p>Choose the profile that best matches your Realm&#x27;s size and exposure:</p>
+<retype-table copy-text="| Profile                      | Description                                                                                                   |
+| :--------------------------- | :------------------------------------------------------------------------------------------------------------ |
+| **Standard**                 | Essential protection against common bots and spam while keeping intervention minimal.                         |
+| **Balanced** _(Recommended)_ | Comprehensive bot and raid protection tuned to keep legitimate players uninterrupted.                         |
+| **Strict**                   | Heightened protection built for public or high-traffic Realms facing frequent raids.                          |
+| **Monitor**                  | Runs detection and logs findings to your Automod channel without kicking, banning, or muting players in-game. |">
+<div class="table-wrapper scrollbar overflow-hidden">
+<table class="comfortable">
+<thead>
+<tr>
+<th style="text-align: left;">Profile</th>
+<th style="text-align: left;">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Standard</strong></td>
+<td style="text-align: left;">Essential protection against common bots and spam while keeping intervention minimal.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Balanced</strong> <em>(Recommended)</em></td>
+<td style="text-align: left;">Comprehensive bot and raid protection tuned to keep legitimate players uninterrupted.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Strict</strong></td>
+<td style="text-align: left;">Heightened protection built for public or high-traffic Realms facing frequent raids.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Monitor</strong></td>
+<td style="text-align: left;">Runs detection and logs findings to your Automod channel without kicking, banning, or muting players in-game.</td>
+</tr>
+</tbody>
+</table>
+</div>
+</retype-table>
+<blockquote>
+<p><strong>Tip:</strong> If you manage a large or established community and want to observe how Bot Detection behaves before taking action, start on <strong>Monitor</strong> and review your Automod log channel before switching to <strong>Balanced</strong>.</p>
+</blockquote>
+<h3 id="raid-mode-auto-defense">Raid Mode Auto-Defense</h3>
+<p>When enabled, Realm Bot can automatically protect your Realm if sustained bot activity is detected:</p>
+<ul>
+<li><strong>Lockdown Realm (operators only):</strong> Engages Realm Lockdown so only operators and exempt players can remain online.</li>
+<li><strong>Close Realm completely:</strong> Immediately closes the Realm and disconnects all players until you reopen it with <code translate="no" v-pre>/realm open</code> or from the dashboard.</li>
+<li><strong>Sensitivity threshold:</strong> Choose how many detections trigger the defense action (<code translate="no" v-pre>3</code>, <code translate="no" v-pre>5</code>, <code translate="no" v-pre>8</code>, or <code translate="no" v-pre>10</code> detections).</li>
+</ul>
+<p><em>Disabled automatically while the <strong>Monitor</strong> profile is active.</em></p>
+<h3 id="auto-ban-confirmed-bots">Auto-Ban Confirmed Bots</h3>
+<p>When enabled, accounts matched by high-confidence detections are banned in addition to being kicked. Begin with kick-only enforcement while evaluating behaviour in your community.</p>
+<p><em>Disabled automatically while the <strong>Monitor</strong> profile is active.</em></p>
+<h3 id="freeze-detection">Freeze Detection <span class="no-link inline-flex align-middle items-center justify-center font-medium leading-none whitespace-nowrap text-badge-warning-text bg-badge-warning border border-badge-warning-border h-6 px-2 text-xs rounded-md">
+    <span>Beta</span>
+</span></h3>
+<p>Continuously monitors your Realm and automatically restarts it if it freezes or stops responding.</p>
+<blockquote>
+<p><strong>Warning:</strong> Recovery restarts your Realm, which disconnects online players and may lose progress since the last save. Severe lag may occasionally be mistaken for a freeze.</p>
+</blockquote>
 <h2 id="recommended-use">Recommended Use</h2>
 <ul>
-<li>Use Bot Detection primarily for public or widely advertised Realms.</li>
+<li>Use <strong>Balanced</strong> as the default for most public or semi-public Realms, and <strong>Strict</strong> for widely advertised Realms facing regular raids.</li>
+<li>Start with <strong>Monitor</strong> if you want to verify detection behaviour with zero player impact first.</li>
 <li>Keep the Relay Account online during high-risk periods.</li>
-<li>Maintain a clear appeal process and record the player&#x27;s gamertag and join time.</li>
-<li>Use controlled Invite Links and other access measures alongside detection.</li>
+<li>Maintain a clear appeal process and record the player&#x27;s gamertag, join time, and the rule code from the Automod log.</li>
+<li>Use controlled Invite Links and other access measures alongside Bot Detection.</li>
 </ul>
 <h2 id="troubleshooting">Troubleshooting</h2>
 <h3 id="spam-was-blocked-but-no-player-was-removed">Spam was blocked but no player was removed</h3>
-<p>Realm Bot can stop suspected spam from reaching <a href="../chat-relay/">Chat Relay</a> even when it cannot identify the sender. A suppressed message is not a kick or ban. Check the Automod log before concluding that a player was removed.</p>
+<p>Realm Bot can stop suspected spam from reaching <a href="../chat-relay/">Chat Relay</a> even when it cannot attribute the sender. A suppressed message is not a kick or ban. Check the Automod log before concluding that a player was removed.</p>
 <h3 id="suspected-bots-are-not-removed">Suspected bots are not removed</h3>
 <ul>
+<li>Confirm your Protection Profile is not set to <strong>Monitor</strong>.</li>
 <li>Confirm the Relay Account is online in the selected Realm.</li>
 <li>Confirm the Realm connection is receiving live events.</li>
 <li>Check the configured Automod log channel for errors or enforcement records.</li>
@@ -237,10 +300,16 @@
 </ul>
 <h3 id="a-legitimate-player-is-removed">A legitimate player is removed</h3>
 <ul>
-<li>Disable <strong>Experimental Detection</strong> first.</li>
-<li>Disable <strong>Auto Ban</strong> while reviewing false positives.</li>
-<li>Add a confirmed trusted player to the allowlist where appropriate.</li>
-<li>Provide support with the gamertag and approximate join time.</li>
+<li>Step down your Protection Profile (for example, from <strong>Strict</strong> to <strong>Balanced</strong> or <strong>Standard</strong>, or use <strong>Monitor</strong> while reviewing).</li>
+<li>Disable <strong>Auto-Ban Confirmed Bots</strong> while reviewing false positives.</li>
+<li>Add confirmed trusted players to the allowlist (or use <code translate="no" v-pre>/unban</code> if they were banned).</li>
+<li>Provide support with the gamertag, approximate join time, and the rule code shown in the Automod log.</li>
+</ul>
+<h3 id="my-realm-was-locked-or-closed-unexpectedly">My Realm was locked or closed unexpectedly</h3>
+<ul>
+<li>Check your Automod log channel to confirm whether <strong>Raid Mode Auto-Defense</strong> was triggered during a raid.</li>
+<li>Unlock a locked Realm via <code translate="no" v-pre>/lockdown</code> or the dashboard, or reopen a closed Realm with <code translate="no" v-pre>/realm open</code>.</li>
+<li>If it triggered too easily, switch the action from <strong>Close Realm</strong> to <strong>Lockdown Realm</strong> or raise the detection threshold.</li>
 </ul>
 <div id="retype-backlinks">
     <h2>See also</h2>
